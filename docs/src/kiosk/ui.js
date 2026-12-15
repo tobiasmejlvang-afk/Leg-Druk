@@ -1,0 +1,402 @@
+import { newGame, publicSlip, restore, step } from './engine.js';
+import { SCENARIOS } from './scenarios.js';
+
+const KEY = 'leg-druk.kiosk.v1';
+const DRAFT = KEY + '.setup';
+const BON = './public/bon.webp';
+const picture = `<img src="${BON}" width="680" height="680" alt="" draggable="false">`;
+const num = n => String(n).padStart(2, '0');
+
+export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, hasSound, toggleSound, leave}) {
+  let game, draft, active = false, volatile = false, tickId, drag, lastTap;
+  const read = key => { try { return storage.getItem(key); } catch { volatile = true; return null; } };
+  function write(key, value) {
+    try { storage.setItem(key, JSON.stringify(value)); }
+    catch {
+      volatile = true;
+      toast('Lagring er slået fra. Hold spillet åbent, så I ikke mister jeres point.');
+    }
+  }
+  function setup(names = [], mode = 'six', timed = true) {
+    names = names.slice(0,8);
+    while (names.length < 3) names.push('');
+    return {names, mode, timed};
+  }
+  function loadDraft() {
+    try {
+      const d = JSON.parse(read(DRAFT));
+      if (Array.isArray(d?.names) && d.names.every(n => typeof n === 'string' && n.length <= 24))
+        return setup(d.names, d.mode === 'each' ? 'each' : 'six', d.timed !== false);
+    } catch { /* Start on an empty slip after a bad save. */ }
+    const names = team();
+    return setup(names.length <= 8 ? names : []);
+  }
+  const action = (id, label, ico = '', css = '', attrs = '') =>
+    btn(id, label, ico, 'button k-btn ' + css, 'type="button" ' + attrs);
+  const primary = (id, label, attrs = '') => action(id, label + icon('arrow'), '', 'k-primary', attrs);
+  const check = () => `<span class="k-check">${icon('check')}</span>`;
+  const heading = label => `<h1 tabindex="-1">${label}</h1>`;
+  const buyer = () => esc(game.names[game.index % game.names.length]);
+  const tag = `<span class="k-tag">tak!</span>`;
+
+  function card() {
+    const saved = volatile ? game : restore(read(KEY));
+    return `<article class="selection-card pack-card k-card">
+      <div class="pack-card-art">${picture}<strong>Kvitteringen,<br>${tag}</strong></div>
+      <div class="pack-card-body"><span class="eyebrow">DØGNKIOSKEN · 18+</span>
+        <h2>Kvitteringen, tak!</h2><p>To varer og tre forklaringer. Kan I gætte, hvad indkøberen er ude på?</p>
+        <div class="pack-meta"><span>${icon('cards')} 6 scenarier</span><span>${icon('users')} 3–8 spillere</span></div>
+        ${btn('open-kiosk', saved ? (saved.stage === 'done' ? 'Se resultat' : 'Fortsæt spillet') : 'Spil med pakken', 'arrow', 'button primary')}
+      </div></article>`;
+  }
+
+  function header() {
+    const playing = game && game.stage !== 'done';
+    return `<header class="k-bar">
+      ${action('back','<span>Spilpakker</span>','back','k-link','aria-label="Tilbage til spilpakker"')}
+      ${playing ? `<button type="button" class="k-round" data-action="standing" aria-label="Runde ${game.index+1} af ${game.rounds.length}. Se stillingen">${icon('trophy')} Runde ${game.index+1} / ${game.rounds.length}</button>`
+        : `<div class="k-brand">Druk!<span>Når festen skal have et pift!</span></div>`}
+      <div class="k-tools">
+        ${action('audio','',hasSound() ? 'volume' : 'mute','k-link',`aria-label="${hasSound()?'Slå lyd fra':'Slå lyd til'}"`)}
+        ${action('rules','<span>Spilleregler</span>','book','k-link','aria-label="Spilleregler"')}
+      </div></header>`;
+  }
+  function inputRow(name, i) {
+    const removable = draft.names.length > 3;
+    return `<div class="k-person">
+      <label for="p-${i}">${num(i+1)}</label>
+      <input id="p-${i}" data-player="${i}" value="${esc(name)}" maxlength="24" autocomplete="off" autocapitalize="words"
+        enterkeyhint="${i < draft.names.length-1 ? 'next' : 'done'}" placeholder="Spiller ${i+1}" aria-label="Spiller ${i+1}">
+      ${removable ? action('remove','','close','k-remove',`data-value="${i}" aria-label="Fjern spiller ${i+1}"`) : ''}
+    </div>`;
+  }
+  function startPage() {
+    return `<div class="k-intro">
+      <div class="k-art">${picture}
+        <h1 tabindex="-1">Kvitteringen, <span class="k-line">${tag}</span></h1>
+      </div>
+      <p>To varer. Tre forklaringer.<br>Kan I gætte den hemmelige mission?</p>
+    </div>
+    <div class="k-sheet"><form class="k-paper k-form">
+      <div class="k-formtop"><h2>Hvem er med?</h2><span>3–8 spillere · 18+</span></div>
+      <div class="k-names">${draft.names.map(inputRow).join('')}</div>
+      ${draft.names.length < 8 ? action('add','Tilføj spiller','plus','k-add') : ''}
+      <fieldset class="k-length"><legend>Spillængde</legend>
+        <div>${[['six','Festtest · 6 runder'],['each','Én tur til hver']].map(([value,label]) =>
+          `<label><input type="radio" name="mode" value="${value}" ${draft.mode===value?'checked':''}><span>${label}</span></label>`).join('')}</div>
+      </fieldset>
+      <label class="k-time">${icon('clock')} 10 sekunders taletid<input type="checkbox" role="switch" name="timed" ${draft.timed?'checked':''}><span></span></label>
+      <div id="k-error" role="alert" hidden></div>
+      <button class="button k-btn k-primary" type="submit" data-action="start">Start spillet ${icon('arrow')}</button>
+      <div class="k-bottom">${action('demo','Prøv eksemplet med en første date','','k-link')}</div>
+    </form></div>`;
+  }
+  function shopping() {
+    const r = game.rounds[game.index], scene = SCENARIOS[r.scenario], count = game.picked.length;
+    return `<div class="k-secret">
+      <div class="k-mini">${icon('shield')} Kun for ${buyer()}</div>
+      ${heading(`<span class="k-mission">${scene.missions[r.answer].text}</span>`)}
+      <p>Vælg to varer, du kan forklare bagefter.</p>
+      <div class="k-goods">${scene.items.map((item, i) => {
+        const picked = game.picked.includes(i);
+        return action('pick',check()+`<span>${item}</span>`,'','k-choice',
+          `data-value="${i}" aria-pressed="${picked}" ${!picked && count===2 ? 'disabled' : ''}`);
+      }).join('')}</div>
+      <div class="k-hint" role="status">${count} af 2 valgt${count ? ' · Tryk igen for at fjerne' : ''}</div>
+      ${primary('confirm','Godkend køb',count===2?'':'disabled')}
+    </div>`;
+  }
+  function goods(items) {
+    return `<ul class="k-items">${items.map(item => `<li><span>1 ×</span> ${item}</li>`).join('')}</ul>`;
+  }
+  function slipTop() {
+    return `<div class="k-print"><b>Døgnkiosken</b><span>Bon nr. ${num(game.index+1)}</span></div>`;
+  }
+  function sealed() {
+    return `<div class="k-sealed">
+      ${heading('Købet er i hus!')}
+      <p>Din mission er skjult. Stryg hen over bonen, og vend så skærmen mod bordet.</p>
+      <div class="k-tear">
+        <div class="k-sheet"><div class="k-paper">${slipTop()}
+          ${goods(game.picked.map(i => SCENARIOS[game.rounds[game.index].scenario].items[i]))}
+          <div class="k-drag">Stryg her ${icon('arrow')}</div>
+        </div></div>
+      </div>
+      ${primary('tear','Riv kvitteringen af')}
+    </div>`;
+  }
+  // The vote template only receives the printed shopping list and unmarked options.
+  function vote({items, options}) {
+    return `<div class="k-sheet"><article class="k-paper k-slip">${slipTop()}${goods(items)}
+      ${heading('Hvad var missionen?')}
+      <ol class="k-options">${options.map((text,i)=>`<li><b>${i+1}</b><span>${text}</span></li>`).join('')}</ol>
+      <p>Alle undtagen ${buyer()} stemmer samtidig.<br><strong>Vis 1, 2 eller 3 fingre, eller sig pas.</strong></p>
+    </article></div>${primary('reveal','Afslør missionen')}`;
+  }
+  function story() {
+    const r = game.rounds[game.index], mission = SCENARIOS[r.scenario].missions[r.answer];
+    const number = r.order.indexOf(r.answer)+1;
+    return `<div class="k-story">
+      <div class="k-mini">${buyer()}, forsvar dit køb!</div>
+      ${heading(`<span class="k-answer">${number}</span><span class="k-mission">${mission.text}</span>`)}
+      <div class="k-sheet"><div class="k-paper">${goods(publicSlip(game).items)}
+        <div class="k-counter">
+          <div id="k-seconds" role="timer">${game.timed?'10 s':'Fri taletid'}</div>
+          ${action('timer',game.timed?'Slå timer fra':'Start 10 sekunder','clock','k-link')}
+        </div>
+        <p>En god røverhistorie må gerne gå over tid.</p>
+      </div></div>
+      ${primary('mark','Giv point')}
+      ${action('inspire','Se to bud på et køb','sparkles','k-link')}
+    </div>`;
+  }
+  function scoring() {
+    const n = game.guessed.length;
+    return `<div class="k-score">${heading('Hvem gættede rigtigt?')}
+      <p>Værten markerer de rigtige gæt. Ét point til hver.</p>
+      <div class="k-guesses">${game.names.map((name,i)=>i===game.index%game.names.length?'':
+        action('guess',`${check()}<span>${esc(name)}</span><b>${game.guessed.includes(i)?'+1':''}</b>`,'','k-choice',
+          `data-value="${i}" aria-pressed="${game.guessed.includes(i)}"`)).join('')}</div>
+      ${primary('award',n ? `Godkend point (${n})` : 'Godkend uden point',`data-value="${game.index}"`)}
+    </div>`;
+  }
+  function table() {
+    let place = 0, prev;
+    return `<ol class="k-list">${game.names.map((name,i)=>({name,points:game.scores[i]}))
+      .sort((a,b)=>b.points-a.points).map(({name,points},i)=>{
+        if (points!==prev) place=i+1;
+        prev=points;
+        return `<li><span>${place}.</span> ${esc(name)} <b>${points} point</b></li>`;
+      }).join('')}</ol>`;
+  }
+  function stage() {
+    switch(game.stage) {
+      case 'handoff': return `<div class="k-handoff">${picture}
+        ${heading(`Giv telefonen til <strong>${buyer()}</strong>`)}
+        <p>Sørg for, at kun du kan se skærmen.</p>
+        ${primary('ready','Jeg er klar')}</div>`;
+      case 'secret': return shopping();
+      case 'sealed': return sealed();
+      case 'vote': return vote(publicSlip(game));
+      case 'story': return story();
+      case 'score': return scoring();
+      case 'toast': return `<div class="k-handoff">${picture}${heading('Alle gættede rigtigt!')}
+        <p>${buyer()} kan byde på en fællesskål. Øl, sodavand eller et løftet glas er lige godt. Det er altid okay at sige pas.</p>
+        ${primary('next',game.index+1===game.rounds.length?'Se resultat':'Næste runde')}</div>`;
+      case 'done': {
+        const leaders = game.names.filter((_,i)=>game.scores[i]===Math.max(...game.scores));
+        return `<div class="k-sheet"><article class="k-paper k-final">${icon('trophy')}
+          ${heading(leaders.length===1 ? esc(leaders[0])+' vinder!' : 'Delt førsteplads!')}
+          ${table()}<div class="k-print"><b>Tak for i aften!</b><span>${game.rounds.length} runder</span></div>
+        </article></div>${primary('again','Spil igen med samme hold')}
+        ${action('edit','Ret hold og spillængde','users','k-link')}`;
+      }
+    }
+  }
+
+  function updateTimer() {
+    const field = app.querySelector('#k-seconds');
+    if (!field || !game?.deadline) return;
+    const left = Math.max(0, Math.ceil((game.deadline-Date.now())/1000));
+    field.textContent = left ? left+' s' : 'Tiden er gået';
+    if (!left) clearInterval(tickId);
+  }
+  function draw(stay = false) {
+    clearInterval(tickId);
+    drag = null;
+    const phase = game?.stage || 'setup';
+    const skip = game && !['done','toast'].includes(phase);
+    app.innerHTML = `<div class="kiosk" data-stage="${phase}">${header()}
+      ${volatile ? '<p class="k-warning">Lokal lagring er slået fra. Hold spillet åbent.</p>' : ''}
+      <main class="${game?'k-turn':'k-start'}">
+        ${game ? stage() : startPage()}
+        ${skip ? action('skip','Spring runden over','arrow','k-link k-skip') : ''}
+      </main></div>`;
+    if (game?.deadline) {
+      tickId = setInterval(updateTimer,200);
+      updateTimer();
+    }
+    if (!stay) {
+      window.scrollTo(0,0);
+      app.querySelector('h1')?.focus({preventScroll:true});
+    }
+  }
+  function modal(title, content, ok = '', label = '') {
+    app.querySelector('dialog')?.remove();
+    const dialog = document.createElement('dialog');
+    dialog.className = 'modal k-modal';
+    dialog.setAttribute('aria-labelledby','k-title');
+    dialog.innerHTML = `<div class="k-dialoghead"><h2 id="k-title">${title}</h2>
+      ${action('dismiss','','close','k-link','aria-label="Luk"')}</div>${content}
+      ${ok ? primary(ok,label,`data-value="${game.index}"`) : ''}
+      ${action('dismiss',ok?'Annuller':'Tilbage til spillet','','k-dismiss')}`;
+    app.querySelector('.kiosk').append(dialog);
+    dialog.onclose = () => dialog.remove();
+    dialog.showModal();
+  }
+  function rules() {
+    modal('Spilleregler',`<ol class="k-rules">
+      <li>Giv telefonen til indkøberen. Kun indkøberen må se missionen og vælge to varer.</li>
+      <li>Godkend købet og riv bonen af. Vend nu skærmen mod bordet.</li>
+      <li>Alle andre viser samtidig 1, 2 eller 3 fingre for deres bud. Man kan altid sige pas.</li>
+      <li>Afslør missionen. Indkøberen forsvarer købet med sin bedste røverhistorie. Timeren er frivillig.</li>
+      <li>Værten giver ét point for hvert rigtigt gæt. Gætter alle rigtigt, kan indkøberen udbringe en frivillig fællesskål.</li>
+    </ol><p>Øl, sodavand eller et løftet glas er lige godt. Det er altid okay at springe over.</p>
+    ${game && game.stage!=='done' ? action('reset','Start et nyt spil','users','k-dismiss') : ''}`);
+  }
+  function commit(next, sameScreen = false) {
+    if (!next || next === game) return;
+    game = next;
+    // The persisted phase is never private. Even a crash must resume at handoff.
+    write(KEY,step(game,'hide'));
+    draw(sameScreen);
+  }
+  function start(demo) {
+    try {
+      const names = draft.names.map(n=>n.trim()).filter(Boolean);
+      const next = newGame(names,draft.mode,draft.timed,demo);
+      write(DRAFT,setup(names,draft.mode,draft.timed));
+      commit(next);
+    } catch (error) {
+      const box = app.querySelector('#k-error');
+      box.hidden = false;
+      box.textContent = error.message;
+      const seen = new Set();
+      const index = draft.names.findIndex(n=>{
+        const key = n.toLocaleLowerCase('da-DK').trim();
+        if (!key || seen.has(key)) return true;
+        seen.add(key);
+        return false;
+      });
+      app.querySelector(`[data-player="${Math.max(index,0)}"]`)?.focus();
+    }
+  }
+  function protect() {
+    if (!active || game?.stage !== 'secret') return;
+    game = step(game,'hide');
+    draw();
+  }
+  window.addEventListener('blur',protect);
+  window.addEventListener('pagehide',protect);
+  window.addEventListener('pageshow',event=>{ if (event.persisted) protect(); });
+  document.addEventListener('freeze',protect);
+  document.addEventListener('visibilitychange',()=>{
+    if (document.hidden || document.visibilityState === 'hidden') protect();
+    else if (active) updateTimer();
+  });
+  function act(id,value) {
+    switch (id) {
+      case 'back': protect(); leave(); return;
+      case 'rules': rules(); return;
+      case 'audio': {
+        toggleSound();
+        const button = app.querySelector('[data-action="audio"]');
+        button.innerHTML = icon(hasSound()?'volume':'mute');
+        button.setAttribute('aria-label',hasSound()?'Slå lyd fra':'Slå lyd til');
+        return;
+      }
+      case 'dismiss': app.querySelector('dialog')?.close(); return;
+      case 'standing': modal('Stillingen',table()+action('reset','Start et nyt spil','users','k-dismiss')); return;
+      case 'reset': modal('Begynd forfra?', '<p>Pointene fra denne omgang forsvinder. I beholder navnene.</p>','edit','Start forfra'); return;
+      case 'edit':
+        draft = setup(game.names,game.mode,game.timed);
+        write(DRAFT,draft);write(KEY,null);game=null;draw();return;
+      case 'add': case 'remove':
+        if (id==='add' && draft.names.length < 8) draft.names.push('');
+        else if (id==='remove' && draft.names.length > 3) draft.names.splice(value,1);
+        write(DRAFT,draft);draw(true);
+        if (id==='add') app.querySelector(`[data-player="${draft.names.length-1}"]`)?.focus();
+        return;
+      case 'start': case 'demo': start(id==='demo');return;
+      case 'inspire': {
+        const r = game.rounds[game.index], scene = SCENARIOS[r.scenario], m = scene.missions[r.answer];
+        modal('Sådan kunne det gå',m.pairs.map((pair,i)=>
+          `<p><b>${pair.map(n=>scene.items[n]).join(' + ')}</b><br>“${m.examples[i]}”</p>`).join(''));
+        return;
+      }
+      case 'skip': modal('Spring runden over?', '<p>Ingen får point for denne runde.</p>','skip-ok','Ja, spring over');return;
+      case 'skip-ok': id='skip';break;
+    }
+    const next = step(game,id,value);
+    if (next === game) return;
+    if (id==='tear') tone(540);
+    if (id==='award' && game.guessed.length) tone(820);
+    if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed));
+    const local = ['pick','guess','timer'].includes(id);
+    commit(next,local);
+    if (local) app.querySelector(`[data-action="${id}"]${Number.isInteger(value)?`[data-value="${value}"]`:''}`)?.focus({preventScroll:true});
+  }
+  function tap(id,value,event) {
+    // Ignore a second physical tap landing on a newly mounted control at the same spot.
+    const now = performance.now();
+    const previous = lastTap;
+    if (previous && event.detail!==0 && now-previous.time < 380 &&
+        Math.hypot(previous.x-event.clientX,previous.y-event.clientY)<25 &&
+        (previous.stage!==game?.stage || previous.id==='award' || previous.id==='skip-ok')) return;
+    lastTap = {time:now,x:event.clientX,y:event.clientY,stage:game?.stage,id};
+    act(id,value);
+  }
+  app.addEventListener('click',event=>{
+    if (!active) return;
+    event.stopImmediatePropagation();
+    const b = event.target.closest('button[data-action]');
+    if (!b || b.disabled || !app.contains(b)) return;
+    event.preventDefault();
+    tap(b.dataset.action,Number(b.dataset.value),event);
+  });
+  app.addEventListener('input',event=>{
+    if (!active || game) return;
+    const input=event.target;
+    if (input.hasAttribute('data-player')) draft.names[Number(input.dataset.player)] = input.value;
+    if (input.name==='mode') draft.mode = input.value;
+    if (input.name==='timed') draft.timed = input.checked;
+    app.querySelector('#k-error').hidden = true;
+    write(DRAFT,draft);
+  });
+  app.addEventListener('keydown',event=>{
+    if (active && !game && event.key==='Enter' && event.target.hasAttribute('data-player')) {
+      const next = app.querySelector(`[data-player="${Number(event.target.dataset.player)+1}"]`);
+      if (next) { event.preventDefault(); next.focus(); }
+    }
+  });
+  app.addEventListener('submit',event=>{
+    if (!active) return;
+    event.stopImmediatePropagation();
+    event.preventDefault();
+    if (!game) start(false);
+  });
+  app.addEventListener('pointerdown',event=>{
+    const paper = event.target.closest('.k-tear');
+    if (!active || !paper || !event.isPrimary || event.button!==0) return;
+    paper.setPointerCapture(event.pointerId);
+    drag={paper,id:event.pointerId,x:event.clientX,y:event.clientY};
+  });
+  app.addEventListener('pointermove',event=>{
+    if (drag?.id!==event.pointerId) return;
+    const dx = Math.min(115,Math.max(-115,event.clientX-drag.x));
+    drag.paper.style.transform=`translateX(${dx*.45}px) rotate(${dx*.035}deg)`;
+  });
+  function endDrag(event) {
+    if (drag?.id!==event.pointerId) return;
+    const {paper,x,y}=drag;
+    drag=null;
+    paper.style.transform='';
+    if (event.type==='pointerup' && Math.hypot(event.clientX-x,event.clientY-y)>58) tap('tear',null,event);
+  }
+  for(const name of ['pointerup','pointercancel','lostpointercapture']) app.addEventListener(name,endDrag);
+
+  return {card,open(){
+    active=true;
+    if (!volatile) game=restore(read(KEY));
+    if (!game && (!volatile || !draft)) draft=loadDraft();
+    document.title='Kvitteringen, tak! · Druk!';
+    document.documentElement.classList.add('k-open');
+    document.querySelector('meta[name=theme-color]').content='#073e34';
+    draw();
+  }, close(){
+    protect();
+    active=false;lastTap=null;drag=null;clearInterval(tickId);
+    document.documentElement.classList.remove('k-open');
+    document.querySelector('meta[name=theme-color]').content='#0d0d12';
+  }};
+}

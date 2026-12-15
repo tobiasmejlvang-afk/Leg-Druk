@@ -18,10 +18,25 @@ node scripts/build.mjs
 node scripts/serve.mjs dist
 ```
 
+## Kvitteringen, tak!
+
+Åbn **Spilpakker → Kvitteringen, tak! → Spil med pakken**. Genvejen `/#kvitteringen` åbner spillet direkte på den lokale server. En bærbar udgave med hele appen i én HTML-fil kan bygges med `node scripts/portable.mjs`. Den åbner på kioskspillet og behøver hverken server eller netforbindelse.
+
+Værten indtaster 3–8 forskellige navne. En festtest har seks runder. Med **Én tur til hver** får alle en tur som indkøber. Knappen **Prøv eksemplet med en første date** lader første spiller afprøve en på forhånd kendt mission. Vælg **Start spillet** for at blande alle missioner.
+
+1. Ræk telefonen videre. Indkøberen trykker **Jeg er klar**, vælger to varer og godkender.
+2. Stryg hen over bonen eller tryk **Riv kvitteringen af**, og vis så skærmen til bordet. De andre viser samtidig 1, 2 eller 3 fingre.
+3. Afslør svaret og hør historien. Timeren er frivillig. Efter afsløringen kan I også læse to eksempler på køb.
+4. Værten markerer de rigtige gæt og godkender. Hvert rigtigt gæt giver ét point. Hvis alle gætter rigtigt, er en fællesskål valgfri. Alle kan sige pas.
+
+Tryk på rundetallet for at se stillingen eller begynde forfra. I kan forlade pakken og fortsætte fra spilvælgeren. Navne, køb og point gemmes separat i denne browser under `leg-druk.kiosk.v1` og `leg-druk.kiosk.v1.setup`. Brug samme fil eller webadresse og samme browser for at fortsætte. Flytning af HTML-filen, privat browsing eller begrænsninger på lokal lagring kan påvirke dette. Den fælles apps JSON-eksport omfatter ikke kioskspillet.
+
+Spillet skjuler facit i brugerfladen. Der er ingen adgangskode, og en person med adgang til browserens lagring kan læse den gemte omgang. Et afbrudt hemmeligt valg gemmes med den neutrale overdragelse som startskærm.
+
 ## Det kan appen
 
 - Seks spilmotorer: Lucky Spin med sekventielt hjulstop, to terninger, roulette, kort, 12 Mystery Boxes og Random, som vælger næste motor.
-- Fire spilpakker med 67 originale danske kort: Party Starter, Kontrolleret kaos, Bare os to og Bordets klassikere.
+- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med seks scenarier.
 - 2–16 spillere, individuelle ture, 3/5/10/20 runder, fem intensitetsniveauer, pause og spring over.
 - Smart Random udtømmer den relevante pulje før gentagelser og balancerer kategorier pr. spiller, når motoren ikke vælger en kategori.
 - Action Board med drag-and-drop, tastaturvenlige flytteknapper, spillerfordeling, filtre, kortvisning og gennemført-status.
@@ -57,6 +72,9 @@ Designmaterialets fem koncepter er fortolket til én samlet app. Studio bygger i
 
 ## Struktur
 
+- `src/kiosk/` indeholder spillets regler, scenarier, visninger og typografi. Spilvælgeren genbruger den fælles pakkekomponent, og spillet bruger appens knapper, ikoner, lyd og bevægelsesindstillinger.
+- `tests/kiosk.test.mjs` tester spillereglerne. Kør begge testsæt med `node --test tests/engine.test.mjs tests/kiosk.test.mjs`.
+
 - `src/data.js` – spilpakker, kort, kategorier og motorer.
 - `src/engine.js` – spiltilstand, kortpulje, ture, lagring og importvalidering.
 - `src/app.js` – brugerflade, animationer, timer og interaktioner.
@@ -64,5 +82,5 @@ Designmaterialets fem koncepter er fortolket til én samlet app. Studio bygger i
 - `tests/engine.test.mjs` – tests af centrale spilregler og datahåndtering.
 - `sw.js` – offline-cache for appens kernefiler.
 
-Alle kort og al kode er lavet til dette projekt. Google Fonts: DM Sans og Barlow Condensed (SIL Open Font License), med systemskrifter som fallback.
+DM Sans, Barlow Condensed, Lilita One og IBM Plex Mono ligger lokalt med licenser i `public/fonts/`. Bonfiguren er en original AI-genereret illustration til pakken.
 

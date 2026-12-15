@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: 22
       - run: node --check src/app.js
-      - run: node --test tests/engine.test.mjs
+      - run: npm test
       - run: node scripts/build.mjs
       - run: node scripts/build.mjs --docs
       - run: git diff --exit-code -- docs
