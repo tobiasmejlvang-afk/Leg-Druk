@@ -1,4 +1,5 @@
-import { MOODS, newGame, publicSlip, restore, step } from './engine.js';
+import { MOODS, LEVELS, LIMIT, preview, sum, validMix, newGame, publicSlip, restore, step } from './engine.js';
+import { openMixer, roundText } from './mixer.js';
 import { SCENARIOS } from './scenarios.js';
 import { celebrate, motionAllowed } from './effects.js';
 
@@ -27,6 +28,11 @@ const compounds = new Map(`
   vingummi-hjerter chokolade-stang engangs-håndvarmer fiske-frikadeller chokolade-mønter
   krydsords-blyant chokolade-hjerter klistermærke-ark bogstav-lakrids
   trekant-sandwich lakrids-konfekt kranse-kage-stykke kondolence-kort hånd-ventilator mini-marshmallows
+  køleskabs-magnet pålægs-chokolade sodavands-flaske bordtennis-bolde opvaske-børster
+  lakrids-stænger rugbrøds-boller chokolade-plade chokolade-frøer sikkerheds-nåle
+  mynte-pastiller grøntsags-sandwich chokolade-croissant oplader-ledning aluminiums-folie
+  indretnings-blad arbejds-handsker papir-tallerken franskbrøds-bolle kartoffel-kager
+  kartoffel-chips fødselsdags-kort sukker-stjerner
 `.trim().split(/\s+/).map(word => [word.replaceAll('-', ''), word.replaceAll('-', '&shy;')]));
 const keyLabel = item => item.split(' ').map(word => compounds.get(word) ?? word).join(' ');
 
@@ -40,16 +46,20 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       toast('Lagring er slået fra. Hold spillet åbent, så I ikke mister jeres point.');
     }
   }
-  function setup(names = [], mode = 'six', timed = true, level = 'mixed') {
+  function setup(names = [], mode = 'six', timed = true, level = 'mixed', options = {}) {
     names = names.slice(0,8);
     while (names.length < 3) names.push('');
-    return {names, mode, timed, level:typeof level === 'string' && Object.hasOwn(MOODS,level) ? level : 'mixed'};
+    const mix = level==='custom' && validMix(options.mix) ? options.mix : null;
+    if (!mix && (typeof level !== 'string' || !Object.hasOwn(MOODS,level))) level = 'mixed';
+    const data = {names, mode, timed, level, mix, amount:options.amount};
+    if (!['six','each','custom'].includes(mode) || !preview(data,names.length)) data.mode='six';
+    return data;
   }
   function loadDraft() {
     try {
       const d = JSON.parse(read(DRAFT));
       if (Array.isArray(d?.names) && d.names.every(n => typeof n === 'string' && n.length <= 24))
-        return setup(d.names, d.mode === 'each' ? 'each' : 'six', d.timed !== false, d.level);
+        return setup(d.names, d.mode, d.timed !== false, d.level, d);
     } catch { /* Start on an empty slip after a bad save. */ }
     const names = team();
     return setup(names.length <= 8 ? names : []);
@@ -93,15 +103,25 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       ${removable ? action('remove','','close','k-remove',`data-value="${i}" aria-label="Fjern spiller ${i+1}"`) : ''}
     </div>`;
   }
+  const recipe = () => preview(draft,Math.max(3,draft.names.filter(n=>n.trim()).length));
+  const describeMix = mix => mix.map((n,i)=>{
+    const word = n===1 ? ['hyggelig','fræk','grænseoverskridende'][i] : MOODS[LEVELS[i]].label.toLowerCase();
+    return n ? n+' '+word : '';
+  }).filter(Boolean).join(' · ');
   function levelLabel() {
+    const mix = recipe();
+    if (draft.level==='custom') {
+      return `<span><small>Egen blanding · ${roundText(sum(mix))}</small><strong>${describeMix(mix)}</strong></span><b>Skift ${icon('arrow')}</b>`;
+    }
     const mood = MOODS[draft.level];
     const count = SCENARIOS.filter(s => draft.level === 'mixed' || s.level === draft.level).length;
     const title = draft.level === 'mixed' ? 'Blandet · alle niveauer' : mood.label;
     return `${icon(mood.icon)}<span><small>Missioner · ${count} scenarier</small>${title}</span><b>Skift ${icon('arrow')}</b>`;
   }
   function demoLabel() {
-    if (draft.level === 'cheeky') return 'Prøv eksemplet med desserten';
-    if (draft.level === 'wild') return 'Prøv eksemplet fra swingerklubben';
+    const level = draft.level==='custom' ? LEVELS[recipe().findIndex(Boolean)] : draft.level;
+    if (level === 'cheeky') return 'Prøv eksemplet med desserten';
+    if (level === 'wild') return 'Prøv eksemplet fra swingerklubben';
     return 'Prøv eksemplet med en første date';
   }
   const choices = Object.keys(MOODS);
@@ -110,7 +130,25 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       const {label, hint, icon: symbol} = MOODS[key];
       return action('level', `${icon(symbol)}<span>${label}<small>${hint}</small></span>${check()}`,'','k-mood',
         `data-value="${i}" aria-pressed="${draft.level === key}"`);
-    }).join('')}</div>`);
+    }).join('')}</div>${action('mix','Bland selv','dice','k-blend','aria-haspopup="dialog"')}`);
+  }
+  function openBlend() {
+    openMixer(app.querySelector('.kiosk'), recipe(), icon, mix=>{
+      draft.mode='custom';
+      draft.amount=sum(mix);
+      draft.level='custom';
+      draft.mix=mix;
+      write(DRAFT,draft);
+      draw(true);
+      app.querySelector('.k-length [data-action="mix"]').focus({preventScroll:true});
+    });
+  }
+  function refreshSetup() {
+    app.querySelector('[data-action="levels"]').innerHTML=levelLabel();
+    app.querySelector('[data-action="demo"]').textContent=demoLabel();
+    const custom = app.querySelector('.k-length [data-action="mix"]');
+    custom.setAttribute('aria-pressed',String(draft.mode==='custom'));
+    custom.textContent=draft.mode==='custom' ? roundText(draft.amount) : 'Vælg selv';
   }
   function startPage() {
     return `<div class="k-intro">
@@ -125,9 +163,12 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       <div class="k-names">${draft.names.map(inputRow).join('')}</div>
       ${draft.names.length < 8 ? action('add','Tilføj spiller','plus','k-add') : ''}
       ${action('levels',levelLabel(),'','k-level','aria-haspopup="dialog"')}
-      <fieldset class="k-length"><legend>Spillængde</legend>
-        <div>${[['six','Festtest · 6 runder'],['each','Én tur til hver']].map(([value,label]) =>
-          `<label><input type="radio" name="mode" value="${value}" ${draft.mode===value?'checked':''}><span>${label}</span></label>`).join('')}</div>
+      <fieldset class="k-length"><legend>Antal runder</legend>
+        <div>${[['six','6 runder'],['each','Én tur til hver']].map(([value,label]) =>
+          `<label><input type="radio" name="mode" value="${value}" ${draft.mode===value?'checked':''}><span>${label}</span></label>`).join('')}
+          ${action('mix',draft.mode==='custom'?roundText(draft.amount):'Vælg selv','','k-choose',
+            `aria-pressed="${draft.mode==='custom'}" aria-haspopup="dialog" aria-label="Vælg antal runder og bland selv"`)}
+        </div>
       </fieldset>
       <label class="k-time">${icon('clock')} 10 sekunders taletid<input type="checkbox" role="switch" name="timed" ${draft.timed?'checked':''}><span></span></label>
       <div id="k-error" role="alert" hidden></div>
@@ -233,7 +274,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
         const leaders = game.names.filter((_,i)=>game.scores[i]===Math.max(...game.scores));
         return `<div class="k-sheet"><article class="k-paper k-final">${icon('trophy')}
           ${heading(leaders.length===1 ? esc(leaders[0])+' vinder!' : 'Delt førsteplads!')}
-          ${table()}<div class="k-print"><b>Tak for i aften!</b><span>${game.rounds.length} runder</span></div>
+          ${table()}<div class="k-print"><b>Tak for i aften!</b><span>${roundText(game.rounds.length)}</span></div>
         </article></div>${primary('again','Spil igen med samme hold')}
         ${action('edit','Skift missioner, hold eller spillængde','users','k-link')}`;
       }
@@ -287,7 +328,9 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
   }
   function rules() {
     const mood = MOODS[game?.level ?? draft.level];
-    modal('Spilleregler',`<p><b>${mood.label}.</b> ${mood.hint} Værten kan skifte niveau på startskærmen. I en blandet festtest får I to runder på hvert niveau. Ved genkamp fortsætter I gennem bunken.</p>
+    const detail = mood ? `<b>${mood.label}.</b> ${mood.hint}` :
+      `<b>Egen blanding</b> · ${describeMix(game?.mix ?? recipe())}.`;
+    modal('Spilleregler',`<p>${detail} Tryk på »Vælg selv« på startskærmen for at tilpasse antal og blanding. Ved genkamp fortsætter I med ubrugte scenarier på hvert niveau.</p>
     <ol class="k-rules">
       <li>Giv telefonen til indkøberen. Kun indkøberen må se missionen og vælge to varer.</li>
       <li>Godkend købet og riv bonen af. Vend nu skærmen mod bordet.</li>
@@ -308,8 +351,10 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
   function start(demo) {
     try {
       const names = draft.names.map(n=>n.trim()).filter(Boolean);
-      const next = newGame(names,draft.mode,draft.timed,demo,draft.level);
-      write(DRAFT,setup(names,draft.mode,draft.timed,draft.level));
+      const next = newGame(names,draft.mode,draft.timed,demo,draft.level,{
+        amount:draft.amount, mix:draft.level==='custom' ? recipe() : null
+      });
+      write(DRAFT,setup(names,draft.mode,draft.timed,draft.level,next));
       commit(next);
       celebrate(app.querySelector('.kiosk'),'pass',false);
     } catch (error) {
@@ -344,11 +389,16 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       case 'back': protect(); leave(); return;
       case 'rules': rules(); return;
       case 'levels': chooseLevel(); return;
+      case 'mix': openBlend();return;
       case 'level': {
+        if (draft.mode==='custom' && draft.amount>LIMIT && choices[value]!=='mixed') {
+          toast(`Kun ${LIMIT} scenarier på ét niveau. Antallet er sat til ${LIMIT}.`);
+          draft.amount=LIMIT;
+        }
         draft.level = choices[value];
+        draft.mix = null;
         write(DRAFT,draft);
-        app.querySelector('[data-action="levels"]').innerHTML = levelLabel();
-        app.querySelector('[data-action="demo"]').textContent = demoLabel();
+        refreshSetup();
         app.querySelector('dialog').close();
         return;
       }
@@ -373,7 +423,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       case 'standing': modal('Stillingen',table()+action('reset','Start et nyt spil','users','k-dismiss')); return;
       case 'reset': modal('Begynd forfra?', '<p>Pointene fra denne omgang forsvinder. I beholder navnene.</p>','edit','Start forfra'); return;
       case 'edit':
-        draft = setup(game.names,game.mode,game.timed,game.level);
+        draft = setup(game.names,game.mode,game.timed,game.level,game);
         write(DRAFT,draft);write(KEY,null);game=null;draw();return;
       case 'add': case 'remove':
         if (id==='add' && draft.names.length < 8) draft.names.push('');
@@ -398,7 +448,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     if (id==='guess' && next.guessed.includes(value)) cue='coin';
     if (next.stage==='handoff') cue='pass';
     if (next.stage==='toast' || (next.stage==='done' && next.scores.some(Boolean))) cue='win';
-    if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed,next.level));
+    if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed,next.level,next));
     const local = ['pick','guess','timer'].includes(id);
     commit(next,local);
     const choice = local ? app.querySelector(`[data-action="${id}"]${Number.isInteger(value)?`[data-value="${value}"]`:''}`) : null;
@@ -427,7 +477,8 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     if (!active || game) return;
     const input=event.target;
     if (input.hasAttribute('data-player')) draft.names[Number(input.dataset.player)] = input.value;
-    if (input.name==='mode') draft.mode = input.value;
+    if (input.name==='mode') {draft.mode = input.value;refreshSetup();}
+    if (input.hasAttribute('data-player') && draft.mode==='each' && draft.level==='custom') refreshSetup();
     if (input.name==='timed') draft.timed = input.checked;
     app.querySelector('#k-error').hidden = true;
     write(DRAFT,draft);

@@ -22,16 +22,24 @@ node scripts/serve.mjs dist
 
 Åbn **Spilpakker → Kvitteringen, tak! → Spil med pakken**. Genvejen `/#kvitteringen` åbner spillet direkte på den lokale server. En bærbar udgave med hele appen i én HTML-fil kan bygges med `node scripts/portable.mjs`. Den åbner på kioskspillet og behøver hverken server eller netforbindelse.
 
-Værten indtaster 3–8 forskellige navne og trykker på **Skift** ved **Missioner**. En festtest har seks runder. Med **Én tur til hver** får alle en tur som indkøber. Vælg **Start spillet** for at trække en hemmelig mission. Prøveknappen nedenunder giver en kendt første mission på det valgte niveau.
+Værten indtaster 3–8 forskellige navne. En festtest har som standard seks runder. Med **Én tur til hver** får alle en tur som indkøber. Vælg **Start spillet** for at trække en hemmelig mission. Prøveknappen nedenunder giver en kendt første mission på et af de valgte niveauer.
+
+Tryk på **Vælg selv** under **Antal runder**. I **Bland selv** kan du skrive tal direkte eller bruge plus og minus.
+
+- Ret det samlede antal for at fordele runderne på de valgte niveauer. Tryk på fluebenene for at vælge niveauerne og fordele runderne ligeligt.
+- Ret tallene på de enkelte niveauer for selv at bestemme fordelingen. Fem hyggelige, tre frække og nul grænseoverskridende giver fx otte runder i blandet rækkefølge.
+- Vælg **Brug 8 runder** for at gemme eksemplet. Krydset lukker vinduet uden at ændre opsætningen. Tallene gemmes sammen med holdet i denne browser.
+
+En omgang kan have 1–306 runder med højst 102 pr. niveau. Under **Skift** kan du også vælge en af de fire faste indstillinger.
 
 | Missioner | Indhold | Scenarier |
 |---|---|---:|
-| Hyggelige | Skæve hverdagsuheld og søde påfund | 52 |
-| Frække | Flirt, pinlige dates og frække hentydninger | 52 |
-| Grænseoverskridende | Sex, tabuer og grove røverhistorier | 52 |
-| Blandet (standard) | Alle tre niveauer, to runder af hver i en festtest | 156 |
+| Hyggelige | Skæve hverdagsuheld og søde påfund | 102 |
+| Frække | Flirt, pinlige dates og frække hentydninger | 102 |
+| Grænseoverskridende | Sex, tabuer og grove røverhistorier | 102 |
+| Blandet (standard) | Alle tre niveauer, to runder af hver i en festtest | 306 |
 
-Niveauet gælder hele scenariet med seks varer, tre mulige missioner og to forsvar pr. mission. Alle 15 varekombinationer er tilladt. Ved **Spil igen med samme hold** beholder I niveauet og fortsætter gennem bunken af ubrugte scenarier, også efter genindlæsning. Først når bunken er tom, blandes den igen. Vil I vælge et andet niveau, kan I skifte fra resultatskærmen og beholde navnene.
+Niveauet gælder hele scenariet med seks varer, tre mulige missioner og to forsvar pr. mission. Alle 15 varekombinationer er tilladt. Ved **Spil igen med samme hold** beholder I antal og fordeling. Hvert niveau har sin egen bunke, som først blandes igen, når alle scenarier på niveauet er brugt. I kan også ændre fordelingen fra resultatskærmen og beholde navnene.
 
 Brug højttaleren til at slå kasselydene til eller fra. I **Spilleregler** kan I ændre appens indstilling for animationer. Spillet følger også enhedens indstilling for reduceret bevægelse.
 
@@ -47,7 +55,7 @@ Spillet skjuler facit i brugerfladen. Der er ingen adgangskode, og en person med
 ## Det kan appen
 
 - Seks spilmotorer: Lucky Spin med sekventielt hjulstop, to terninger, roulette, kort, 12 Mystery Boxes og Random, som vælger næste motor.
-- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med 156 scenarier og 468 missioner.
+- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med 306 scenarier og 918 missioner.
 - 2–16 spillere, individuelle ture, 3/5/10/20 runder, fem intensitetsniveauer, pause og spring over.
 - Smart Random udtømmer den relevante pulje før gentagelser og balancerer kategorier pr. spiller, når motoren ikke vælger en kategori.
 - Action Board med drag-and-drop, tastaturvenlige flytteknapper, spillerfordeling, filtre, kortvisning og gennemført-status.

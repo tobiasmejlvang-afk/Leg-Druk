@@ -1,19 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MOODS, newGame, publicSlip, restore, step } from '../src/kiosk/engine.js';
+import { MOODS, LEVELS, LIMIT, distribute, newGame, publicSlip, restore, step } from '../src/kiosk/engine.js';
 import { SCENARIOS } from '../src/kiosk/scenarios.js';
 
 const team = ['Tobias', 'Liv', 'Bo'];
 const reload = state => restore(JSON.stringify(state));
 const buy = state => step(step(step(step(state, 'ready'), 'pick', 0), 'pick', 1), 'confirm');
 
-test('156 distinct scenarios, 468 different missions and 936 examples use valid goods', () => {
-  assert.equal(SCENARIOS.length, 156);
+test('306 distinct scenarios, 918 different missions and 1836 examples use valid goods', () => {
+  assert.equal(SCENARIOS.length, 306);
+  assert.equal(LIMIT, 102);
   const normalize = s => s.trim().toLocaleLowerCase('da-DK');
   const allMissions = SCENARIOS.flatMap(s=>s.missions);
-  assert.equal(new Set(allMissions.map(m=>normalize(m.text))).size,468);
-  assert.equal(new Set(allMissions.flatMap(m=>m.examples.map(normalize))).size,936);
-  assert.equal(new Set(SCENARIOS.map(s=>s.items.map(normalize).sort().join('|'))).size,156);
+  assert.equal(new Set(allMissions.map(m=>normalize(m.text))).size,918);
+  assert.equal(new Set(allMissions.flatMap(m=>m.examples.map(normalize))).size,1836);
+  assert.equal(new Set(SCENARIOS.map(s=>s.items.map(normalize).sort().join('|'))).size,306);
   assert.equal(new Set(SCENARIOS.map(s=>s.theme)).size,4);
   for (const scene of SCENARIOS) {
     assert.equal(scene.items.length, 6);
@@ -59,9 +60,10 @@ test('the chosen level applies to all options, examples and demo rounds', () => 
   assert.throws(() => newGame(team,'six',true,false,'unknown'));
   for (const level of ['cozy','cheeky','wild','mixed']) {
     const pool = SCENARIOS.filter(s => level==='mixed' || s.level===level);
-    assert.equal(pool.length,level==='mixed'?156:52);
+    assert.equal(pool.length,level==='mixed'?306:102);
     assert.equal(new Set(pool.map(s=>s.theme)).size,4);
-    const additions=SCENARIOS.slice(56).filter(s=>level==='mixed'||s.level===level);
+    const additions=SCENARIOS.slice(156).filter(s=>level==='mixed'||s.level===level);
+    assert.equal(additions.length,level==='mixed'?150:50);
     assert.equal(new Set(additions.map(s=>s.theme)).size,4);
     const game = newGame(team,'six',true,true,level);
     assert.equal(game.rounds[0].scenario,MOODS[level].example);
@@ -77,7 +79,7 @@ test('the chosen level applies to all options, examples and demo rounds', () => 
 
 test('each level uses the whole bag before repeats, through two cycles with 3–8 players', () => {
   for (const level of Object.keys(MOODS)) {
-    const size = level === 'mixed' ? 156 : 52;
+    const size = level === 'mixed' ? 306 : 102;
     for (const n of [3,4,5,6,7,8]) {
       const names = Array.from({length:n},(_,i)=>'Ven '+i);
       let s = newGame(names,n===6?'six':'each',true,false,level);
@@ -105,7 +107,7 @@ test('each level uses the whole bag before repeats, through two cycles with 3–
 });
 
 test('a saved 56-scene game adds the new stock once without replacing its current round', () => {
-  const old = { ...newGame(team), level:undefined, remaining:[9,10,14,30],
+  const old = { ...newGame(team), level:undefined, catalogSize:undefined, remaining:[9,10,14,30],
     rounds:[17,20,45,38,12,52].map(scenario=>({scenario,answer:1,order:[2,0,1]})),
     stage:'vote', picked:[2,3], scores:[0,1,1], index:1 };
   const migrated=reload(old);
@@ -113,7 +115,7 @@ test('a saved 56-scene game adds the new stock once without replacing its curren
   assert.deepEqual(migrated.scores,old.scores);
   assert.deepEqual(publicSlip(migrated),publicSlip(old));
   assert.equal(migrated.level,'mixed');
-  assert.deepEqual(migrated.remaining,[...old.remaining,...Array.from({length:100},(_,i)=>56+i)]);
+  assert.deepEqual(migrated.remaining,[...old.remaining,...Array.from({length:250},(_,i)=>56+i)]);
   assert.deepEqual(reload(migrated),migrated);
 });
 
@@ -126,7 +128,7 @@ test('a saved eight-player v1 game still has the same clue, receipt, answer and 
   assert.deepEqual(publicSlip(saved),{items:['gaffatape','makrel i tomat'],
     options:['Bliv venner med naboens kat','Red en første date','Lap en utæt campingvogn']});
   assert.deepEqual(saved.scores,legacy.scores);
-  assert.equal(saved.remaining.length,150);
+  assert.equal(saved.remaining.length,300);
   assert.deepEqual(reload(saved),saved);
   assert.equal(reload({...legacy,stage:'secret'}).stage,'handoff');
 });
@@ -264,9 +266,83 @@ test('damaged saves fail closed', () => {
   for (const invalid of [
     { stage: 'vote' }, { index: 6 }, { picked: [1, 1] }, { picked: [-1] }, { scores: [1, 2, 3] },
     { deadline: 'bad' }, { rounds: [] }, { stage: 'done' }, { guessed: [1] }, { mode: 'other' },
-    { remaining:[1,1] }, { remaining:[-1] }, { remaining:[156] }, { remaining:'bad' },
+    { remaining:[1,1] }, { remaining:[-1] }, { remaining:[306] }, { remaining:'bad' },
     { level:'invalid' }, { level: ['mixed'] }, { level:'__proto__' },
     { rounds: state.rounds.map(r => ({ ...r, order: [0, 0, 2] })) },
     { rounds: state.rounds.map(r => ({ ...r, answer: 9 })) }
   ]) assert.equal(reload({ ...state, ...invalid }), null);
+});
+
+test('156-scene saves retain the exact round and gain only the allowed new scenes', () => {
+  for (const level of Object.keys(MOODS)) {
+    const stock = SCENARIOS.slice(0,156).map((s,id)=>({s,id})).filter(({s})=>level==='mixed'||s.level===level);
+    const old = {names:team, mode:'six', level, timed:false, index:1, stage:'vote', deadline:null,
+      picked:[0,1], guessed:[], scores:[0,1,1], remaining:stock.slice(-3).map(({id})=>id),
+      rounds:stock.slice(0,6).map(({id})=>({scenario:id,order:[2,0,1],answer:1}))};
+    const updated=reload(old);
+    assert.deepEqual(updated.rounds,old.rounds);
+    assert.deepEqual(publicSlip(updated),publicSlip(old));
+    assert.equal(updated.remaining.length,level==='mixed'?153:53);
+    assert.ok(updated.remaining.every(id=>level==='mixed'||SCENARIOS[id].level===level));
+    assert.deepEqual(reload(updated),updated);
+  }
+});
+
+test('a custom length is exact for every integer from 1 to 306', () => {
+  for (let amount=1; amount<=306; amount++) {
+    const s = newGame(team,'custom',true,false,'mixed',{amount});
+    assert.equal(s.rounds.length,amount);
+    assert.equal(new Set(s.rounds.map(r=>r.scenario)).size,amount);
+    assert.deepEqual(reload(s),s);
+  }
+});
+
+test('exact mixes survive a handoff, demo, rematches and independent per-level refills', () => {
+  for (const mix of [[1,0,0],[0,2,1],[0,0,1],[5,3,0],[0,0,102],[13,0,3],[1,17,96],[43,24,7],[102,102,102]]) {
+    const amount=mix.reduce((a,b)=>a+b);
+    let s = newGame(team,'custom',true,true,'custom',{amount,mix});
+    const seen=LEVELS.map(()=>[]);
+    for(let n=0;n<6;n++) {
+      assert.deepEqual(s.mix,mix);
+      assert.equal(s.amount,amount);
+      assert.equal(new Set(s.rounds.map(r=>r.scenario)).size,amount);
+      const actual=LEVELS.map((level,i)=>{
+        const ids=s.rounds.map(r=>r.scenario).filter(id=>SCENARIOS[id].level===level);
+        seen[i].push(...ids);
+        return ids.length;
+      });
+      assert.deepEqual(actual,mix);
+      s=reload(step(step(s,'ready'),'pick',2));
+      assert.equal(s.stage,'handoff');
+      assert.deepEqual(s.picked,[2]);
+      for (let i=0;i<amount;i++) s=step(s,'skip',i);
+      assert.equal(s.stage,'done');
+      s=step(reload(s),'again');
+      assert.deepEqual(s.scores,[0,0,0]);
+    }
+    for(const history of seen) {
+      for(let i=0;i<history.length;i+=LIMIT) {
+        const cycle=history.slice(i,i+LIMIT);
+        assert.equal(new Set(cycle).size,cycle.length);
+      }
+    }
+  }
+});
+
+test('total changes respect excluded levels, integer rounding and the capacity of each level', () => {
+  assert.deepEqual(distribute(8,[1,1,0]),[4,4,0]);
+  assert.deepEqual(distribute(16,[5,3,0]),[10,6,0]);
+  assert.deepEqual(distribute(120,[100,0,1]),[102,0,18]);
+  assert.deepEqual(distribute(306,[1,102,10]),[102,102,102]);
+  assert.equal(distribute(205,[0,1,1]),null);
+  for(const amount of [0,-1,1.3,307,'10',undefined]) {
+    assert.throws(()=>newGame(team,'custom',true,false,'mixed',{amount}));
+  }
+  for(const mix of [[0,0,0],[-1,4,0],[1,0,1],[3,0],[0,1.5,1.5],['3',0,0],[],null]) {
+    assert.throws(()=>newGame(team,'custom',true,false,'custom',{mix,amount:3}));
+  }
+  const game=newGame(team,'custom',false,false,'custom',{amount:3,mix:[3,0,0]});
+  assert.equal(reload({...game,amount:2}),null);
+  assert.equal(reload({...game,mix:[0,0,3]}),null);
+  assert.equal(reload({...game,catalogSize:-1}),null);
 });

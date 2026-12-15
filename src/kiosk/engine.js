@@ -23,72 +23,119 @@ export const MOODS = {
   wild: { label:'Grænseoverskridende', hint:'Sex, tabuer og grove røverhistorier.', icon:'bolt', example:13 },
   mixed: { label:'Blandet', hint:'Alle tre niveauer, også de groveste.', icon:'dice', example:0 }
 };
-const pools = Object.fromEntries(Object.keys(MOODS).map(level =>
-  [level, level === 'mixed' ? all : all.filter(id => intensity(id) === level)]));
+export const LEVELS = ['cozy', 'cheeky', 'wild'];
+const pools = LEVELS.map(level => all.filter(id => intensity(id) === level));
+export const LIMIT = Math.min(...pools.map(pool => pool.length));
+export const sum = parts => parts.reduce((a,b) => a+b, 0);
+export const validMix = parts => Array.isArray(parts) && parts.length === LEVELS.length &&
+  parts.every(n => inRange(n, LIMIT+1)) && sum(parts) > 0;
+const preset = level => LEVELS.map(key => Number(level === 'mixed' || key === level));
+const validLevel = level => typeof level === 'string' && Object.hasOwn(MOODS,level);
 
-function counts(ids, key) {
-  const result = {};
-  for (const id of ids) result[key(id)] = (result[key(id)] || 0) + 1;
+export function lengthFor(mode, teamSize, amount) {
+  return mode === 'each' ? teamSize : mode === 'six' ? 6 : amount;
+}
+
+// Rescale an exact recipe without introducing a level the host excluded.
+// Assign whole rounds by largest remainder, redistributing overflow at the cap.
+export function distribute(amount, weights, priority = [0,1,2]) {
+  if (!validMix(weights) || !Number.isInteger(amount) || amount < 1 ||
+      amount > weights.filter(Boolean).length * LIMIT) return null;
+  const result = [0,0,0];
+  let left = amount;
+  while (left) {
+    const active = priority.filter(i => weights[i] && result[i] < LIMIT);
+    const total = sum(active.map(i => weights[i]));
+    const targets = weights.map(v => left * v / total);
+    for (const i of active) {
+      const n = Math.min(LIMIT-result[i],Math.floor(targets[i]));
+      result[i] += n;
+      left -= n;
+    }
+    active.sort((a,b) => targets[b]%1 - targets[a]%1);
+    for (const i of active) {
+      if (left && result[i] < LIMIT) { result[i]++; left--; }
+    }
+  }
   return result;
 }
 
-// Keep shuffled order for ties. Prefer an unused level in the current game,
-// then balance the stock so a mixed bag never ends with just one level.
+export function preview({mode, level, amount, mix}, teamSize) {
+  return distribute(lengthFor(mode,teamSize,amount),level === 'custom' ? mix : preset(level));
+}
+
+export function exampleFor(level, mix) {
+  return level === 'custom' ? MOODS[LEVELS[mix.findIndex(Boolean)]].example : MOODS[level].example;
+}
+
 function prefer(ids, score) {
   const best = Math.max(...ids.map(score));
   return ids.filter(id => score(id) === best);
 }
 
-// Draw from a shuffled bag. Balance the four settings without making their
-// order predictable. Carry the unused scenes into "Spil igen med samme hold".
-function deal(count, demo, previous, level) {
-  const rounds = [];
-  const pool = pools[level];
-  let remaining = shuffled(previous?.remaining ?? pool);
+// Each level has its own shuffled bag. A heavily sampled level can refill
+// independently without discarding unused scenes from the other two.
+function deal(count, demo, previous, level, mix) {
+  const weights = level === 'custom' ? mix : preset(level);
+  const bags = pools.map((pool,i) => !weights[i] ? [] :
+    shuffled(previous ? previous.remaining.filter(id => intensity(id) === LEVELS[i]) : pool));
+  const order = shuffled([0,1,2]).sort((a,b) => bags[b].length - bags[a].length);
+  const quota = level === 'mixed' ? distribute(count, weights, demo ? [0,1,2] : order)
+    : level === 'custom' ? mix : distribute(count, weights);
+  const pending = [...quota];
+  const rounds = [], drawn = new Set(), themeCounts = {};
   const lastGame = new Set(previous?.rounds.map(r => r.scenario));
   let last = previous?.rounds.at(-1)?.scenario;
-  while (rounds.length < count) {
-    if (!remaining.length) remaining = shuffled(pool);
-    const drawn = rounds.map(r => r.scenario);
-    const eligible = remaining.filter(id => !drawn.includes(id));
-    const fresh = eligible.filter(id => !lastGame.has(id));
-    let choices = fresh.length ? fresh : eligible;
-    if (level === 'mixed') {
-      const used = counts(drawn, intensity), left = counts(remaining, intensity);
-      choices = prefer(choices, id => -(used[intensity(id)] || 0));
-      choices = prefer(choices, id => left[intensity(id)]);
-      if (last !== undefined) choices = prefer(choices, id => Number(intensity(id) !== intensity(last)));
+  const example = exampleFor(level, quota);
+  for (let turn=0;turn<count;turn++) {
+    const fixed = demo && turn === 0;
+    if (level === 'mixed' && bags.every(bag=>!bag.length)) {
+      for (let i=0;i<bags.length;i++) bags[i] = shuffled(pools[i]);
     }
-    const used = counts(drawn, theme), left = counts(remaining, theme);
-    choices = prefer(choices, id => -(used[theme(id)] || 0));
-    if (last !== undefined) choices = prefer(choices, id => Number(theme(id) !== theme(last)));
-    // Let any theme open the game, even if some have more scenes than others.
-    if (last !== undefined) choices = prefer(choices, id => left[theme(id)]);
-    const example = demo && rounds.length === 0;
-    const scenario = example ? MOODS[level].example : choices[0];
-    remaining = remaining.filter(n => n !== scenario);
-    const ids = SCENARIOS[scenario].missions.map((_, i) => i);
-    const answer = example ? 0 : shuffled(ids)[0];
-    rounds.push({ scenario, order: shuffled(ids), answer });
+    let active = shuffled([0,1,2]).filter(i => pending[i]);
+    // At a mixed-deck boundary finish the old cycle before opening a new bag.
+    if (level === 'mixed') active = prefer(active, i => Number(bags[i].length > 0));
+    // Give priority to the level furthest behind its share of the game.
+    active = prefer(active, i => pending[i]*count - quota[i]*(count-turn-1));
+    if (last !== undefined) active = prefer(active, i => Number(intensity(last) !== LEVELS[i]));
+    const i = fixed ? LEVELS.indexOf(intensity(example)) : active[0];
+    pending[i]--;
+    if (!bags[i].length) bags[i] = shuffled(pools[i]);
+    let eligible = bags[i].filter(id => !drawn.has(id));
+    const fresh = eligible.filter(id => !lastGame.has(id));
+    if (fresh.length) eligible=fresh;
+    eligible = prefer(eligible, id => -(themeCounts[theme(id)] || 0));
+    if (last !== undefined) eligible = prefer(eligible, id => Number(theme(id) !== theme(last)));
+    const scenario = fixed ? example : eligible[0];
+    bags[i].splice(bags[i].indexOf(scenario),1);
+    drawn.add(scenario);
+    themeCounts[theme(scenario)] = (themeCounts[theme(scenario)] || 0) + 1;
+    const ids = [0,1,2];
+    rounds.push({scenario, order:shuffled(ids), answer:fixed ? 0 : shuffled(ids)[0]});
     last = scenario;
   }
-  return { rounds, remaining };
+  return {rounds,remaining:bags.flat()};
 }
 
 function validSetup(names, mode, timed) {
   return Array.isArray(names) && names.length >= 3 && names.length <= 8 &&
     names.every(n => typeof n === 'string' && n.trim() && n.length <= 24) &&
     unique(names.map(n => n.trim().toLowerCase())) &&
-    ['six', 'each'].includes(mode) && typeof timed === 'boolean';
+    ['six', 'each', 'custom'].includes(mode) && typeof timed === 'boolean';
 }
 
-export function newGame(names, mode = 'six', timed = true, demo = false, level = 'mixed', previous = null) {
+export function newGame(names, mode = 'six', timed = true, demo = false, level = 'mixed', options = {}) {
   const team = names.map(name => name.trim());
   if (!validSetup(team, mode, timed)) throw new Error('Skriv 3–8 forskellige navne på højst 24 tegn hver.');
-  if (typeof level !== 'string' || !Object.hasOwn(MOODS, level)) throw new Error('Vælg et niveau for missionerne.');
-  const prior = !demo && previous?.level === level ? previous : null;
+  const amount = lengthFor(mode,team.length,options.amount);
+  const mix = level === 'custom' ? options.mix : null;
+  if (level === 'custom' ? !validMix(mix) || sum(mix) !== amount : !validLevel(level)) {
+    throw new Error('Vælg en gyldig fordeling af missionerne.');
+  }
+  if (!preview({mode,level,amount,mix},team.length)) throw new Error('Vælg mindst én runde og højst ' + LIMIT + ' pr. niveau.');
+  const prior = !demo && options.level === level && options.remaining ? options : null;
   return {
-    names: team, mode, timed, level, ...deal(mode === 'six' ? 6 : team.length, demo, prior, level),
+    names: team, mode, timed, level, amount, mix, catalogSize:all.length, ...deal(amount,demo,prior,level,mix),
     index: 0, stage: 'handoff', picked: [], guessed: [], scores: team.map(() => 0), deadline: null
   };
 }
@@ -152,7 +199,7 @@ export function step(state, action, value) {
       if (action === 'next') return advance(state);
       break;
     case 'done':
-      if (action === 'again') return newGame(names, state.mode, timed, false, state.level, state);
+      if (action === 'again') return newGame(names,state.mode,timed,false,state.level,state);
       break;
   }
   return state;
@@ -178,21 +225,26 @@ export function restore(raw) {
   try {
     const saved = JSON.parse(raw);
     const { names, mode, timed, rounds, index, stage, picked, guessed, scores, deadline, remaining, level = 'mixed' } = saved;
-    if (!validSetup(names, mode, timed) || !validRounds(rounds, mode === 'six' ? 6 : names.length) ||
+    if (!validSetup(names,mode,timed)) return null;
+    const amount = lengthFor(mode,names.length,saved.amount);
+    const mix = saved.mix ?? null;
+    if (saved.amount !== undefined && saved.amount !== amount) return null;
+    if (level === 'custom' ? !validMix(mix) || sum(mix) !== amount : !validLevel(level) || mix !== null) return null;
+    if (!preview({mode,level,amount,mix},names.length) || !validRounds(rounds,amount) ||
         !inRange(index, rounds.length) || ![...skippable, 'toast', 'done'].includes(stage)) return null;
     if (stage === 'done' && index !== rounds.length - 1) return null;
-    if (typeof level !== 'string' || !Object.hasOwn(MOODS,level)) return null;
-    const pool = pools[level];
-    if (!rounds.every(r => pool.includes(r.scenario))) return null;
+    const allowed = mix ?? preset(level);
+    const pool = pools.flatMap((ids,i) => allowed[i] ? ids : []);
+    const stockSize = saved.catalogSize ?? (saved.level === undefined ? 56 : 156);
+    if (![56,156,all.length].includes(stockSize)) return null;
+    const eligible = id => id < stockSize && pool.includes(id);
+    if (!rounds.every(r => eligible(r.scenario))) return null;
+    if (mix && mix.some((n,i)=>n !== rounds.filter(r=>intensity(r.scenario)===LEVELS[i]).length)) return null;
     if (remaining !== undefined && (!Array.isArray(remaining) || !unique(remaining) ||
-        !remaining.every(id => pool.includes(id)))) return null;
-    // Older games either had six scenes and no bag, or a 56-scene bag.
-    // Keep every already dealt round intact and add new scenes exactly once.
+        !remaining.every(eligible))) return null;
+    // Keep already dealt rounds intact and add each newly eligible scene once.
     const unused = remaining ?? pool.filter(id => !rounds.some(r => r.scenario === id));
-    if (saved.level === undefined && remaining !== undefined) {
-      if (rounds.some(r => r.scenario >= 56) || remaining.some(id => id >= 56)) return null;
-      unused.push(...all.slice(56));
-    }
+    if (remaining !== undefined && stockSize < all.length) unused.push(...pool.filter(id=>id>=stockSize).sort((a,b)=>a-b));
     if (!Array.isArray(picked) || !unique(picked) || picked.length > 2 || !picked.every(i => inRange(i, 6))) return null;
     if (stage === 'done' && picked.length) return null;
     if (!['handoff', 'secret', 'done'].includes(stage) && picked.length !== 2) return null;
@@ -210,7 +262,7 @@ export function restore(raw) {
     } else if (deadline !== null) return null;
     return {
       names, mode, timed, rounds, index, stage: stage === 'secret' ? 'handoff' : stage,
-      level, remaining: unused,
+      level, amount, mix, catalogSize:all.length, remaining:unused,
       picked, guessed, scores, deadline
     };
   } catch {

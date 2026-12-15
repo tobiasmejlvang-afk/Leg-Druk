@@ -4837,5 +4837,4655 @@ export const SCENARIOS = [
         ]
       }
     ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["to rør chips", "elastikker", "en flaske vand", "en pose ris", "en blyant", "et blad om fugle"],
+    missions: [
+      {
+        text: "Snyd dig til en kikkert i marsken",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg samlede de tomme rør med elastikker. Jeg så to stære, muligvis den samme.",
+          "Flasken forstørrede fuglen på forsiden. Næbbet var perfekt, fødderne boblede lidt."
+        ]
+      },
+      {
+        text: "Gengiv lyden af tusind stære",
+        pairs: [[0,3],[1,2]],
+        examples: [
+          "Jeg hældte ris i rørene og vippede dem. Hele flokken lettede fra mit skød.",
+          "Jeg knipsede på en elastik om flasken i fuld fart. De bagerste stære tabte takten."
+        ]
+      },
+      {
+        text: "Hold tal på fuglene ved diget",
+        pairs: [[4,5],[2,3]],
+        examples: [
+          "Jeg satte en streg i bladet for hver gås. De fløj i ring, så det blev en rekord.",
+          "Et riskorn i flasken for hver fugl. Ved solnedgang kunne vi spise risengrød."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en rulle affaldsposer", "en stor tusch", "en pakke klemmer", "en pose lakrids", "en blok papir", "en appelsinsodavand"],
+    missions: [
+      {
+        text: "Få styr på hele vejens pant",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg skrev husnumre på poserne. Nummer syv havde åbenbart holdt sølvbryllup igen.",
+          "Jeg klipsede en seddel på hvert net. På mit stod der »Sparet op siden pinse«."
+        ]
+      },
+      {
+        text: "Hold humøret oppe i pantkøen",
+        pairs: [[3,5],[1,4]],
+        examples: [
+          "Lakrids til dem foran, sodavand til dem bagved. Så fik vi en flaske mere.",
+          "Jeg tegnede en bankoplade med fejlmeldinger. »Tilkald personale« gav fuld plade."
+        ]
+      },
+      {
+        text: "Find den sidste flaske i bunken",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg lukkede de gennemsøgte sække med klemmer. Til sidst raslede kun én.",
+          "Jeg tegnede et ansigt på den sidste sodavand. Så skulle vi bare lede efter Preben."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en lille lommelygte", "en pose salt", "en vandflaske", "en hvid serviet", "en lille æske pastiller", "et postkort fra Vesterhavet"],
+    missions: [
+      {
+        text: "Tjek om din strandsten er rav",
+        pairs: [[1,2],[0,3]],
+        examples: [
+          "Jeg rystede godt med salt i flasken. Stenen sank, men mit håb holdt sig flydende.",
+          "Jeg lyste gennem stenen på den hvide serviet. Den var gylden som min mormors broche."
+        ]
+      },
+      {
+        text: "Sælg en sten som ferieminde",
+        pairs: [[4,5],[1,3]],
+        examples: [
+          "Jeg lagde fundet i pastilæsken og stillede kortet bagved. Udsigt medfølger.",
+          "Jeg pakkede stenen ind med et nip salt. Vesterhavet kunne nu fås til at tage med."
+        ]
+      },
+      {
+        text: "Vis hvor du fandt strandens guld",
+        pairs: [[0,5],[2,4]],
+        examples: [
+          "Jeg lod lyspletten følge kysten på kortet og stoppede lige ud for vaffelboden.",
+          "Jeg stillede flasken som fyrtårn i sandet og lagde æsken der, hvor jeg sad fast i en klit."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en lokalavis", "en rød kuglepen", "to bananer", "en pakke tyggegummi", "en stor pose boller", "en termokop kaffe"],
+    missions: [
+      {
+        text: "Find togbussen til Tølløse",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg skrev destinationen hen over forsiden. Tre andre vildfarne pegede på samme bus.",
+          "Jeg pegede med bananen og spurgte chaufføren over en kop kaffe. Det var bussen lige bag mig."
+        ]
+      },
+      {
+        text: "Hold morgenmøde i busskuret",
+        pairs: [[4,5],[0,3]],
+        examples: [
+          "Jeg sendte posen rundt og løftede kaffekoppen. Første punkt var en bus, der ikke kom.",
+          "Vi tog avisens debatindlæg ét ad gangen og tyggede grundigt på hvert argument."
+        ]
+      },
+      {
+        text: "Fortæl en pendler hvad klokken er",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg lagde bananerne som visere med tyggegummipakken i midten. Kvart i afgang.",
+          "Jeg skrev tidspunktet på bagerposen. Inden han læste det, var den to minutter over."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en stor kartoffel", "tandstikkere", "en pose vat", "et ark guldstjerner", "et rødt æble", "en rulle gavebånd"],
+    missions: [
+      {
+        text: "Tilmeld et får til dyrskuet",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg satte vat på en kartoffel med øjne. Dommeren roste den faste ryg.",
+          "Jeg snittede et æble i krøller og satte fire ben under. Racen hed Rød Gråsten."
+        ]
+      },
+      {
+        text: "Giv præmiekoen en fin roset",
+        pairs: [[3,5],[1,2]],
+        examples: [
+          "Jeg foldede båndet i løkker om en guldstjerne og satte det på lågen til vinderen.",
+          "Jeg rullede små vatkugler til en blomst på en pind. Den kom på mit skilt med koens navn."
+        ]
+      },
+      {
+        text: "Kår skuets flotteste grøntsag",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg satte en stjerne ved hvert øje på kartoflen. Den fik syv ud af fem.",
+          "Jeg bandt sløjfe om et æble til andenpræmie. Så vandt guleroden på en teknikalitet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en blok ternet papir", "en blyant", "en pose vingummibamser", "en pakke kiks", "en rulle sejlgarn", "en farvet kasket"],
+    missions: [
+      {
+        text: "Find ud af hæklabyrinten",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg tegnede alle svingene ind. Det lignede mest min underskrift, men vi kom ud.",
+          "Jeg bandt snoren i kasketten ved indgangen og rullede den ud bag mig. Vi kunne altid bakke."
+        ]
+      },
+      {
+        text: "Vis hvor morfar blev væk",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg satte en grøn bamse på tegningen i tredje sving. Han havde selv valgt jakken.",
+          "Jeg byggede gangene af kiks på bordet og placerede hans kasket præcis ved blindgyden."
+        ]
+      },
+      {
+        text: "Mål omvejen til kiosken",
+        pairs: [[1,4],[2,3]],
+        examples: [
+          "Jeg satte en streg på snoren for hver meter. Vi gik 84 meter efter én is.",
+          "Jeg tog en bamse pr. sving og en kiks pr. blindgyde. Vi måtte købe en pakke mere."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en rulle sportstape", "en tyk tusch", "en agurk", "et par svedbånd", "en pose rosiner", "en lille flaske juice"],
+    missions: [
+      {
+        text: "Skaf en depeche til firmaløbet",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg viklede tape om midten af agurken. Ingen tabte den, før kokken fik den tilbage.",
+          "Jeg skrev FIRMASTAFET på flasken. Den sidste løber fik lov at åbne præmien."
+        ]
+      },
+      {
+        text: "Få løbeholdet til at ligne et lyn",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg tegnede zigzag på tapen og gav alle et lyn på ryggen. Nu manglede vi kun farten.",
+          "Vi skar grønne lyn af skrællen og stak dem i svedbåndene. Sådan fik Lynagurkerne deres navn."
+        ]
+      },
+      {
+        text: "Byg et depot til den sidste løber",
+        pairs: [[4,5],[3,4]],
+        examples: [
+          "Jeg lagde rosiner rundt om juicen som en lille rundkørsel. Han tog en ekstra omgang.",
+          "Jeg puttede en lille rosinpakke under hvert svedbånd. Så var der åbent på begge arme."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en blank teske", "en solhat", "et postkort med havfruen", "en rulle tape", "to papkrus", "en pose fiskeslik"],
+    missions: [
+      {
+        text: "Kom med på et billede af havfruen",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg holdt skeen foran postkortet og fotograferede mit spejlbillede ved siden af hende.",
+          "Jeg tapede mobilen til en bænk og satte selvudløseren. Find mig under den brede hat."
+        ]
+      },
+      {
+        text: "Giv en privat tur rundt i havnen",
+        pairs: [[2,4],[0,5]],
+        examples: [
+          "Jeg rullede kortet til et havneløb mellem to krus. Turen afgik fra mit cafébord.",
+          "Jeg sejlede en lille flok lakridsfisk rundt på skeen og pegede på de ægte skibe."
+        ]
+      },
+      {
+        text: "Åbn en bod med havfruesouvenirs",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg vendte hatten og fyldte den med fisk. Tre for en tier og en søforklaring gratis.",
+          "Jeg tapede kortets ender sammen. Pludselig havde jeg en servietring fra Langelinie."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en pakke gule svampe", "en lille saks", "en rulle sort tape", "en vandfast tusch", "en pose citronbolsjer", "to sugerør"],
+    missions: [
+      {
+        text: "Skaf en and til det store andeløb",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg klippede en badeand af svampen. Den flød, indtil den blev lidt for tørstig.",
+          "Jeg bøjede sugerørene til hals og næb og samlede dem med tape. Det blev en meget slank and."
+        ]
+      },
+      {
+        text: "Giv din and det rigtige startnummer",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg skrev 007 på tapen og gav anden et sort brystbånd. Den tog den hemmelige rute.",
+          "Jeg klippede syvtallet ud af prisen på bolsjerne og satte det i andens hat."
+        ]
+      },
+      {
+        text: "Lav et heppekor af ællinger",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg tegnede næb på alle svampene og satte dem på række. De sugede stemningen til sig.",
+          "Jeg satte gule bolsjer i papir på stribede sugerør og lod dem nikke til alle ænderne."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en bilsvamp", "en rulle køkkenpapir", "rudespray", "en pakke lakridssnører", "et bilblad", "en blyant"],
+    missions: [
+      {
+        text: "Fordriv tiden ved ladestanderen",
+        pairs: [[4,5],[0,2]],
+        examples: [
+          "Jeg satte kryds ved alle biler med større bagagerum. Min kone satte kryds ved toget.",
+          "Jeg pudsede én rude for hver ti procent. Vi kørte hjem med en meget ren forrude."
+        ]
+      },
+      {
+        text: "Byg en model af din næste bil",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg skar svampen til en stationcar og rullede fire lakridshjul. Den er bedst i tørvejr.",
+          "Jeg foldede karrosseriet af glittede bilsider og gav det bløde sæder af papir."
+        ]
+      },
+      {
+        text: "Vis vejen til næste ladestander",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg lagde en snøre som landevej på et ark papir. Vi spiste omvejen.",
+          "Jeg pudsede ruden og holdt bladets vejkort op bag den. Chaufføren udenfor gav tommel op."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en pakke gadekridt", "en rulle snor", "to papkrus", "en pose pebermynter", "en flaske vand", "en lille fejekost"],
+    missions: [
+      {
+        text: "Åbn en café på fortovet",
+        pairs: [[0,2],[3,4]],
+        examples: [
+          "Jeg tegnede to borde om de tomme krus. Det ene med udsigt til en rigtig altan.",
+          "Jeg opløste en pebermynte i koldt vand og serverede husets klareste specialitet."
+        ]
+      },
+      {
+        text: "Lav byens længste hinkerude",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg brugte snoren som lineal. Felt nummer 83 havde adgang til bussen.",
+          "Jeg fejede firkanter i de gule blade og satte et krus ved start og slut."
+        ]
+      },
+      {
+        text: "Find fortovets skæveste flise",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Jeg spændte snoren langs kanten og hældte vand ud. Det tog en afstikker ind til bageren.",
+          "Jeg fejede en bane og trillede en rund pastil. Ved nummer ni tog den et skarpt højresving."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["et bykort", "en pose nødder", "en pose saltkringler", "en citron", "en kuglepen", "et plastbæger"],
+    missions: [
+      {
+        text: "Vær guide på en tur i kano",
+        pairs: [[0,4],[2,5]],
+        examples: [
+          "Jeg tegnede seværdigheder ind langs åen. Den vigtigste hed »Sidste is før slusen«.",
+          "Jeg viste de tre broer med saltkringler og råbte gennem bægeret. Husk at dukke jer!"
+        ]
+      },
+      {
+        text: "Se hvilken vej strømmen går",
+        pairs: [[3,5],[1,3]],
+        examples: [
+          "Jeg skar en skive citron ned i bægeret, søsatte den og fulgte den fra kanoen. Sydpå!",
+          "Jeg søsatte en lille flåde af nøddeskaller med citronflag. De kom først rundt om svinget."
+        ]
+      },
+      {
+        text: "Husk hvor mange broer I passerer",
+        pairs: [[1,2],[3,4]],
+        examples: [
+          "En nød for hver træbro og en kringle for hver stenbro. Jeg spiste to broer ved frokost.",
+          "Jeg tegnede en bue på citronen for hver bro. Den endte som en gul regnbue."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cozy",
+    items: ["en æske tandstikkere", "et par skosnører", "en bøtte is", "et sæt klisterøjne", "modellervoks", "en pose små saltstænger"],
+    missions: [
+      {
+        text: "Gå tur med en kastanjehund",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg gav ham fire ben af tandstikkere og en lang line af snørebånd. Han gik pænt ved fod.",
+          "Vi spiste isen og gav hunden sin egen bærestol. Klisterøjnene var større end dens hoved."
+        ]
+      },
+      {
+        text: "Byg et pindsvin af kastanjer",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg samlede kastanjerne med voks og gav ryggen pigge. Maven kunne stadig krammes.",
+          "To øjne på den brede ende og en håndfuld knækkede saltstænger på ryggen. Pjuske var født."
+        ]
+      },
+      {
+        text: "Få hele kastanjeflokken hjem",
+        pairs: [[1,2],[1,4]],
+        examples: [
+          "Jeg bandt snørebånd i bøttens sider. Nu havde de deres egen svævebane op ad trappen.",
+          "Jeg trykkede alle dyrene fast på et bånd med voks og bar dem som en meget tung halskæde."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en rulle stanniol", "to batterier", "en lille notesbog", "en blyant", "en pose ostepops", "en lommelygte"],
+    missions: [
+      {
+        text: "Efterlys sofaens fjernbetjening",
+        pairs: [[2,3],[1,5]],
+        examples: [
+          "Jeg tegnede et portræt i bogen. Kendetegn var 42 knapper og én skæv tand fra hunden.",
+          "Jeg lyste ind under sofaen med nye batterier i hånden og lovede den et bedre liv."
+        ]
+      },
+      {
+        text: "Tag fingeraftryk i sofahjørnet",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg gned med blyanten på folien og trykkede tommelfingeren ned. En nydelig lille hvirvel.",
+          "Jeg lyste langs armlænet. Den skyldige havde efterladt et komplet sæt orange fingeraftryk."
+        ]
+      },
+      {
+        text: "Genskab mysteriet på stuebordet",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Notesbogen var sofaen. To batterier spillede de eneste vidner, der stadig havde energi.",
+          "Jeg formede en lille lænestol af folie og satte en ostepop i den. Den lignede faktisk far."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en rulle bagepapir", "en pakke smør", "et net appelsiner", "en pose sukker", "en pose havregryn", "et glas marmelade"],
+    missions: [
+      {
+        text: "Red pandekagen der sad fast",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg skubbede lidt smør ind under kanten med foldet bagepapir. Nu skøjtede den frit igen.",
+          "Jeg rev resterne i strimler og rullede dem om appelsinbåde med syltetøj. Nye tapas!"
+        ]
+      },
+      {
+        text: "Lav knas til søndagsyoghurten",
+        pairs: [[3,4],[2,3]],
+        examples: [
+          "Jeg ristede havregryn med sukker. De første to portioner nåede kun hen til panden.",
+          "Jeg vendte tynde strimler appelsinskal i sukker og tørrede dem. Solskin med bid i."
+        ]
+      },
+      {
+        text: "Bag Danmarks mindste medaljer",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg satte små klatter havregrødsdej på bagepapiret med enden af en teske. Tyve på et frimærke.",
+          "Jeg samlede to små smørkager med marmelade. Den mindste forsvandt i prøvesmagningen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["et ark små etiketter", "en rød kuglepen", "en rulle malertape", "en frysepose", "en pose pastaskruer", "en pose kaffe"],
+    missions: [
+      {
+        text: "Sæt navn på fryserens mysterier",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg skrev »Måske gullasch« på en etiket. På den næste stod der »Helt sikkert ikke is«.",
+          "Jeg lagde et hjørne af emballagen i posen og tapede den udenpå. Så kunne vi genkende lasagnen."
+        ]
+      },
+      {
+        text: "Lok din sambo til at rydde op",
+        pairs: [[4,5],[0,2]],
+        examples: [
+          "Jeg lovede nybrygget kaffe, så snart vi igen kunne se køkkenbordet under alle skruerne.",
+          "Jeg byggede en målstreg af tape over køkkendøren og gav en stjerne for hver tømt hylde."
+        ]
+      },
+      {
+        text: "Hold styr på kafferegnskabet",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg satte en streg på kaffeposen for hver kop. Onsdag løb den tør for plads.",
+          "Vi lagde en skrue i posen for hver kop. Sidst på ugen kunne vi koge regnskabet til to."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en rulle madpapir", "en rulle sejlgarn", "et sæt farveblyanter", "to køkkenruller", "en pakke elastikker", "små papirflag"],
+    missions: [
+      {
+        text: "Lær en papfigur at vinke",
+        pairs: [[1,3],[4,5]],
+        examples: [
+          "Jeg bandt en snor fra det ene paprør til det andet. Et lille træk, og hun hilste på naboen.",
+          "Jeg satte en lille flagstang i en elastik ved håndleddet. Den vinkede længe efter besøget."
+        ]
+      },
+      {
+        text: "Skab en himmel over spisebordet",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg tegnede små grå skyer på madpapiret. Lyset bagved gav præcis dansk juli.",
+          "Jeg spændte en snor med flag tværs gennem stuen. Vi sad under en hel flåde af drager."
+        ]
+      },
+      {
+        text: "Byg et lille cirkus på kommoden",
+        pairs: [[2,3],[0,4]],
+        examples: [
+          "Jeg tegnede røde striber på to paprør. De høje herrer ved indgangen var på plads.",
+          "Jeg spændte papiret over en skål med elastikken. Loppernes første trampolin var klar."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en opvaskebørste", "en pose perler", "en rulle tape", "sorte affaldsposer", "en dåse småkager", "en køleskabsmagnet"],
+    missions: [
+      {
+        text: "Find den tabte ørering",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg satte tape med klæbesiden udad på børsten. På tredje strøg fangede den en lille sølvstjerne.",
+          "Vi tømte dåsen og lod en perle trille fra samme bordkant. Den viste os vej til øreringen."
+        ]
+      },
+      {
+        text: "Gør oprydningen til en skattejagt",
+        pairs: [[3,4],[0,5]],
+        examples: [
+          "Jeg pakkede kagedåsen ind i sort og gemte den under tøjbunken. Første præmie var gulvplads.",
+          "Jeg satte magneten på børsten og fejede under skrivebordet. Fire clips og en mistet hårnål!"
+        ]
+      },
+      {
+        text: "Saml en halskæde uden lås",
+        pairs: [[1,2],[3,5]],
+        examples: [
+          "Jeg lagde perlerne på en lang strimmel tape og lukkede den klæbende ende med et tryk.",
+          "Jeg flettede sorte strimler til en lang snor og satte køleskabets fineste magnet på som vedhæng."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en pose solsikkekerner", "to æbler", "en pose havregryn", "en karton mælk", "sejlgarn", "en lille notesblok"],
+    missions: [
+      {
+        text: "Åbn et pensionat for gråspurve",
+        pairs: [[3,4],[0,2]],
+        examples: [
+          "Jeg skar en dør i den skyllede karton og hængte den op med snor. Ét værelse med altan.",
+          "Jeg strøede kerner og gryn i hver sin ende af fuglebrættet. Fuld pension fra dag ét."
+        ]
+      },
+      {
+        text: "Indfør bordbestilling på altanen",
+        pairs: [[1,5],[0,4]],
+        examples: [
+          "Jeg gav hvert æble et bordnummer i blokken. Solsorten havde reserveret begge to.",
+          "Jeg lagde en snor om en lille bunke kerner. Morgenholdet fik bord inden for tovet."
+        ]
+      },
+      {
+        text: "Genskab morgenens fuglekoncert",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "En håndfuld gryn i en tom karton gav lyden af flaksende vinger i køkkenet.",
+          "Jeg hængte to æbler i en snor og lod dem støde sammen. Spætten gik i gang med det samme."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["to dåser danskvand", "en pakke plaster", "en rulle gavebånd", "en citron", "et ugeblad", "en gummihandske"],
+    missions: [
+      {
+        text: "Giv bedstefars lænestol et rat",
+        pairs: [[2,4],[0,5]],
+        examples: [
+          "Jeg rullede bladet til en ring og viklede bånd om den. Han drejede straks mod bageren.",
+          "Jeg trak handsken om to dåser og gav ham et styr med fingrene som blinklys."
+        ]
+      },
+      {
+        text: "Lav en lille bilvask i køkkenet",
+        pairs: [[3,5],[0,2]],
+        examples: [
+          "Jeg pudsede legetøjsbilen med citronvand og brugte en finger i handsken som vaskehal.",
+          "Sodavandsdåser var søjlerne, og vådt gavebånd blev de bløde børster. Cykler kom også ind."
+        ]
+      },
+      {
+        text: "Byg et værksted til legetøjsbiler",
+        pairs: [[1,4],[1,3]],
+        examples: [
+          "Jeg foldede en rampe af ugebladet. Små buler fik et plaster og et par trøstende ord.",
+          "Jeg skar en citronskive til et reservehjul og lappede dækket med plaster. Nu kørte den surt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en pakke sæbebobler", "en kop te", "et lille spejl", "en lille vaskeklud", "en pose vat", "en pakke vatpinde"],
+    missions: [
+      {
+        text: "Varsl tåge på badeværelset",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg holdt teens damp under spejlet. Varslet gjaldt lokalt omkring overlæben.",
+          "Jeg pustede bobler hen over en vatbanke i vasken. Sigten var nede på tre tandbørster."
+        ]
+      },
+      {
+        text: "Skriv en besked i dampen",
+        pairs: [[2,5],[1,3]],
+        examples: [
+          "Jeg skrev »Din tur« på spejlet med vatpinden. Min mand svarede med et spørgsmålstegn.",
+          "Jeg lod teen dugge ruden og brugte et hjørne af kluden til at skrive TE. Meget kort reklame."
+        ]
+      },
+      {
+        text: "Lav et skumbad til en gummiand",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg rørte boblevæsken op med vatpinden. Anden forsvandt i et højtryk af skum.",
+          "Jeg lagde anden i en rede af frotté med totter af vat ovenpå. Hun foretrak sit tørbad."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en rulle pakkepapir", "en pakke elastikker", "tre balloner", "en rød tusch", "en lille æske tyggegummi", "to træskeer"],
+    missions: [
+      {
+        text: "Pak en gave ind så den lyver",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg gav strømperne en oppustet overbygning og pakkede det hele ind som en badebold.",
+          "Jeg lagde biografbilletterne i tyggegummiæsken med ti elastikker om. Der blev tygget på sagen."
+        ]
+      },
+      {
+        text: "Gør fødselsdagsgaven musikalsk",
+        pairs: [[1,5],[2,4]],
+        examples: [
+          "Jeg spændte elastikker om pakken og spillede første vers på dem med to små skeer.",
+          "Jeg fyldte en ballon med tyggegummipuder. Den raslede i takt, så snart gaven blev rystet."
+        ]
+      },
+      {
+        text: "Vis hvilken ende der skal op",
+        pairs: [[0,3],[3,5]],
+        examples: [
+          "Jeg tegnede røde skyer øverst på papiret og et par træsko forneden. Far tog den på hovedet.",
+          "Jeg tegnede pile på de flade skeer og stak dem ind under sløjfen. Begge stemte for loftet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en avis", "en pakke træskeer", "en pose kakaopulver", "en pakke havrekiks", "en dåse flødeskum", "et glas kirsebær"],
+    missions: [
+      {
+        text: "Servér dessert uden at vaske op",
+        pairs: [[3,4],[1,5]],
+        examples: [
+          "Jeg satte en top skum på hver kiks. Man kunne spise tallerkenen i to bidder.",
+          "Vi tog en ske hver direkte i kirsebærglasset. Skeerne var af træ, glasset blev tomt."
+        ]
+      },
+      {
+        text: "Servér dessert på dagens avis",
+        pairs: [[0,2],[0,5]],
+        examples: [
+          "Jeg lagde kagen på madsektionen og sigtede kakao gennem et udklip fra dagens stjernetegn.",
+          "Jeg satte glasset på sportssektionen. Søndagens resultat blev 14 kirsebær og nul sten."
+        ]
+      },
+      {
+        text: "Efterlign en sneklædt bjergtop",
+        pairs: [[2,4],[1,3]],
+        examples: [
+          "Jeg dryssede kakao på den ene side af skumbjerget. Det var sydsiden efter en lun dag.",
+          "Jeg stablede kiks i etaper og skubbede skeerne ind som skilifte. Turen ned tog et sekund."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["en lille malerpensel", "en pose kaffebønner", "en pakke fryseposer", "et glas honning", "en citron", "en kuglepen"],
+    missions: [
+      {
+        text: "Afslør køkkenets kiksespor",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg fejede krummerne i hver sin pose. Bevis A og B passede med min mands hjemmesko.",
+          "Jeg lagde bønner ved hvert klæbrigt aftryk. Den skyldige havde fået honning på hælen."
+        ]
+      },
+      {
+        text: "Lav en hemmelig indkøbsseddel",
+        pairs: [[0,4],[2,5]],
+        examples: [
+          "Jeg malede listen med citronsaft. Det var første gang, den så ud til at holde budgettet.",
+          "Jeg skrev ét ord på hver gennemsigtig pose. Først oven på hinanden gav de »KØB IS«."
+        ]
+      },
+      {
+        text: "Gem en kode i kaffeskabet",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg satte prikker på bønnerne i låget. En bred bønne var en streg, sagde morseeksperten.",
+          "Jeg lagde citronbåde i en urskive om honningen. En dråbe honning pegede på tiden for næste kop."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["et bloklys", "en pose pebernødder", "en rød farveblyant", "små papirposer", "en pose nelliker", "to appelsiner"],
+    missions: [
+      {
+        text: "Tæl ned til jul uden kalender",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg tegnede 24 små felter på lyset. Vi var to dage foran, da gæsterne gik.",
+          "Jeg lagde en pebernød i hver pose. Nogen nåede frem til den 12. allerede ved frokost."
+        ]
+      },
+      {
+        text: "Få stuen til at dufte af december",
+        pairs: [[4,5],[1,5]],
+        examples: [
+          "Jeg satte nelliker i appelsinerne i form af en snegl. Den duftede helt ud på trappen.",
+          "Jeg knuste en pebernød over frisk appelsinskal. Min far ledte straks efter æbleskiverne."
+        ]
+      },
+      {
+        text: "Gæt hvem der er nisse i år",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg bad alle skrive HO på en pose med samme blyant. Kun oldefar skrev med skråskrift.",
+          "Jeg stillede en nellike ved siden af én af de fem små bunker pebernødder. Nissen tog den med duft."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cozy",
+    items: ["et sæt papirclips", "en køkkenrulle", "æg", "en pose kartoffelmel", "en pakke margarine", "en pakke tandstikkere"],
+    missions: [
+      {
+        text: "Red frikadellerne fra at flyde ud",
+        pairs: [[2,3],[4,5]],
+        examples: [
+          "Et æg og en skefuld kartoffelmel samlede farsen. Nu kunne vi spise med gaffel igen.",
+          "Jeg smurte små forme og satte en pind i hver delle. En bakke frikadellemuffins!"
+        ]
+      },
+      {
+        text: "Hold styr på familiens opskrifter",
+        pairs: [[0,1],[3,5]],
+        examples: [
+          "Jeg samlede sedlerne med clips og rullede dem om paprøret. Familiens første kogebog på rulle.",
+          "Jeg rullede farmors seddel om en tandstikker og stak den i falsen på pakken med kartoffelmel."
+        ]
+      },
+      {
+        text: "Lav et æggeløb rundt om bordet",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg lagde køkkenrulle som autoværn og sendte to kogte æg af sted. Det mindste tog indersiden.",
+          "En tom margarinebakke blev målområdet. Hver omgang gav en clips på kanten."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en pakke kort", "små dannebrogsflag", "en pakke servietter", "en pose lakridskonfekt", "en blok papir", "et rør pebermynter"],
+    missions: [
+      {
+        text: "Fordel pladser til fætterfesten",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg gav hver gren af familien en kulør og satte et flag hos den ældste knægt.",
+          "Man skulle finde sin tvilling i konfekten på servietterne. De helt sorte satte sig sammen."
+        ]
+      },
+      {
+        text: "Forklar slægten for den nye kæreste",
+        pairs: [[3,4],[0,5]],
+        examples: [
+          "Jeg byggede stamtræet på papir af lakridskonfekt. Papfar var den med kokos.",
+          "Kongen var morfar, damerne var hans søstre. Jeg brugte alle pastillerne på fætrene."
+        ]
+      },
+      {
+        text: "Giv festen en familiehemmelighed",
+        pairs: [[2,4],[1,5]],
+        examples: [
+          "Alle skrev en sand historie på papir og gemte den i servietten. Vi trak lod om at læse højt.",
+          "Jeg stak flag i røret med det hemmelige arvestykke. Indeni lå farmors sidste pebermynte."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en pakke hvide lys", "en pose rosiner", "safran", "en rulle sølvpapir", "en pakke boller", "et hvidt viskestykke"],
+    missions: [
+      {
+        text: "Få luciaoptoget gennem køkkenet",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg svingede viskestykket ved døren og dirigerede med et slukket lys. Køleskabet holdt tilbage.",
+          "Jeg satte en lille rosinpil på hver bolle. Optoget fulgte duften rundt om køkkenøen."
+        ]
+      },
+      {
+        text: "Lav en lysende krans til lucia",
+        pairs: [[0,3],[2,5]],
+        examples: [
+          "Jeg formede en sølvring på bordet og satte lysene rundt om. Hovedet fik fri i år.",
+          "Jeg farvede små stofstrimler gule med safran og bandt dem til en krans med solstråler."
+        ]
+      },
+      {
+        text: "Skaf en luciabolle i en fart",
+        pairs: [[2,4],[1,3]],
+        examples: [
+          "Jeg dryppede safranvand på de lyse boller og skar dem i sving. Svensk genvej.",
+          "Jeg lavede et stort S af sølvpapir med en rosin i hver krølle. Det var kun til pynt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en pakke paptallerkener", "en pose saltkringler", "et glas rødbeder", "en pose kartofler", "en pakke karse", "en rulle madpapir"],
+    missions: [
+      {
+        text: "Gør kartoffelmad til festmad",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg stak en lille kringle i hver kartoffelskive. Smørrebrød med egen hank.",
+          "Jeg foldede en rose af rødbedeskiver og lod den stå i en dusk karse. Højtbelagt botanik."
+        ]
+      },
+      {
+        text: "Lav en buffet i lyserødt",
+        pairs: [[2,3],[0,2]],
+        examples: [
+          "Jeg vendte kartoflerne i rødbedelage. Nu passede de til fødselarens skjorte.",
+          "Jeg tegnede en lyserød kant med rødbede på hver tallerken. Selv rugbrødet så fint ud."
+        ]
+      },
+      {
+        text: "Åbn en bod med smørrebrød",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg foldede madpapir om hver tallerken som i den gamle slagterbutik. Nummer næste!",
+          "Jeg satte en tot karse i hver kringle og brugte dem som spiselige prøver ved disken."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en blok lodsedler", "en pose karameller", "to kuglepenne", "en dåse kaffe", "en pakke sugerør", "en avis"],
+    missions: [
+      {
+        text: "Træk den første tombolavinder",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg bryggede kaffen og lod formanden fiske et lod op af dåsen. Der fulgte en gammel måleske med.",
+          "Jeg farvede ét strå rødt og resten blå i bunden. Hun trak det røde og vandt en spegepølse."
+        ]
+      },
+      {
+        text: "Skjul hovedpræmien til pausen",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg pakkede karamellerne ind i finanssiderne. Ingen mistænkte børskurserne for at være søde.",
+          "Jeg gemte præmien i en dåse fyldt med sugerør. To gæster ville købe en milkshake."
+        ]
+      },
+      {
+        text: "Skriv en annonce for tombolaen",
+        pairs: [[0,2],[2,5]],
+        examples: [
+          "Jeg skrev »Bliv byens næste millionær« på første lod. Den anden pen tilføjede »i øre«.",
+          "Jeg rettede »Hus sælges« til »Hus støttes« i avisen. Pengene gik til det lokale klubhus."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en stor skumbanan", "en kam", "bagepapir", "en pakke træskeer", "en pose bønner", "en dåse sodavand"],
+    missions: [
+      {
+        text: "Start et orkester ved langbordet",
+        pairs: [[1,2],[4,5]],
+        examples: [
+          "Jeg lagde bagepapir over kammen og nynnede. Nu havde vi messingblæsere til ni kroner.",
+          "Jeg tømte dåsen og kom bønner i. Solisten kaldte min indsats for rasende god."
+        ]
+      },
+      {
+        text: "Find en dirigent til fællessangen",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg trak lod med to skeer og en skumbanan. Den bløde pind fik lov at bestemme tempoet.",
+          "Vi gættede hvor mange bønner der lå på en kam. Den nærmeste fik lov at svinge kammen."
+        ]
+      },
+      {
+        text: "Lav et omkvæd med lydeffekter",
+        pairs: [[0,5],[2,3]],
+        examples: [
+          "I første pause åbnede jeg dåsen. I resten sang jeg PSSST i min bananmikrofon.",
+          "Jeg spillede på det stramme papir med skeerne. Det lød som regn på et sommerhustag."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en pakke marengskys", "en rulle marcipan", "grøn frugtfarve", "mørk pålægschokolade", "en dåse ferskner", "en bøtte is"],
+    missions: [
+      {
+        text: "Byg et spiseligt kirkespir",
+        pairs: [[0,1],[1,3]],
+        examples: [
+          "Jeg stablede marengs med marcipan mellem lagene. Klokkerne måtte vi forestille os.",
+          "Jeg rullede et spidst marcipantårn og taglagde det med knækkede chokoladeplader."
+        ]
+      },
+      {
+        text: "Giv dommerne et falsk spejlæg",
+        pairs: [[4,5],[1,4]],
+        examples: [
+          "Jeg satte en halv fersken i en flad skive vaniljeis. Solsiden op, fryseren i bund.",
+          "Jeg rullede marcipanen tynd og lagde en halv fersken i midten. Ingen savnede peber."
+        ]
+      },
+      {
+        text: "Skab en spiselig fodboldbane",
+        pairs: [[2,5],[0,3]],
+        examples: [
+          "Jeg farvede isen græsgrøn og trak midterlinjen med skeen. Kampen blev kort i varmen.",
+          "De hvide kys mødte chokoladeholdet. Der var bid i kampen helt frem til desserten."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["gule servietter", "en bakke æg", "en rulle køkkenfolie", "en pose karry", "en dåse sild", "en pose lakridsæg"],
+    missions: [
+      {
+        text: "Dæk op til byens påskefrokost",
+        pairs: [[0,4],[1,3]],
+        examples: [
+          "Jeg foldede servietterne som sild og satte den ægte vare midt i stimen.",
+          "Jeg rørte æg og karry sammen til en salat i samme farve som alle gæsternes trøjer."
+        ]
+      },
+      {
+        text: "Gem et påskeæg til hver gæst",
+        pairs: [[2,5],[0,1]],
+        examples: [
+          "Jeg pakkede hvert lakridsæg ind i folie. På afstand lignede det en mindre sølvskat.",
+          "Jeg gemte et hårdkogt æg i hver servietkanin. De fik pludselig meget runde kinder."
+        ]
+      },
+      {
+        text: "Lav en påskekylling til midten",
+        pairs: [[2,3],[0,5]],
+        examples: [
+          "Jeg formede en fugl af folie og gav den et forsigtigt drys karry. Den duftede af frokost.",
+          "Jeg foldede et næb af den gule serviet og gav kyllingen to store lakridsøjne."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en rulle gavebånd", "en hvid papirpose", "to røde tuscher", "en pakke kiks", "en dåse ananas", "en flaske sportsvand"],
+    missions: [
+      {
+        text: "Red studenterhuen i sidste øjeblik",
+        pairs: [[0,1],[1,2]],
+        examples: [
+          "Jeg foldede en hvid skygge af posen og lagde et bånd om pulden. Topkarakter i sløjd.",
+          "Jeg tegnede det røde bånd hele vejen rundt om posen. Begge tuscher måtte i brug."
+        ]
+      },
+      {
+        text: "Send en hilsen til studentervognen",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Vi skrev ét bogstav hver på et langt bånd og spændte det ud i haven. HURAR! Næsten.",
+          "Jeg lagde frugtringe som tre store nuller på posen. Det var antallet af lektier til i morgen."
+        ]
+      },
+      {
+        text: "Fyld studenternes maddepot op",
+        pairs: [[3,5],[3,4]],
+        examples: [
+          "Jeg lagde kiks og vand klar. To stop senere lå der kun et takkekort og krummer.",
+          "Jeg lagde ananas på hver kiks og erklærede sidste stop for Hawaii."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["en æske småkager", "en rulle rødt bånd", "en pakke sukkerknalder", "kaffefiltre", "en pose mandler", "en stak servietter"],
+    missions: [
+      {
+        text: "Få plads til syv slags småkager",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg flyttede mandlerne over på kagerne. Så var skålen fri til en omgang fedtebrød.",
+          "Jeg foldede filtre og servietter til små poser. Der var plads til syv slags ved hver kuvert."
+        ]
+      },
+      {
+        text: "Tæl hvor mange kager moster tog",
+        pairs: [[2,4],[1,5]],
+        examples: [
+          "En sukkerknald for de bløde, en mandel for de hårde. Hun endte med en lille købmandsbutik.",
+          "Jeg bandt en knude på båndet under servietten for hvert stykke. Til sidst stod servietten selv."
+        ]
+      },
+      {
+        text: "Giv kaffebordet en rød tråd",
+        pairs: [[0,1],[1,3]],
+        examples: [
+          "Jeg lod det røde bånd sno sig fra småkage til småkage. Gæsterne fulgte ruten slavisk.",
+          "Jeg klippede hjerter af filtre og trak dem på båndet. Det nåede fra kaffe til påtår."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["et ark talmærker", "en sodavandsflaske", "en pose bordtennisbolde", "en pakke papkrus", "en pose saltstænger", "en lille tavle chokolade"],
+    missions: [
+      {
+        text: "Åbn en femkamp i beboerhuset",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Vi lod boldene hoppe ned i krusene. Tre ramte, én søgte ind under radiatoren.",
+          "Hver deltager skulle ramme flaskehalsen med en saltstang. Knækkede forsøg måtte spises."
+        ]
+      },
+      {
+        text: "Hold styr på de skiftende hold",
+        pairs: [[0,2],[0,5]],
+        examples: [
+          "Et nummer på hver bold. Alle lige numre skulle til venstre. Halvdelen gik forkert.",
+          "Jeg satte numre på chokoladepapiret og delte pladen i felter. Hold tre blev spist ved en fejl."
+        ]
+      },
+      {
+        text: "Uddel en præmie for godt humør",
+        pairs: [[3,5],[3,4]],
+        examples: [
+          "Jeg rejste et tårn af krus og skjulte chokoladen i toppen. Vinderen tog æresrunden meget langsomt.",
+          "Jeg fyldte et papkrus med en hel buket saltstænger. Den blev delt med publikum."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["et musikblad", "en stor blyant", "en hvid papirdug", "en pose tøjklemmer", "en lommelygte", "en rulle gavepapir"],
+    missions: [
+      {
+        text: "Vis feriebilleder til familiefesten",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg klipsede dugen på tørresnoren som lærred. Første billede blafrede som en rigtig færge.",
+          "Jeg stak huller i et feriekort med blyanten og lyste ruten op på væggen. Vi stoppede tit."
+        ]
+      },
+      {
+        text: "Indfør fællessang på campingmanér",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg hængte siderne med sangtekster på snoren. Man skulle gå fire skridt til næste vers.",
+          "Jeg spillede lejrbål med lygten bag dugen. Hænderne blev et skyggekor af gamle spejdere."
+        ]
+      },
+      {
+        text: "Gør entré som aftenens filmstjerne",
+        pairs: [[1,5],[0,4]],
+        examples: [
+          "Jeg rullede gavepapiret ud som løber og skrev min autograf på de første tre meter.",
+          "Jeg holdt bladets forside op ved siden af mig i lyskeglen. Endelig mødte jeg min dobbeltgænger."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cozy",
+    items: ["to opvaskebørster", "en rulle farvet tape", "sorte sække", "en pakke servietter", "en pose vingummibiler", "en æske tandstikkere"],
+    missions: [
+      {
+        text: "Sæt fart i oprydningen efter festen",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg gav hver sæk en børste som makker. De to hold tog hver sin ende af salen.",
+          "En bane af tape på køkkenbordet og én bil pr. hold. Hvert rent fad gav en billængde."
+        ]
+      },
+      {
+        text: "Udpeg den der tager opvasken",
+        pairs: [[3,5],[0,1]],
+        examples: [
+          "Jeg gemte tandstikkerne i servietten. Den korte fik første tur ved vasken.",
+          "Jeg mærkede den ene børste med tape under håndtaget og lod de to frivillige vælge."
+        ]
+      },
+      {
+        text: "Åbn en vaskehal til festens glas",
+        pairs: [[2,3],[4,5]],
+        examples: [
+          "Jeg lagde en sæk under våde servietter på bordet. Der var også en tørrebane til højre.",
+          "Jeg satte vingummibiler med små pinde som vejskilte på vejen fra vandhane til viskestykke."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["to æbler", "en pose kanel", "en lille dåse honning", "to paptallerkener", "en hovedpude til bilen", "et tæppe"],
+    missions: [
+      {
+        text: "Få en æbleplukker til at smile",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg dryssede kanel på de to skæveste æbler og kaldte dem os på en mandag.",
+          "Jeg tegnede et smil med honning på hver tallerken. Han fik straks en sød tand."
+        ]
+      },
+      {
+        text: "Gør plads til to under æbletræet",
+        pairs: [[4,5],[0,3]],
+        examples: [
+          "Jeg bredte tæppet ud og lagde puden midt på. Den var lige bred nok til to ører.",
+          "Jeg lagde et æble på hver tallerken og rykkede kuverterne en lille smule tættere på hinanden."
+        ]
+      },
+      {
+        text: "Fortæl hvem der er sødest i haven",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Vi sammenlignede æblet og honningen. Hun vandt med et enkelt smil.",
+          "Jeg dryssede DU i kanel på hans tallerken. Han nøs og var sød alligevel."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pakke hundekiks", "en tennisbold", "en lille notesblok", "en blyant", "et sæt refleksbånd", "en pose lakridsstænger"],
+    missions: [
+      {
+        text: "Aftal en gåtur med hundeejeren",
+        pairs: [[2,3],[0,1]],
+        examples: [
+          "Jeg skrev »Samme bænk i morgen?« på en side. Han tegnede et poteaftryk under aftalen.",
+          "Jeg havde en bold og en kiks klar til Buster. Hans menneske fik en invitation til kaffe."
+        ]
+      },
+      {
+        text: "Genkend din aftendate i parken",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Jeg aftalte en bold i venstre hånd og refleks om højre arm. Så skiftede jeg hånd tre gange.",
+          "Jeg havde en blyant bag det ene øre og en lakridsstang bag det andet. Han fandt mig straks."
+        ]
+      },
+      {
+        text: "Lad hunden lege Kirsten Giftekniv",
+        pairs: [[0,2],[0,4]],
+        examples: [
+          "Buster fik en kiks, da han afleverede blokken med mit nummer. Han ville gerne tage en tur til.",
+          "Jeg lagde en kiks ved hvert vores refleksbånd på bænken. Buster sørgede for, at vi deltes om midten."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pakke modellervoks", "en lille æske tændstikker", "en kop kaffe", "en pose chokoladeknapper", "et par farveblyanter", "en hvid papirpose"],
+    missions: [
+      {
+        text: "Imponér din date på keramikcaféen",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg formede en tekande i voks og gav den en hank så lille, at kun en tændstik kunne følge med.",
+          "Jeg tegnede hendes kop fra tre vinkler. Den blev mere og mere tom, mens jeg arbejdede."
+        ]
+      },
+      {
+        text: "Skab et portræt af din nye flirt",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg rullede tre små krøller i voks. Øjnene fik samme farve som hans yndlingschokolade.",
+          "Jeg tegnede hende på papirposen. Hun satte den på hovedet og spurgte, om jeg savnede hende."
+        ]
+      },
+      {
+        text: "Pak den skæve kop ind til din date",
+        pairs: [[1,5],[3,5]],
+        examples: [
+          "Jeg skød den lille æske ind under hanken i posen. Nu stod koppen lige for første gang.",
+          "Jeg skjulte bulen i posen med en håndfuld chokolade. Min date troede, det var ekstraudstyr."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["to appelsiner", "en pose energibarer", "en refleksvest", "en blok papir", "en kuglepen", "et par snørebånd"],
+    missions: [
+      {
+        text: "Invitér løbeklubbens sødeste ud",
+        pairs: [[3,4],[0,1]],
+        examples: [
+          "Jeg skrev »Må jeg løbe med dig?« på første side. Hun skrev »Hvis du kan fange mig« på næste.",
+          "Jeg tilbød appelsiner på udturen og energibarer på hjemturen. Vi gik det meste af vejen."
+        ]
+      },
+      {
+        text: "Få en romantisk pause på løbeturen",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg gav mig god tid til at binde snørebånd. Han nåede at skrælle en appelsin til os.",
+          "Jeg bredte vesten ud som dug og delte en bar. To minutter ved søen talte som intervaltræning."
+        ]
+      },
+      {
+        text: "Bliv fundet i løbefeltet",
+        pairs: [[2,5],[0,4]],
+        examples: [
+          "Orange vest og neongule snørebånd. Hun sagde, hun kunne se mig helt fra sidste tirsdag.",
+          "Jeg skrev mit navn på en appelsin og holdt den højt. Han mødte op med en mandarin."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pakke croissanter", "en termokop kaffe", "et par tykke sokker", "en orange sodavandsis", "et postkort", "en rød blyant"],
+    missions: [
+      {
+        text: "Få et B-menneske med til solopgang",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg satte en lun croissant ved kaffen og åbnede døren. På tredje duft var hun i jakken.",
+          "Jeg farvede solen på kortet rød og skrev »Kom som du er«. Han kom i nattøj."
+        ]
+      },
+      {
+        text: "Vis morgenhimlen fra jeres vindue",
+        pairs: [[3,4],[1,4]],
+        examples: [
+          "Jeg holdt den orange is op over hustagene på kortet. Vores køkken havde aldrig ligget bedre.",
+          "Jeg stillede kortet i vindueskarmen, hvor en sky af kaffedamp gled hen over fjorden."
+        ]
+      },
+      {
+        text: "Hold hænderne varme på morgendaten",
+        pairs: [[1,2],[0,2]],
+        examples: [
+          "Vi tog hver én sok på og holdt om kaffekoppen med de to frie hænder.",
+          "Jeg brugte sokkerne som vanter og pakkede de lune croissanter i papir. Mit bedste varmegreb."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["et kort over Bornholm", "en pose lakrids", "en flaske hindbærbrus", "to rugbrødsboller", "et rødt bånd", "en blyant"],
+    missions: [
+      {
+        text: "Planlæg en kærestetur på Bornholm",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg satte kryds ved alle de steder, hvor vi kunne holde i hånd. Hele øen blev skraveret.",
+          "Jeg bandt bånd om lakridsen fra Svaneke. Hver gang vi tog et stykke, valgte vi næste stop."
+        ]
+      },
+      {
+        text: "Gør første stop til en skovtur",
+        pairs: [[2,3],[0,1]],
+        examples: [
+          "Jeg fordelte de to madder og lod sodavanden stå i midten. Vi kaldte stedet for Hindbærhavn.",
+          "Vi bredte kortet ud som dug og spiste os gennem en pose lakrids fra øst til vest."
+        ]
+      },
+      {
+        text: "Vælg føreren af jeres tandem",
+        pairs: [[2,4],[3,5]],
+        examples: [
+          "Vi snurrede flasken med bånd om halsen. Den pegede på ham med den bedste retningssans.",
+          "Jeg skrev FOR og BAG på de to brødposer. Min date valgte førersædet og det største brød."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["et krydsordsblad", "en blyant", "en blyantspidser", "en æske rosiner", "en pakke bogstavkiks", "en kop te"],
+    missions: [
+      {
+        text: "Gem et frieri i et krydsord",
+        pairs: [[0,1],[3,4]],
+        examples: [
+          "Jeg ændrede »Japansk mønt« til »Vil du gifte dig med mig?« Hun skrev JA og fik ét felt tilovers.",
+          "Jeg stavede VIL DU med kiks og lagde rosinerne i en ring. Hun svarede med to bogstaver."
+        ]
+      },
+      {
+        text: "Bed den søde pendler om hjælp",
+        pairs: [[1,2],[0,5]],
+        examples: [
+          "Jeg viste min knækkede blyant og den drilske spidser. Min sidemand tilbød en spids bemærkning.",
+          "Jeg pegede på »Varm drik for to« og holdt koppen frem. Han fandt ordet kaffe."
+        ]
+      },
+      {
+        text: "Send en besked på fire bogstaver",
+        pairs: [[1,4],[0,3]],
+        examples: [
+          "Jeg skrev KRAM med kiks og brugte blyanten som udråbstegn. Udråbstegnet måtte jeg beholde.",
+          "Jeg dækkede en linje i bladet med rosiner, så der kun stod SØDE. Han læste den højt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pizzabund", "et glas tomatsauce", "en pose revet ost", "en pakke pepperoni", "en rød peber", "en dåse majs"],
+    missions: [
+      {
+        text: "Tegn din flirt på en pizza",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg lagde to store pølseskiver som briller og en overdådig pandehårsdusk af ost.",
+          "Jeg malede røde kinder med saucen og skar et pebersmil. Han havde heldigvis humor."
+        ]
+      },
+      {
+        text: "Sæt jeres første kys på menuen",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg skar bunden til et hjerte og lagde en rød pebermund midt i det. Første bid gav genlyd.",
+          "Jeg lagde to pepperonier helt tæt med en lille gnist af majs imellem. Sådan husker jeg det."
+        ]
+      },
+      {
+        text: "Del pizzaen uden at blive uvenner",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg markerede midten af bunden med en stribe majs. Den smuttede lidt til min fordel.",
+          "Hun tegnede to felter i saucen, og jeg byggede en mur af ost. Ved bagning mødtes vi på midten."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["et musikblad", "en rød kuglepen", "to røde lakridssnører", "et postkort", "en flaske cola", "en pose saltstænger"],
+    missions: [
+      {
+        text: "Vælg en sang til jeres årsdag",
+        pairs: [[0,1],[3,5]],
+        examples: [
+          "Jeg satte ring om den første sang i bladet, vi begge kunne huske teksten til. Det blev en jingle.",
+          "Jeg skrev sangtitler på et kort, og vi trak lod med saltstænger. Den korte vandt en lang ballade."
+        ]
+      },
+      {
+        text: "Spil en serenade for din nabo",
+        pairs: [[2,4],[0,5]],
+        examples: [
+          "Jeg spændte lakridssnører om flasken og klimprede. Det lød lidt som en kærlig elastik.",
+          "Jeg rullede bladet til et horn og trommede på gelænderet med salte stikker. Hun åbnede vinduet."
+        ]
+      },
+      {
+        text: "Afslør hvem ønskesangen er til",
+        pairs: [[1,3],[2,3]],
+        examples: [
+          "Jeg skrev »Til ham på tredje med den blå cykel« på kortet. Han ringede midt i første vers.",
+          "Jeg lagde vores initialer af lakridssnører på postkortet fra vores første ferie. Han sang med."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pakke kuverter", "en blå kuglepen", "en pose pebermynter", "et danmarkskort", "to papirclips", "en lille chokoladeplade"],
+    missions: [
+      {
+        text: "Halvér afstanden til din kæreste",
+        pairs: [[1,3],[3,4]],
+        examples: [
+          "Jeg tegnede en streg mellem vores byer og satte et hjerte i midten. Det var i en rundkørsel.",
+          "Jeg satte en clips ved hver adresse og foldede kortet. Så boede vi endelig på samme vej."
+        ]
+      },
+      {
+        text: "Send fredagshygge med posten",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg lagde en flad plade chokolade i kuverten. Weekendens bedste brev kunne gå gennem sprækken.",
+          "Jeg skrev et rim på posen. »Fredag i hver sin by. Mandag er vi to på ny.«"
+        ]
+      },
+      {
+        text: "Tæl dagene til næste gensyn",
+        pairs: [[0,2],[4,5]],
+        examples: [
+          "Jeg lagde en pebermynte i hver kuvert. Den sidste skulle vi åbne sammen på perronen.",
+          "Jeg satte to clips på chokoladepapiret og rykkede dem en række nærmere hinanden hver dag."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["et engangskamera", "en rød paraply", "en lille notesbog", "en sort tusch", "en pose kaffebønner", "en buket roser"],
+    missions: [
+      {
+        text: "Gør en grå mandag romantisk",
+        pairs: [[1,5],[2,4]],
+        examples: [
+          "Jeg mødte ham med roser under en knaldrød paraply. Vi gik den lange vej hjem.",
+          "Jeg gemte en bønne mellem hver side med en kaffeaftale i kalenderen. Den duftede af os."
+        ]
+      },
+      {
+        text: "Tag et parbillede uden stativ",
+        pairs: [[0,4],[0,5]],
+        examples: [
+          "Jeg formede kaffeposen som en lille bakke under kameraet. Vi var begge i billedet fra næsen og op.",
+          "Jeg anbragte kameraet midt i buketten på bordet. Tjeneren tog billedet mellem roserne."
+        ]
+      },
+      {
+        text: "Skab en fælles ønskeliste",
+        pairs: [[2,3],[1,3]],
+        examples: [
+          "Vi skrev et ønske på hver sin side. De første syv var ens, så vi bestilte pizza.",
+          "Vi skrev et rejsemål i hvert felt under paraplyen. Nu tager vi sydpå, når det regner."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cozy",
+    items: ["en pose hjertevafler", "en pakke tebreve", "to chokoladefrøer", "et lille hæfte", "en kuglepen", "et rør lakrids"],
+    missions: [
+      {
+        text: "Spørg om I skal være kærester",
+        pairs: [[0,1],[3,4]],
+        examples: [
+          "Jeg satte et vaffelhjerte ved hver kop te og spurgte, om vi skulle købe resten af stellet sammen.",
+          "Jeg skrev en ansøgning på én linje i hæftet. Han underskrev og spurgte om tiltrædelsesdato."
+        ]
+      },
+      {
+        text: "Fortæl hvor mange frøer du kyssede",
+        pairs: [[2,3],[4,5]],
+        examples: [
+          "Jeg lagde frøerne på første side i hæftet. Resten af kapitlerne var sat af til hende.",
+          "Jeg satte et kryds for hver frø på lakridsrøret. Jeg havde brug for et længere rør."
+        ]
+      },
+      {
+        text: "Fejr en måned som officielt par",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg skrev datoen på posen og delte hjerterne i to bunker. Den sidste fik fælles bopæl.",
+          "Vi drak te og spiste en lakrids for hver uge. Den femte delte vi på forskud."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en pose frosne ærter", "en håndvarmer", "lange snørebånd", "to kopper kakao", "en pakke lommetørklæder", "et par vanter"],
+    missions: [
+      {
+        text: "Gør dit fald på isen romantisk",
+        pairs: [[2,4],[0,3]],
+        examples: [
+          "Jeg bandt et hvidt lommetørklæde på snørebåndet og overgav mig på ét knæ.",
+          "Vi sad på hver sin side af ærteposen med varm kakao. Jeg kaldte det en picnic på is."
+        ]
+      },
+      {
+        text: "Få din skøjteflirt i hånden",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg lagde håndvarmeren i vanten og spurgte, om han ville prøve min sædevarme til fingre.",
+          "Jeg tilbød kakao, hvis han bandt mine skøjter. Vi gav aldrig helt slip bagefter."
+        ]
+      },
+      {
+        text: "Forklar den våde plet på bukserne",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg duppede bukserne med et lommetørklæde og fremviste ærterne som utæt kølepose.",
+          "Jeg dyppede vanten i kakao og viste, hvor galt det går, når man skåler i fart."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["to plastkrus", "en frysepose", "en flaske hyldeblomstsaft", "en svamp", "en rød regnponcho", "en rulle sejlgarn"],
+    missions: [
+      {
+        text: "Gør kanoen til en gondol for to",
+        pairs: [[4,5],[0,2]],
+        examples: [
+          "Jeg bandt ponchoen op som rød baldakin. Gudenåen lignede Venedig, hvis man kneb øjnene sammen.",
+          "Jeg hældte hyldeblomst i krusene og sang, til hun tilbød at ro hjem."
+        ]
+      },
+      {
+        text: "Hold dine tørre trusser hemmelige",
+        pairs: [[1,3],[0,4]],
+        examples: [
+          "Jeg lagde dem i en frysepose under svampen. Ingen andre meldte sig til at øse.",
+          "Jeg rullede dem ned i et krus og dækkede åbningen med hætten på ponchoen."
+        ]
+      },
+      {
+        text: "Hold jeres romance flydende",
+        pairs: [[0,3],[1,5]],
+        examples: [
+          "Jeg øste med et krus og vred svampen. Hun ville gerne se mine overarme i arbejde.",
+          "Jeg bandt en pose fuld af luft i kanoens snude. Det var min redningskrans til romantikken."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en pose jordnødder", "en baguette", "en blok papir", "en sort tusch", "en citron", "to dåser appelsinvand"],
+    missions: [
+      {
+        text: "Giv saxofonisten dit nummer",
+        pairs: [[2,3],[1,3]],
+        examples: [
+          "Jeg skrev alle otte cifre på blokken. Han troede, det var ønsket til næste nummer.",
+          "Jeg skrev det på brødposen og tilbød ham en lang fransk pause."
+        ]
+      },
+      {
+        text: "Spil en fræk solo uden instrument",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg rystede nødderne og lod dåserne åbne med et lille suk lige før omkvædet.",
+          "Jeg bed i citronen og spillede lufttrompet på brødet. Læberne sad perfekt."
+        ]
+      },
+      {
+        text: "Lok jazzflirten hen til dit bord",
+        pairs: [[2,5],[0,4]],
+        examples: [
+          "Jeg foldede en papirpil mellem to kolde sodavand. Den pegede på den ledige stol.",
+          "Jeg lagde en mund af jordnødder under to citronøjne og lod det ene blinke."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["et svedbånd", "en pakke sportstape", "en banan", "et par rene sokker", "en flaske vand", "en pose vingummibolde"],
+    missions: [
+      {
+        text: "Bliv valgt som padelmakker",
+        pairs: [[1,5],[0,4]],
+        examples: [
+          "Jeg tapede to vingummibolde sammen og rakte ham dem. Vi fungerer bedst som par.",
+          "Jeg tog svedbåndet på og hældte lidt vand i håret. Hun bad om en, der gav sig fuldt ud."
+        ]
+      },
+      {
+        text: "Slør et svedigt hjerte på brystet",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg tørrede trøjen med en sok og trak svedbåndet op på overarmen, hvor næste dråbe kom fra.",
+          "Med tape som skabelon og lidt vand lavede jeg hjertet om til klubbens logo."
+        ]
+      },
+      {
+        text: "Lær din flirt et smukt baghåndsslag",
+        pairs: [[2,3],[2,5]],
+        examples: [
+          "Jeg trak en sok over bananen som greb og viste hende, hvor blødt man må holde om skaftet.",
+          "Han fik bananen som bat og én vingummibold ad gangen. De skæve måtte vi spise."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en pose gulerødder", "en flaske rød saft", "en pakke smør", "et ugeblad", "to frosne pizzaer", "en blå kuglepen"],
+    missions: [
+      {
+        text: "Læg op til en date ved kassebåndet",
+        pairs: [[4,5],[0,3]],
+        examples: [
+          "Jeg skrev »Din ovn eller min?« på den øverste pizza og lod den køre forbi.",
+          "Jeg pegede på ugens opskrift for to og tilbød at stå for alle gulerødderne."
+        ]
+      },
+      {
+        text: "Forklar, hvorfor du står og rødmer",
+        pairs: [[1,2],[3,4]],
+        examples: [
+          "Jeg pressede det kolde smør mod kinden og sagde, at saftflasken havde smittet af.",
+          "Jeg viftede mig med bladet og påstod, at jeg var løbet hele vejen for at redde pizzaerne."
+        ]
+      },
+      {
+        text: "Vis, at din kurv tilhører en single",
+        pairs: [[2,3],[0,5]],
+        examples: [
+          "Jeg lagde smørret på bladets kontaktannoncer. Det er der, jeg plejer at finde noget til brødet.",
+          "Jeg skrev »Søger én mere at dele med« på posen. Der er grænser for råkost til én."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en vandfast tusch", "en hvid papirdug", "fire sikkerhedsnåle", "en energigel", "appelsinbåde", "en pose karameller"],
+    missions: [
+      {
+        text: "Giv løber nummer 69 et heppekys",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg skrev »Kys her« midt på dugen. Min kæreste løb lige igennem den med spids mund.",
+          "Jeg satte et 69-skilt på trøjen med en nål i hvert hjørne. Kysset smagte af appelsin."
+        ]
+      },
+      {
+        text: "Giv løbetrøjen en dybere udskæring",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg nålede en hvid papirkrave om det nye V. Det blev løbets første smoking med udsigt.",
+          "Jeg tegnede to runde buer efter appelsinbådene og klippede en fin hjerteudskæring."
+        ]
+      },
+      {
+        text: "Lok en flot løber til dit depot",
+        pairs: [[3,5],[1,5]],
+        examples: [
+          "Jeg tilbød gel på udturen og karameller på hjemturen. Han tog en runde ekstra.",
+          "Jeg bredte dugen ud og lagde en pil af karameller hen til min ende af bordet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en klase blå druer", "et par fryseposer", "en flaske vand", "en hvid serviet", "et glas æblegelé", "et stykke brie"],
+    missions: [
+      {
+        text: "Træd druer med din sommerflirt",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Vi tog poser om fødderne og delte en klase. Årgangen gav lige knap en mundfuld.",
+          "Jeg hævede servietten som startflag og tømte vandflasken, så der var plads til vores første pres."
+        ]
+      },
+      {
+        text: "Kald din plet et kys fra vinbonden",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg trykkede to halve druer mod servietten. Se selv, det ligner hans læber.",
+          "Jeg lagde gelé på brien og viste, hvor klistret et fransk kys kan være."
+        ]
+      },
+      {
+        text: "Invitér på ost i vinmarken",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg stak druerne i osten som bordkort og bad ham finde den drue, der lignede ham.",
+          "Jeg pakkede geléen i dobbelt pose, for hun havde lovet ost, hvis jeg tog noget sødt med."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["et rør chips", "en rulle malertape", "en lille notesbog", "en pose solsikkekerner", "en blyant", "en gul regnfrakke"],
+    missions: [
+      {
+        text: "Spot en sjælden scorefugl",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg tapede to halve chipsrør sammen til en kikkert. Der sad han med sin termokande.",
+          "Jeg noterede gul strube, rank ryg og intet tegn på ringmærkning."
+        ]
+      },
+      {
+        text: "Lok din mage ind i fugleskjulet",
+        pairs: [[3,5],[1,2]],
+        examples: [
+          "Jeg viftede med den gule hætte og raslede med kernerne. Han kendte mit parringskald.",
+          "Jeg tapede en side fra bogen på døren. »Ledig siddepind tæt på vinduet og mig.«"
+        ]
+      },
+      {
+        text: "Skjul rødmen på en fugletur",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg slog hætten op og stak næsen i chipsrøret, til han var færdig med at rose min sang.",
+          "Jeg bøjede mig over kernerne og sorterede dem med blyantspidsen. Det var et meget langt kompliment."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["et kulørt ugeblad", "to plastikskeer", "en pose bolcher", "et bredt hårbånd", "en pakke kiks", "en rød tusch"],
+    missions: [
+      {
+        text: "Vind travbanens frækkeste hat",
+        pairs: [[0,3],[1,3]],
+        examples: [
+          "Jeg foldede undertøjssiden til en vifte og stak den i hårbåndet. God luft i nakken.",
+          "Jeg satte to skeer i hårbåndet som ører. Det var en hoppe med ben i næsen."
+        ]
+      },
+      {
+        text: "Sæt en date på højkant i løb fire",
+        pairs: [[2,5],[0,4]],
+        examples: [
+          "Jeg skrev »Vinderen inviterer« på posen og satte tre bolcher på outsideren.",
+          "Vi lagde hver en kiks på en hest i bladets travtips. Taberen skulle bage næste gang."
+        ]
+      },
+      {
+        text: "Hep på din yndlingshingst",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg tegnede røde hjerter på skeerne og slog dem sammen, da min mand kom ind på en flot sidsteplads.",
+          "Jeg fyldte hårbåndets knude med bolcher. Hele tribunen kunne høre, når jeg rystede på hovedet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en pakke hundekiks", "en rulle hundeposer", "en flaske kildevand", "to papkrus", "et postkort", "en kuglepen"],
+    missions: [
+      {
+        text: "Lad hunden invitere din flirt ud",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg lagde et kort med potetryk og en kiks ved døren. »Må din ejer komme ud og lege?«",
+          "Jeg skrev mit nummer på en ren pose og bandt den som sløjfe på snoren. Han leverede selv beskeden."
+        ]
+      },
+      {
+        text: "Start en dobbeltdate i hundeskoven",
+        pairs: [[2,3],[0,5]],
+        examples: [
+          "Jeg hældte vand i et krus til hver hund. Vi andre måtte tale sammen, til de var færdige.",
+          "Jeg skrev vores fire navne på kiksepakken. De to med hale stod allerede ved bordet."
+        ]
+      },
+      {
+        text: "Undskyld for et vådt kys fra Fido",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg tilbød et rent krus i stedet for det, han havde slikket på, og tog det gamle med i en pose.",
+          "Jeg rakte ham vand til kinden og viftede ham tør med et postkort fra Vesterhavet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en flaske kildevand", "en æske myntepastiller", "et postkort med palmer", "en grøntsagssandwich", "en papirvifte", "to flasker iste"],
+    missions: [
+      {
+        text: "Sæt din flirt på tropehusets menu",
+        pairs: [[2,3],[1,5]],
+        examples: [
+          "Jeg lagde palmekortet ved sandwichen og viste ham dagens tilbud på bagsiden. Mig til halv pris.",
+          "Vi delte iste og myntepastiller. Jeg tilbød et frisk kys som husets dessert."
+        ]
+      },
+      {
+        text: "Red frisuren i det hede palmehus",
+        pairs: [[0,4],[1,2]],
+        examples: [
+          "Jeg stænkede vand i pandehåret, satte det på plads og kaldte viften en rejseføntørrer.",
+          "Jeg rullede lokken om pastilæsken og holdt kortet foran, til krøllen sad."
+        ]
+      },
+      {
+        text: "Gør en bænk til jeres ferieø",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg lavede havgus med sprøjt fra flasken og gav hende en iste i strandbaren.",
+          "Jeg bød på sandwich med udsigt til en viftende palmegren af papir."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en hvid T-shirt", "en avis", "en pakke tandstikkere", "en croissant", "to små juice", "et sæt snørebånd"],
+    missions: [
+      {
+        text: "Slør din morgenkåbe ved buffeten",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg tog trøjen udenpå og snørede kåben ind som en nederdel. Hotellets første gallakjole i frotté.",
+          "Jeg foldede avisen til et bredt slips med en tandstik som nål. Nu var det en morgenhabit."
+        ]
+      },
+      {
+        text: "Skaf en morgenplads hos din flirt",
+        pairs: [[3,4],[1,4]],
+        examples: [
+          "Jeg stod med en croissant og to juice. Han havde tilfældigvis et bord og to hænder.",
+          "Jeg bød på juice og den halvdel af avisen, der vender rigtigt på den anden side af bordet."
+        ]
+      },
+      {
+        text: "Vink din nattegæst op til dig",
+        pairs: [[2,3],[0,1]],
+        examples: [
+          "Jeg ridsede »Vågen?« i croissanten med tandstikken. Svaret kom i form af en stor bid.",
+          "Jeg hængte den hvide trøje ud af vinduet og vinkede med avisen. Det betød, at mine forældre var gået."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "cheeky",
+    items: ["en fransk hotdog", "et stykke parmesan", "et krydsordsblad", "en blyant", "en chokoladecroissant", "en æske halspastiller"],
+    missions: [
+      {
+        text: "Lær at flirte på aftenskolefransk",
+        pairs: [[0,4],[2,3]],
+        examples: [
+          "Jeg øvede »mon amour« på min hotdog og gemte croissanten til det første svar.",
+          "Jeg skrev »kys« på tre bogstaver i bladet. Hun rettede det til »bisou« og gav mig privatundervisning."
+        ]
+      },
+      {
+        text: "Forklar en hed sms til fransklæreren",
+        pairs: [[2,5],[1,3]],
+        examples: [
+          "Jeg viste min opgave om pastiller og hævdede, at »slik« var et navneord hele vejen igennem.",
+          "Jeg pegede på osten med blyanten. Det var den, jeg havde kaldt både moden og uimodståelig."
+        ]
+      },
+      {
+        text: "Øv din mest forførende udtale",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg tog en pastil og bestilte en fransk hotdog, som om jeg talte direkte i øret på Paris.",
+          "Jeg fik et hak med blyanten i papirposen for hvert perfekt fransk r. Kagen nåede at blive kold."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en ugeavis", "en rød kuglepen", "et målebånd", "en citronmåne", "et par sokker", "en madpakke med rugbrød"],
+    missions: [
+      {
+        text: "Lev op til din vilde datingprofil",
+        pairs: [[2,4],[0,3]],
+        examples: [
+          "Jeg målte mig med to oprullede sokker under hælene. Så passede de sidste tre centimeter.",
+          "På profilen stod der »egen bolig med udsigt til månen«. Jeg fandt boligen i avisen og tog selv månen med."
+        ]
+      },
+      {
+        text: "Svar på din eks’ kontaktannonce",
+        pairs: [[0,1],[1,3]],
+        examples: [
+          "Jeg overstregede »søger en som dig« og tilføjede »bare med eget abonnement på sport«.",
+          "Jeg skrev »Savner nu kun min halve kage« på emballagen og sendte teksten til ugeavisen."
+        ]
+      },
+      {
+        text: "Bevis, at du er en god forsørger",
+        pairs: [[2,5],[4,5]],
+        examples: [
+          "Jeg målte rugbrødet op. Hun fik både den største halvdel og den gode endeskive.",
+          "Jeg havde pakket frokost og tørre sokker. Det gjorde større indtryk end mit lånebevis."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en lommelygte", "en pose lakridsstænger", "en pose chokoladeknapper", "to papkrus", "en rulle sejlgarn", "et postkort"],
+    missions: [
+      {
+        text: "Blink et frækt forslag i morse",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg holdt kortet foran lygten og blinkede »Kys?«. Spørgsmålstegnet tog det meste af aftenen.",
+          "Jeg lagde prikker og streger af chokolade og lakrids. Hun spiste straks mellemrummet mellem os."
+        ]
+      },
+      {
+        text: "Åbn en privat linje til din flirt",
+        pairs: [[3,4],[0,3]],
+        examples: [
+          "Jeg bandt snor mellem to krus. Min dybeste stemme fik hele ledningen til at dirre.",
+          "Jeg lyste på min mund og talte gennem kruset. Han sad så tæt, at forbindelsen var fremragende."
+        ]
+      },
+      {
+        text: "Send en spiselig besked i kode",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg knækkede lakridsen til bogstaver oven på kortet. Adressen var min mund.",
+          "Vi aftalte én chokoladeknap i kruset for hvert kys. Jeg måtte hente en større kop."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["seks flasker danskvand", "en blå affaldssæk", "en avis", "to ispinde", "en rulle brun tape", "en kuglepen"],
+    missions: [
+      {
+        text: "Få en date ud af en pantbon",
+        pairs: [[0,5],[0,3]],
+        examples: [
+          "Jeg skrev »Skal vi slå vores formuer sammen?« på bonen fra de seks flasker.",
+          "Jeg byttede panten til to is og tilbød ham halvdelen af afkastet."
+        ]
+      },
+      {
+        text: "Flirt ved papircontaineren",
+        pairs: [[2,5],[2,4]],
+        examples: [
+          "Jeg satte ring om et romantisk biograftilbud i avisen og håbede, hun ville hjælpe med at genbruge det.",
+          "Jeg tapede to halve kontaktannoncer sammen til »Savner du mig fra tredje?«"
+        ]
+      },
+      {
+        text: "Gem dit kærestebrev i skraldet",
+        pairs: [[1,4],[1,2]],
+        examples: [
+          "Jeg forseglede den blå sæk med tre lag tape. Selv jeg skal jo kunne modstå fristelsen.",
+          "Jeg pakkede brevet ind i finanssiderne og lagde det nederst i sækken. Et gammelt fejlkøb."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en flaske druesaft", "en pose saltmandler", "et glas kirsebær", "en lille notesbog", "et par kaffefiltre", "et stykke mørk chokolade"],
+    missions: [
+      {
+        text: "Beskriv din date som en dyr vin",
+        pairs: [[2,3],[1,5]],
+        examples: [
+          "Jeg skrev »mørke kirsebær, lang eftersmag« i bogen. Så læste jeg det højt med øjenkontakt.",
+          "Jeg smagte på mandler og chokolade og sagde, at hun også var lidt salt udenpå og sød inderst inde."
+        ]
+      },
+      {
+        text: "Bluf dig til endnu en vinsmagning",
+        pairs: [[0,4],[1,3]],
+        examples: [
+          "Jeg hældte druesaften gennem et filter og inviterede ham til en privat smagning af anden presning.",
+          "Jeg førte omhyggeligt regnskab over mandlerne. De andre troede, jeg var fra vinguiden."
+        ]
+      },
+      {
+        text: "Få en undskyldning for røde læber",
+        pairs: [[0,2],[2,4]],
+        examples: [
+          "Jeg blandede kirsebær i saften og satte glasset ved siden af hans meget røde kind.",
+          "Jeg duppede kirsebærsaft af munden med et kaffefilter. Kyssetrykket passede præcis."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en pose hvedemel", "et glas syltetøj", "en træske", "et viskestykke", "en rulle madpapir", "en sort tusch"],
+    missions: [
+      {
+        text: "Find en mage til din surdej",
+        pairs: [[4,5],[1,5]],
+        examples: [
+          "Jeg skrev »Boblende single søger varme hænder« på madpapiret og lagde det over skålen.",
+          "Jeg tømte glasset og skrev »Moden, syrlig og klar til at flytte sammen« på etiketten."
+        ]
+      },
+      {
+        text: "Få bageren til at ælte med dig",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg mødte op med mel og ske og bad ham vise mig, hvornår man går over til at bruge hænderne.",
+          "Jeg kom med hjemmelavet syltetøj under et klæde. Han fik kun lov at smage, hvis vi bagte bollerne sammen."
+        ]
+      },
+      {
+        text: "Sæt et frækt aftryk i melet",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg rullede viskestykket til en trutmund og trykkede et stort kys i det hvide bord.",
+          "Jeg tegnede to runde bagdele i melet med skaftet og trykkede mønstret af på madpapir."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en pose blandet slik", "en håndlygte", "et ugeblad", "en rulle prismærker", "en kuglepen", "to flasker vand"],
+    missions: [
+      {
+        text: "Få en elevatorflirt med hjem",
+        pairs: [[3,4],[0,2]],
+        examples: [
+          "Jeg skrev »Kaffe på femte?« på et mærke og satte det på min jakke i øjenhøjde.",
+          "Jeg bød på slik og viste udsigten fra min altan i boligreportagen. Han ville gerne se resten."
+        ]
+      },
+      {
+        text: "Gør elevatorstoppet til en date",
+        pairs: [[1,5],[2,4]],
+        examples: [
+          "Jeg stillede flaskerne over lygten. Hyggeligere vandbar finder man ikke mellem anden og tredje.",
+          "Vi udfyldte bladets partest med den samme pen. Da døren gik op, havde vi lige købt hund."
+        ]
+      },
+      {
+        text: "Sæt et kys på hver etage",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg mærkede posens vingummimunde med etagenumre. Der var to til penthouselejligheden.",
+          "Jeg tegnede små læber på lampens klare folie og sendte et lysende kys ud på hver repos."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en æske ternet lakridskonfekt", "en pakke vaniljekranse", "et æg", "en rulle sølvpapir", "en avis med skakopgaver", "en læbestift"],
+    missions: [
+      {
+        text: "Sæt din skakflirt i kyssemat",
+        pairs: [[4,5],[0,1]],
+        examples: [
+          "Jeg satte et læbeaftryk ved løsningen i avisen. Den kloge spiller tog præmien med det samme.",
+          "Jeg lagde vaniljekranse på konfektens sorte felter. Så kunne hun kun flytte munden hen til min."
+        ]
+      },
+      {
+        text: "Byt dronningen ud med dig selv",
+        pairs: [[2,3],[2,5]],
+        examples: [
+          "Jeg tegnede mit ansigt på ægget og foldede en sølvkrone. Jeg måtte holde mig i ro på feltet.",
+          "Jeg gav ægget min præcise læbefarve. Kongen havde ingen indvendinger."
+        ]
+      },
+      {
+        text: "Foreslå en usædvanlig rokade",
+        pairs: [[1,3],[0,4]],
+        examples: [
+          "Jeg gav to vaniljekranse sølvkroner og foreslog, at vi byttede ringe i stedet for pladser.",
+          "Jeg lagde slik på tegningen i avisens skakspalte. Når kongen flyttede, rykkede vi selv en stol tættere på."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["to dåser tun", "en pose proteinpulver", "et håndklæde", "en pakke tyggegummi", "et svedbånd", "en halv liter mælk"],
+    missions: [
+      {
+        text: "Vis dine muskler for holdets flirt",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg lagde en dåse i hver ende af håndklædet og løftede min første tunge vægt.",
+          "Jeg bar posen under armen og tørrede panden med svedbåndet. Han måtte selv gætte, hvor tung den var."
+        ]
+      },
+      {
+        text: "Bed om hjælp til den sidste øvelse",
+        pairs: [[2,4],[1,5]],
+        examples: [
+          "Jeg sad fast med svedbåndet i håndklædet. Hun måtte gerne vise mig ud af den omvendte svane.",
+          "Jeg bad ham ryste den sidste klump pulver ud i mælken. Det er den øvelse, jeg nyder at se på."
+        ]
+      },
+      {
+        text: "Bliv klar til et kys efter tunmad",
+        pairs: [[0,3],[3,5]],
+        examples: [
+          "Jeg tog et stykke tyggegummi for hver dåse. Han skulle nødig kunne gætte farvandet.",
+          "Jeg skyllede efter med mælk og tyggede mig helt frem til den friske del af eftersmagen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["et sæt spillekort", "en pose lykkekager", "en rød tusch", "en citron", "en pakke sukkerknalder", "et lille lommespejl"],
+    missions: [
+      {
+        text: "Spå din date en hed weekend",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg tegnede en sol på hjerter konge og sagde, at hun skulle pakke meget lidt tøj.",
+          "Jeg læste »En hemmelig beundrer venter på dig« og holdt spejlet, så hun kunne se mig bag sin skulder."
+        ]
+      },
+      {
+        text: "Vis, hvem du ender med at kysse",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg bad ham trække ét kort. Under hele bunken lå spejlet med dagens vinder.",
+          "Jeg mærkede én lykkekage med en rød prik. Han tog den, før jeg nåede at forklare reglerne."
+        ]
+      },
+      {
+        text: "Forudsig dit kærlighedsliv i teen",
+        pairs: [[3,4],[0,4]],
+        examples: [
+          "Jeg lod en sukkerknald sejle på en citronbåd. Ved første bølge var jeg tilbage på markedet.",
+          "Jeg balancerede en sukkerknald på hjerter to over koppen. Så længe den blev der, var vi et par."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en pakke ørepropper", "en opladerledning", "et par høretelefoner", "et musikblad", "en rulle tape", "en lille kakaomælk"],
+    missions: [
+      {
+        text: "Del en sjæler på bagsædet",
+        pairs: [[1,2],[3,5]],
+        examples: [
+          "Jeg fik strøm på mobilen, og vi tog en øresnegl hver. Ledningen var dejlig kort.",
+          "Jeg slog op på sangteksten og sang den med ham over en fælles kakao. Vi delte også sugerøret."
+        ]
+      },
+      {
+        text: "Gør klar til en fræk ønskekoncert",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg viste hende bladets ti bedste sange til et kys og gav resten af bilen ørepropper.",
+          "Jeg tapede høretelefonerne fast som hjerte på instrumentbrættet, mens vi holdt parkeret. Hun måtte vælge sangen."
+        ]
+      },
+      {
+        text: "Fortæl, at du vil være mere end ven",
+        pairs: [[1,3],[4,5]],
+        examples: [
+          "Jeg lagde ledningen som et hjerte om »Vi to« på bladets forside og ventede på et tegn.",
+          "Jeg tapede to sugerør fast til den lille karton. På det ene skrev jeg »kun for kærester«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en turguide til Danmark", "en pose saltfisk", "en rød kuglepen", "et par uldsokker", "to kaffekrus", "en lille pose sandkager"],
+    missions: [
+      {
+        text: "Flyt din flirt fra Fyn til Jylland",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg tegnede en pil fra hendes by til min adresse. Afstanden var kun fire centimeter.",
+          "Jeg lokkede med hjemmebag og varme sokker. Det med hjemmebag krydsede vi af i kiosken."
+        ]
+      },
+      {
+        text: "Kys på halvvejen til Jylland",
+        pairs: [[1,4],[0,5]],
+        examples: [
+          "Vi lagde en streg af saltfisk mellem krusene og lænede os ind over, da kaffen var kold.",
+          "Vi fandt midten af broen i bogen og kyssede hen over sidste sandkage på kortet."
+        ]
+      },
+      {
+        text: "Send en pakke til din fjernflirt",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg fyldte sokkerne med saltfisk. Hun savnede både Vesterhavet og mine varme tæer.",
+          "Jeg skrev »Her mangler du« på det ene krus og sendte det andet med, så jeg havde en grund til at komme."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["to små æbletærter", "en pose nødder", "en æske fyrfadslys", "en pakke servietter", "en tegneserie", "en blyant"],
+    missions: [
+      {
+        text: "Tryl en blinddate om til en tegning",
+        pairs: [[4,5],[1,3]],
+        examples: [
+          "Jeg brugte sidste stribe som model og gav os selv hver sin tankeboble. Begge tænkte »Endelig«.",
+          "Jeg lagde mit ansigt i nødder på servietten. Hun genkendte ørerne først."
+        ]
+      },
+      {
+        text: "Smugl et kompliment ind på bonen",
+        pairs: [[3,5],[0,4]],
+        examples: [
+          "Jeg skrev »Dejligt smil, uvurderligt« på servietten og lod beløbet stå åbent.",
+          "Jeg rev »Hvilken lækkerbisken!« ud af bladet og lagde det på hendes bon for to tærter."
+        ]
+      },
+      {
+        text: "Varm fire kolde fødder på en date",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg satte lysene på bordet og serverede æbletærterne, mens vi talte os varme.",
+          "Vi knækkede nødder over tegneserien og lo så højt, at vi glemte, vi begge havde overvejet at aflyse."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "cheeky",
+    items: ["en nøglesnor", "en lille hængelås", "et cykelkort", "en pakke klistermærker", "en rød kuglepen", "en mikrofiberklud"],
+    missions: [
+      {
+        text: "Lås jeres forelskelse fast",
+        pairs: [[1,3],[0,4]],
+        examples: [
+          "Jeg satte to små hjerter på låsen og lukkede den om vores egne cykler.",
+          "Jeg skrev begge navne på snoren og bandt en knude. Vi fik brug for naboens negle til at komme fri."
+        ]
+      },
+      {
+        text: "Giv en ekstranøgle på en fræk måde",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg lagde nøglen ved vores første kys på kortet og lod snoren vise vejen hen til mit soveværelse.",
+          "Jeg pakkede nøglen i en blød klud med mærket »Til blankpolerede hensigter«."
+        ]
+      },
+      {
+        text: "Vis din date, at vejen er åben",
+        pairs: [[2,4],[1,5]],
+        examples: [
+          "Jeg tegnede den smukkeste cykelrute til mit hus og satte et stort kryds ved den ulåste havelåge.",
+          "Jeg gned låsen blank og lod den stå åben. Hun kaldte det en meget jysk invitation."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en pose peberkorn", "en rulle gavepapir", "en pakke kanelstænger", "en sort tusch", "en pose vingummihjerter", "en dåse paprika"],
+    missions: [
+      {
+        text: "Slip for peber på din 30-årsdag",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg skrev »Gift i går« på peberposen. Mine venner bad straks om at se billeder.",
+          "Jeg lagde kanelstænger som et 25-tal og bestak vidnerne med hjerter. Fem år mere, tak."
+        ]
+      },
+      {
+        text: "Giv en pebersvend lidt håb",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Jeg pakkede et enkelt hjerte ind i så meget papir, at han fik en hel aften til at finde kærligheden.",
+          "Jeg skrev »Reserveret til vielsesringe« på den tømte dåse. Der var plads til begge to."
+        ]
+      },
+      {
+        text: "Gør krydderihylden til en flirt",
+        pairs: [[0,5],[1,2]],
+        examples: [
+          "Jeg kom et enkelt peberkorn i paprikaen. »Også alene på hylden?« spurgte jeg hende.",
+          "Jeg rullede invitationen til kanelsnegle rundt om en kanelstang og gav ham mit bedste bagersmil."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["et sæt spillekort", "rød frugtfarve", "et hvidt lommetørklæde", "en lille lup", "en rulle tape", "en flaske kirsebærsaft"],
+    missions: [
+      {
+        text: "Giv mordgåden et utroligt alibi",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg foreviste hjerter dame og et broderet lommetørklæde. Hun kunne bekræfte, at jeg var i rosenhaven.",
+          "Jeg bad detektiven undersøge vores to læbeaftryk på flasken. Vi var optaget ved baren."
+        ]
+      },
+      {
+        text: "Plant et falsk spor af læbestift",
+        pairs: [[1,2],[4,5]],
+        examples: [
+          "Jeg trykkede en rød mund på stoffet med en finger dyppet i frugtfarve.",
+          "Jeg satte tape over et aftryk i kirsebærsaft og løftede det som bevis. Det smagte mistænkeligt sødt."
+        ]
+      },
+      {
+        text: "Afslør festens hemmelige beundrer",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg undersøgte hjerter knægt med luppen. Det var tjenerens overskæg helt ned i mindste krølle.",
+          "Jeg fjernede et fnug fra brevet med tape. Det matchede hans hvide lommetørklæde, og han tilstod med et buk."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en rulle køkkenpapir", "to citroner", "en bakke rejer", "en pose chips", "en pakke engangshandsker", "en tube mayonnaise"],
+    missions: [
+      {
+        text: "Spis rejer uden at miste charmen",
+        pairs: [[2,4],[0,1]],
+        examples: [
+          "Jeg pillede rejerne med handsker og tog den ene af med et elegant lille svirp.",
+          "Jeg foldede en papirsmæk og gemte en citron i lommen. Jeg duftede af sommer hele aftenen."
+        ]
+      },
+      {
+        text: "Giv skaldyrsfadet kyssemund",
+        pairs: [[2,5],[1,3]],
+        examples: [
+          "Jeg lagde rejer i en bue og satte en lille skønhedsplet af mayonnaise på overlæben.",
+          "Jeg lagde to store chips med krumningen mod hinanden. Et par dråber citron gav publikum samme mund."
+        ]
+      },
+      {
+        text: "Vind prisen for aftenens bedste dyp",
+        pairs: [[3,5],[0,4]],
+        examples: [
+          "Jeg dyppede hele chippen på højkant i mayonnaisen og trak den op uden én dråbe på skjorten.",
+          "Jeg bukkede dybt med handskerne på og lod den lange papirserviet glide hen over gulvet som et slæb."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en hvid papirdug", "en pakke sikkerhedsnåle", "en klase vindruer", "laurbærblade", "en pose hårelastikker", "en flaske danskvand"],
+    missions: [
+      {
+        text: "Red din toga, før den falder",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg fæstnede dugen med to nåle. Rom blev heller ikke bygget med én hånd på hoften.",
+          "Jeg samlede stoffet med elastikker og hængte en drueklase på knuden som kejserligt segl."
+        ]
+      },
+      {
+        text: "Byd den romerske gudinde til bords",
+        pairs: [[2,5],[1,3]],
+        examples: [
+          "Jeg serverede druer i danskvand og kaldte det en meget ung mousserende vin.",
+          "Jeg satte to laurbærblade på min skulder og udnævnte mig selv til hendes personlige tjener."
+        ]
+      },
+      {
+        text: "Kron den mest afklædte kejser",
+        pairs: [[3,4],[0,5]],
+        examples: [
+          "Jeg flettede en krans af laurbærblade og elastikker. Den var aftenens mest solide beklædningsdel.",
+          "Jeg snoede en strimmel dug om flasken som et diadem. Da det sad, fik han både krone og bobler."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["et franskbrød", "en pakke træspyd", "en pose revet ost", "et glas perleløg", "en rød peberfrugt", "en dåse ananas"],
+    missions: [
+      {
+        text: "Indfør kyssebøder ved fonduen",
+        pairs: [[0,1],[3,5]],
+        examples: [
+          "Jeg skar mit brød lige lovlig småt til spyddet. Min kæreste havde selv foreslået bøden.",
+          "Perleløg og ananas på samme gaffel gav ét kys. Vi løb overraskende hurtigt tør for løg."
+        ]
+      },
+      {
+        text: "Red en lang ostetråd over bordet",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg drejede spyddet som en garnvinde. Hele posen havde åbenbart smeltet sig til én tråd.",
+          "Jeg fangede tråden på brødet og dækkede hullet i min borddames mad med et rødt peberhjerte."
+        ]
+      },
+      {
+        text: "Servér et frækt par i gryden",
+        pairs: [[1,4],[2,3]],
+        examples: [
+          "Jeg skar to lange ben af peberfrugten og stak dem på spyd. De dansede cancan i osten.",
+          "Jeg lagde to perleløg under et tæppe af revet ost og lod gæsterne gætte, hvem der puttede."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en glimmertusch", "en rulle tape", "et ark klistermærker", "en pakke vådservietter", "en dåse ananasringe", "et lille lommespejl"],
+    missions: [
+      {
+        text: "Skjul det forkerte navn på din arm",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg dækkede navnet med en hjertemærkat og skrev »ledig plads« med glimmer.",
+          "Jeg brugte spejlet og en serviet til at rette »Lone« til »Lo«. Det blev til en samtale om vilde katte."
+        ]
+      },
+      {
+        text: "Tilbyd en tatovering for én dans",
+        pairs: [[1,5],[2,4]],
+        examples: [
+          "Jeg holdt spejlet, mens hun prøvede min diskrete tatovering af tape. Den var helt gennemsigtig.",
+          "Hun valgte et gult klistermærke, og jeg tilbød en ægte ananasring med i prisen."
+        ]
+      },
+      {
+        text: "Afslør festens glitrende dobbeltliv",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg tørrede glimmernavnet af mit håndled og præsenterede mig igen. Om dagen hedder jeg faktisk Bente.",
+          "Jeg tapede dåsens etiket over mit navneskilt. Mit kunstnernavn er »Sød i egen saft«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["et par ørepropper", "en gul cykelvest", "et knæklys", "to papkrus", "en rulle malertape", "en tyk tusch"],
+    missions: [
+      {
+        text: "Få en date på lydløst diskotek",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg skrev »Danser du med mig?« på vesten. Svaret kunne ses helt henne ved garderoben.",
+          "Jeg gemte lyset i det ene krus. Han fandt det på første forsøg og vandt en sjæler."
+        ]
+      },
+      {
+        text: "Vis, at du er på den frække kanal",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg satte lyset i vestens lynlås og lod det synke ét hak ved hvert omkvæd.",
+          "Jeg tapede propperne uden på mine høretelefoner som små horn. Nu kunne alle se, hvad jeg hørte."
+        ]
+      },
+      {
+        text: "Advar din flirt om din sangstemme",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Jeg rakte hende et krus med ørepropper lige inden de høje toner.",
+          "Jeg skrev »Undskyld på forhånd« på et stykke tape og satte det tværs over min mund."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en pose saltkringler", "en pakke hvide snørebånd", "et blåternet viskestykke", "en flaske æblebrus", "en pose radiser", "to paptallerkener"],
+    missions: [
+      {
+        text: "Snør dig ind til oktoberfest",
+        pairs: [[1,2],[0,1]],
+        examples: [
+          "Jeg trak snørebånd på kryds over viskestykket. Min barm fik sin egen lille biergarten.",
+          "Jeg trak kringler på snøren i skjorten. Jo flere snacks jeg bød på, jo mere luft fik jeg."
+        ]
+      },
+      {
+        text: "Giv en bayersk kærlighedsgave",
+        pairs: [[0,4],[2,3]],
+        examples: [
+          "Jeg lagde et hjerte af kringler med en radise i midten. Det blev rødt, før jeg gjorde.",
+          "Jeg svøbte æblebrusen i blå tern og overrakte den til hende, der fik mig til at boble."
+        ]
+      },
+      {
+        text: "Slå takten til en fræk tyrolerpolka",
+        pairs: [[3,5],[2,4]],
+        examples: [
+          "Jeg brugte flasken som mikrofon og to tallerkener som bækkener. Hofterne tog resten.",
+          "Jeg bandt radiser i hvert hjørne af viskestykket og lod det svinge i takt med mit skørt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en pose pastasløjfer", "en perlehvid ballonsnor", "en rød læbestift", "en lille æske rosiner", "en pakke sugerør", "en sort serviet"],
+    missions: [
+      {
+        text: "Bliv festens farligste 20’er-dame",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg trak pastasløjfer på snoren og lod min meget italienske perlekæde dingle til knæene.",
+          "Jeg satte en sort serviet i håret og gav mig selv en mund så rød, at orkestret tabte takten."
+        ]
+      },
+      {
+        text: "Gem et kys i jazzklubbens garderobe",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "Jeg kyssede låget på rosinæsken og afleverede den som glemt hjerte under hans nummer.",
+          "Jeg rullede en besked ind i et sugerør og bandt det om min flirts hatteæske. »Mød mig bag frakkerne.«"
+        ]
+      },
+      {
+        text: "Sy en herresløjfe uden nål og tråd",
+        pairs: [[4,5],[0,3]],
+        examples: [
+          "Jeg foldede en sort serviet om et sugerør og stak det gennem kraven som afstivning.",
+          "Jeg satte pastasløjfer fast på skjorten med klistrede rosiner. Dansegulvet duftede af Italien."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en pose pebernødder", "en blok papir", "en blyant", "et hvidt gavebånd", "en pakke misteltenpynt", "en æske chokolader"],
+    missions: [
+      {
+        text: "Flyt misteltenen hen til din flirt",
+        pairs: [[3,4],[0,4]],
+        examples: [
+          "Jeg bandt en lang snor i pynten og trak december måneds bedste fangst hen over loftet.",
+          "Jeg lagde et spor af pebernødder frem til grenen. Han foreslog selv at tage pynten med til sofaen."
+        ]
+      },
+      {
+        text: "Indfør tidsbestilling til julekys",
+        pairs: [[1,2],[2,5]],
+        examples: [
+          "Jeg tegnede en kalender med ti minutter mellem kyssene. Der skal også være tid til æbleskiver.",
+          "Jeg skrev tider i chokoladelåget. Han valgte klokken otte med nougat."
+        ]
+      },
+      {
+        text: "Send en diskret juleflirt på job",
+        pairs: [[1,3],[0,5]],
+        examples: [
+          "Jeg rullede en seddel med »Glædelig jul« om et hvidt bånd. På bagsiden stod der »Kaffe i januar?«",
+          "Jeg gemte en pebernød blandt de fine chokolader. Hun var den eneste, der kendte min interne nissekode."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en flaske hindbærbrus", "en rulle klistermærker", "et sæt terninger", "en pose vingummilæber", "en dåse peanuts", "et lille målebæger"],
+    missions: [
+      {
+        text: "Vind en dyst i kyssekunst",
+        pairs: [[2,3],[1,5]],
+        examples: [
+          "Vi slog om, hvem der kunne holde flest vingummilæber på næsen. Det var en meget nøgtern jury.",
+          "Jeg klistrede et lille hjerte på bægeret for hvert luftkys, der ramte helt ned i bunden."
+        ]
+      },
+      {
+        text: "Lad terningerne vælge din bordflirt",
+        pairs: [[2,4],[1,2]],
+        examples: [
+          "Jeg gav hver plads et antal nødder og slog en sekser. Ved bord seks sad min egen kone.",
+          "Jeg mærkede terningerne med initialer. Da to ens bogstaver landede øverst, rødmede vi begge."
+        ]
+      },
+      {
+        text: "Skænk en smagsprøve på romantik",
+        pairs: [[0,5],[0,3]],
+        examples: [
+          "Jeg målte præcis to fingerbredder hindbærbrus op. Mere kunne jeg ikke love på første date.",
+          "Jeg lod to vingummimunde flyde rundt i det røde brus. Efter ti minutter hang de sammen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "cheeky",
+    items: ["en rulle gavebånd", "en æske figenstænger", "en pose balloner", "en flaske alkoholfri cider", "en køkkenrulle", "en pose tørrede abrikoser"],
+    missions: [
+      {
+        text: "Giv en flyttekasse lidt sexappeal",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg snørede et korset om kassen og satte to balloner bagpå. Den skulle jo bæres med begge hænder.",
+          "Jeg rullede to figenstænger i papir som lange øjenvipper og gav kassen et dovent blik."
+        ]
+      },
+      {
+        text: "Indvi jeres nye lejlighed med manér",
+        pairs: [[0,3],[4,5]],
+        examples: [
+          "Vi klippede snoren til køkkenet og skålede for, at der faktisk var plads til os begge.",
+          "Jeg satte abrikoser på et stykke køkkenrulle og indviede vores eneste hylde med en lille buffet."
+        ]
+      },
+      {
+        text: "Hold en tale for husets frække par",
+        pairs: [[1,2],[3,5]],
+        examples: [
+          "Jeg talte om modsætninger med en lang figenstang i den ene hånd og en rund ballon i den anden.",
+          "Jeg løftede cideren for de to søde abrikoser, der havde fundet sammen i en svær tid med tørke."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en rulle gavepapir", "en rød sløjfe", "en tom papæske", "en rulle tape", "en pose bomuldsvat", "en sort tusch"],
+    missions: [
+      {
+        text: "Beløn din robot for at finde trusser",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg pakkede trusserne pænt ind med sløjfe. Den var jo den eneste i huset, der altid samlede dem op.",
+          "Jeg satte en æske med »Dagens fangst« på ryggen af robotten og lagde mit fineste undertøj i."
+        ]
+      },
+      {
+        text: "Skjul en fræk ridse i stuegulvet",
+        pairs: [[0,3],[2,4]],
+        examples: [
+          "Jeg tapede et stykke papir hen over det hjerte, sengen havde tegnet i parketten.",
+          "Jeg stillede en kasse med vat over mærket og sagde, at det var kattens nye penthouse."
+        ]
+      },
+      {
+        text: "Send en kørende invitation til kys",
+        pairs: [[1,5],[0,4]],
+        examples: [
+          "Jeg skrev »Kys chaufføren« på sløjfen og satte den på støvsugeren. Jeg havde fjernbetjeningen.",
+          "Jeg rullede et hjerte af rødt papir, fyldte det med vat og sendte det med robotten ind under hans stol."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en lommelygte", "en pose skumfiduser", "to fyrfadslys", "en pakke spillekort", "en pose salte mandler", "en lille radio"],
+    missions: [
+      {
+        text: "Gør strømsvigtet til en fræk aften",
+        pairs: [[0,3],[2,5]],
+        examples: [
+          "Jeg lyste på hjerterne i kortspillet. Vi havde aftalt et kys for hvert rødt kort.",
+          "Jeg fandt en sjæler på radioen og dækkede op med levende lys. Strømmen kom igen alt for tidligt."
+        ]
+      },
+      {
+        text: "Få en romantisk skygge på væggen",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg lod to skumfiduser mødes foran lygten. På væggen lignede det et meget langt filmkys.",
+          "Jeg rejste hjerter konge og dame et stykke fra lysene, så skyggerne kunne holde i hånd."
+        ]
+      },
+      {
+        text: "Find din kærestes mund i mørket",
+        pairs: [[1,4],[4,5]],
+        examples: [
+          "Jeg fulgte lyden af salte mandler og rakte en sød skumfidus frem til samme adresse.",
+          "Vi skruede ned for radioen. Så kunne jeg høre nøjagtig, hvor den næste mandel blev knust."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en pakke tøjklemmer", "en engangsdug", "en rulle aluminiumsfolie", "en opvaskebørste", "en rød cykellygte", "et viskestykke"],
+    missions: [
+      {
+        text: "Giv dit morgenbad et scenetæppe",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Jeg klemte dugen op i døråbningen. Min kæreste havde købt billet til premieren på håndklædedansen.",
+          "Jeg foldede en sølvstang omkring viskestykket. Det dækkede lige nok til en forpremiere."
+        ]
+      },
+      {
+        text: "Hold koncert i brusekabinen",
+        pairs: [[3,4],[2,3]],
+        examples: [
+          "Jeg sang i børsten og lod baglygten blinke uden for kabinen. Min nabo bad om en bedre trommeslager.",
+          "Jeg svøbte skaftet i sølvpapir. Min blanke mikrofon havde opvaskegaranti."
+        ]
+      },
+      {
+        text: "Vis, at der er plads til to i badet",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg klemte baglygten på døren. Min kæreste ved, at fast lys betyder »kom ind med kaffe«.",
+          "Jeg rullede dugen ud som løber og viftede med viskestykket, da jeg hørte hende i gangen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["et indretningsblad", "en tommestok", "en rulle malertape", "en rød neglelak", "en mikrofiberklud", "en pose lakridsstænger"],
+    missions: [
+      {
+        text: "Del din badehylde med kæresten",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg målte en hel hylde op med tape. Hun fik 58 centimeter mere end min sidste kæreste.",
+          "Jeg pudsede spejlet og lagde bladet åbent på »Plads til to«. Han kom hjem med tre flyttekasser."
+        ]
+      },
+      {
+        text: "Tegn en fræk plan for soveværelset",
+        pairs: [[0,5],[1,3]],
+        examples: [
+          "Jeg lagde lakridsstænger på bladets plantegning. Nu gik der en direkte rute fra døren til puderne.",
+          "Jeg tegnede to små røde krydser præcis en kysseafstand fra hinanden på min tommestok."
+        ]
+      },
+      {
+        text: "Dæk over kys på det nymalede skab",
+        pairs: [[2,4],[0,3]],
+        examples: [
+          "Jeg tørrede læberne af med kluden og lagde et stykke malertape hen over de sidste spor.",
+          "Jeg fandt en side om prikkede låger i bladet og satte små prikker med lak oven på kysset."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en pose røde elastikker", "tre plastikposer", "en lommekalender", "en nylonstrømpe", "to bagagemærker", "en tusch"],
+    missions: [
+      {
+        text: "Sæt jeres undertøj på turnus",
+        pairs: [[2,5],[0,1]],
+        examples: [
+          "Jeg noterede striber mandag og blonder fredag. Min kæreste forhandlede sig til en ekstra fredag.",
+          "Jeg sorterede ugens sæt i tre poser. Røde elastikker betød, at jeg også forventede pæne sokker til."
+        ]
+      },
+      {
+        text: "Pak den frække weekends taske",
+        pairs: [[3,4],[1,5]],
+        examples: [
+          "Jeg satte en mærkat med »Aftenkjole« på strømpen. Resten af tøjet var hans overraskelse.",
+          "Jeg skrev »Fredag«, »lørdag« og »hvis vi bliver« på poserne og håbede især på den sidste."
+        ]
+      },
+      {
+        text: "Gem datoen for et hemmeligt gensyn",
+        pairs: [[0,2],[4,5]],
+        examples: [
+          "Jeg lagde en rød elastik om den rette uge i kalenderen. Han ved godt, hvad den farve betyder.",
+          "Jeg skrev datoen bag på et bagagemærke og lod det stikke ud af lommen på hans taske."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["to hvide T-shirts", "en avis", "en pakke elastikker", "en chokoladebar", "en sprittusch", "en rulle bagepapir"],
+    missions: [
+      {
+        text: "Genfind din flirt i dynebetrækket",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg råbte gennem røret fra bagepapiret og raslede med sportssektionen. Stillingen kom straks fra den anden ende.",
+          "Jeg fastgjorde en chokoladebar til åbningen med elastikker. Tre sekunder senere var han ude."
+        ]
+      },
+      {
+        text: "Stop nattens store pudetyveri",
+        pairs: [[0,4],[0,1]],
+        examples: [
+          "Jeg skrev »Din« og »Også din, åbenbart« på to T-shirts og trak én over hver pude. Det hjalp én nat.",
+          "Jeg trak en T-shirt over puden og fyldte aviser ind under den. Nu kan jeg høre tyveriet."
+        ]
+      },
+      {
+        text: "Bestil en flirtende vækning",
+        pairs: [[3,4],[2,5]],
+        examples: [
+          "Jeg skrev »Kys mig kl. 7« på chokoladen ved hendes pude. Den første vækning kom kvart i seks.",
+          "Jeg bandt et brev om rullen med en elastik og lod den trille hen til hans vækkeur."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en frossen pizza", "en tube tomatpuré", "tørret oregano", "to små stearinlys", "en pose mel", "et stykke mozzarella"],
+    missions: [
+      {
+        text: "Påstå, du har æltet hele aftenen",
+        pairs: [[0,4],[2,5]],
+        examples: [
+          "Jeg duppede mel i ansigtet og gemte pizzakassen. Hun bad mig forklare den stive firkant i fryseren.",
+          "Jeg rev mozzarella med fingrene og dryssede oregano i håret. En kok skal kunne duftes."
+        ]
+      },
+      {
+        text: "Skriv en fræk besked med ost",
+        pairs: [[1,5],[0,5]],
+        examples: [
+          "Jeg skrev »Smelt for mig« med tynde ostestrimler på en rød bund. Den tog det meget bogstaveligt.",
+          "Jeg lagde ekstra ost på frysepizzaen som et par læber. Varmen forvandlede dem til en invitation til tungekys."
+        ]
+      },
+      {
+        text: "Åbn et italiensk spisested for to",
+        pairs: [[2,3],[1,4]],
+        examples: [
+          "To lys og lidt oregano i en underkop var nok til at forvandle min entré til Napoli.",
+          "Jeg blandede mel og vand til bordskilte og skrev vores navne med tomatpuré. Der var kun én reservation."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en flaske appelsinjuice", "en køleskabsmagnet", "en pakke smør", "et rødt æble", "en notesblok", "en pakke vindruer"],
+    missions: [
+      {
+        text: "Find en mage til den sidste frugt",
+        pairs: [[2,3],[0,5]],
+        examples: [
+          "Jeg skar et hjerte af smørret og satte det på mit ensomme æble. Første par i køkkenet.",
+          "Jeg sænkede den sidste grønne drue ned i juicen og bød hende på husets eneste ledige svømmer."
+        ]
+      },
+      {
+        text: "Læg op til en natlig køkkendate",
+        pairs: [[1,4],[0,3]],
+        examples: [
+          "Jeg hængte en seddel op på køleskabet. »Mød mig ved lyset klokken ét, dresscode badekåbe.«",
+          "Jeg stillede to glas juice og ét æble frem. Vi havde aftalt at mødes og dele noget forbuden frugt."
+        ]
+      },
+      {
+        text: "Hæv huslejen med et kys",
+        pairs: [[2,4],[1,5]],
+        examples: [
+          "Jeg lagde regningen på smørret. Fra nu af kostede min side af dobbeltsengen ét kys mere om måneden.",
+          "Jeg satte en klase fast med magneten. Det var min måde at sige, at afgiften nu kom i små bidder."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en plade mørk chokolade", "en dåse flødeskum", "en appelsin", "en pose skumfiduser", "en pakke havrekiks", "en dåse kakao"],
+    missions: [
+      {
+        text: "Skyd skylden for kysset på kakaoen",
+        pairs: [[1,5],[0,5]],
+        examples: [
+          "Jeg viste ham skægget af skum på min kakao. Jeg havde jo bare brug for hjælp til overskægget.",
+          "Jeg lagde et stykke chokolade på kanten af hendes kakao. Vi gik begge efter det samme hjørne."
+        ]
+      },
+      {
+        text: "Byg et spiseligt kærestebad",
+        pairs: [[3,4],[1,2]],
+        examples: [
+          "Jeg lagde to skumfiduser i en lille balje af havrekiks og gav dem fri resten af dagen.",
+          "Jeg satte to appelsinbåde op ad kanten og dækkede dem anstændigt med skum til hagen."
+        ]
+      },
+      {
+        text: "Få to travle munde til at mødes",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg dyppede begge ender af en appelsinskive i chokolade. Ingen ville vente på sin tur.",
+          "Vi spiste skummet fra hver sin side af en stor skumfidus. Så slap afstanden op."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en rulle hvidt papir", "en pose tørrede ærter", "en sort tusch", "to tomme papkrus", "en tepose", "en pakke chokolademønter"],
+    missions: [
+      {
+        text: "Forhandl en højere kysseprocent",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg tegnede vores kyssekurve. Hun spurgte straks, hvorfor søndage ikke gav dobbelt.",
+          "Jeg lagde en ært for hvert kys og en guldmønt for hvert langt. Der var plads til investeringer."
+        ]
+      },
+      {
+        text: "Opkræv gebyr for kolde fødder",
+        pairs: [[3,5],[0,4]],
+        examples: [
+          "Jeg stillede et krus med guldmønter ved hver sengekant. En mønt pr. iskold tå.",
+          "Jeg farvede regningen med te, så den lignede en gammel bestemmelse i husordenen."
+        ]
+      },
+      {
+        text: "Lav et hemmeligt regnskab for to",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg lagde en ært i mit krus, når hun flirtede, og en i hendes, når jeg rødmede. Det gik lige op.",
+          "Jeg skrev det endelige resultat på tebrevets mærkat. Et varmt regnskab med kort trækketid."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en opvaskebørste", "en rød karklud", "en lille flaske opvaskemiddel", "et par gummihandsker", "en pakke balloner", "to sugerør"],
+    missions: [
+      {
+        text: "Lav en fræk reklame for skum",
+        pairs: [[0,2],[3,4]],
+        examples: [
+          "Jeg sang »Du gør mig helt blød« i børsten, mens sæben løb ned ad flasken i nærbillede.",
+          "Jeg trak gule handsker over de to balloner og bad dem bifalde mine blanke tallerkener."
+        ]
+      },
+      {
+        text: "Invitér på et boblebad for hænder",
+        pairs: [[2,5],[1,3]],
+        examples: [
+          "Jeg pustede et helt skydække af sæbebobler gennem sugerøret, før hun stak fingerspidserne i.",
+          "Jeg anrettede handskerne på en rød klud som to badekåber i miniature. Puha, sikke en spa."
+        ]
+      },
+      {
+        text: "Flirt hen over opvaskestativet",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg gav børsten en rød kjole og lod den bukke for ham, der havde taget gryderne.",
+          "Jeg stak et sugerør i hver ballonknude som flagstang og hev både rødt og grønt frem. Hun valgte grønt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "cheeky",
+    items: ["en rulle toiletpapir", "et blomsterblad", "en pakke tebreve", "to syrlige æbler", "en pose sukker", "en blyant"],
+    missions: [
+      {
+        text: "Skriv en fræk klumme til din sambo",
+        pairs: [[0,5],[1,5]],
+        examples: [
+          "Jeg skrev én linje på hvert ark. Han blev hængende på badeværelset til sidste afsnit.",
+          "Jeg skrev mine bedste scorereplikker i kanten af »Sådan får du gang i forårsløgene«."
+        ]
+      },
+      {
+        text: "Lad som om du læser dit horoskop",
+        pairs: [[1,2],[3,4]],
+        examples: [
+          "Jeg slog op på månedens blomst og lod tebladene bekræfte, at jeg var klar til at springe ud.",
+          "Jeg delte et æble og strøede sukker på min halvdel. Min fremtid så lidt sødere ud end hendes."
+        ]
+      },
+      {
+        text: "Opfind en morgengave efter ét kys",
+        pairs: [[2,3],[0,4]],
+        examples: [
+          "Jeg bød på varm æblete med friske både og en tale om vores fire lykkelige minutter sammen.",
+          "Jeg foldede papir til en lille pose og fyldte den med sukker. Han fik præcis, hvad han havde kaldt mig."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en blyant", "en pose rosiner", "en lille blok", "to håndvarmere", "en sort tusch", "en papirdug"],
+    missions: [
+      {
+        text: "Bed om større papir til din pik",
+        pairs: [[2,5],[0,4]],
+        examples: [
+          "Jeg gav krokilæreren blokken retur og rullede papirdugen ud i fuld længde.",
+          "Jeg viste længden med blyanten og præciserede tykkelsen med den brede tusch."
+        ]
+      },
+      {
+        text: "Stå nøgenmodel i en iskold hal",
+        pairs: [[1,3],[3,5]],
+        examples: [
+          "Én varmer i hver hånd og rosiner til at vise, hvordan jeg så ud før pausen.",
+          "Jeg svøbte mig i dugen og gav begge varmere til den del, der havde trukket sig fra kurset."
+        ]
+      },
+      {
+        text: "Tegn din røv uden at vende dig",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg sad på blokken og tegnede langs kanten, så langt armen rakte.",
+          "Jeg fordelte rosiner på dugen, satte mig og talte de overlevende."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en rulle gul tape", "en sprittusch", "et par arbejdshandsker", "en orange sodavand", "en avis", "to røde pølser"],
+    missions: [
+      {
+        text: "Afspær et akut håndværkertilbud",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg skrev »Nyligt fraskilt« på tapen og slog den om mit eget stillads.",
+          "Jeg tog handskerne på og stillede mig ved siden af min egen kontaktannonce."
+        ]
+      },
+      {
+        text: "Advar om blottede rør i herrelogen",
+        pairs: [[0,5],[1,3]],
+        examples: [
+          "Jeg satte pølserne i kryds med gul tape på døren til vores private omklædning.",
+          "Jeg skrev »Slut på arbejdstøjet« på flasken og brugte den som advarselskegle."
+        ]
+      },
+      {
+        text: "Tag et frækt foto til fagbladet",
+        pairs: [[2,3],[4,5]],
+        examples: [
+          "Jeg poserede kun i handsker med en strategisk placeret appelsinvand.",
+          "To pølser stak ud af avisen under overskriften »Pres på byggeriet«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en proteinbar", "en pakke plaster", "en rød saft", "en sportssok", "en kuglepen", "et fitnessblad"],
+    missions: [
+      {
+        text: "Forklar blodet på spinningcyklen",
+        pairs: [[1,2],[2,3]],
+        examples: [
+          "Jeg stod med plaster på tomlen og åben saft i hånden, så de havde to teorier.",
+          "Jeg tørrede sadlen med sokken og viste dem min utætte safteflaske."
+        ]
+      },
+      {
+        text: "Dæmp dine sexlyde i fitness",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg lagde baren på bladets side om åndedræt og holdt en meget lang læsepause.",
+          "Jeg skrev »Træk vejret, Bente« på sokken, som var det eneste, jeg kunne se under planken."
+        ]
+      },
+      {
+        text: "Skjul en brystvorte på holdfotoet",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg satte proteinbaren fast på trøjen med plaster og kaldte det et sponsorat.",
+          "Jeg skrev mit navn på bladet og holdt det op som et meget stort navneskilt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en pose nødder", "små kuverter", "en rulle etiketter", "en agurk", "et bæger skyr", "en kuglepen"],
+    missions: [
+      {
+        text: "Sælg sæd på erhvervsmessen",
+        pairs: [[2,4],[0,1]],
+        examples: [
+          "Jeg satte et skilt med »Små portioner, stor fremtid« på skyrbægeret.",
+          "Ingen ville have en smagsprøve, før jeg viste dem, at kuverterne kun indeholdt nødder."
+        ]
+      },
+      {
+        text: "Uddel visitkort til din pik",
+        pairs: [[3,5],[1,2]],
+        examples: [
+          "Jeg skrev direkte på agurken, for mit mellemnavn kræver plads.",
+          "På hver kuvert sad et mærke med »Ring efter klokken seks, så er jeg oppe«."
+        ]
+      },
+      {
+        text: "Mål interessen for dine nosser",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg satte en streg på posen, hver gang nogen bad om at se indholdet.",
+          "Jeg delte kuverter ud til hemmelig afstemning og brugte det tomme bæger som stemmeurne."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["et sæt høretelefoner", "en pose flæskesvær", "en cola", "en dåse makrel", "en blyant", "en lokalavis"],
+    missions: [
+      {
+        text: "Ring til lokalradioen under sex",
+        pairs: [[0,4],[0,5]],
+        examples: [
+          "Øretelefonerne holdt hænderne fri, og med blyanten satte jeg kryds ved vores ønskesang.",
+          "Vi delte øretelefonerne og slog nummeret op under »Hvad sker der i byen?«."
+        ]
+      },
+      {
+        text: "Vind radioens frækkeste bøvs",
+        pairs: [[1,2],[2,5]],
+        examples: [
+          "Cola til tilløbet og svær til det lille knas på vej ud.",
+          "Jeg drak colaen og bøvsede forsiden af lokalavisen direkte til redaktøren."
+        ]
+      },
+      {
+        text: "Lav lyden af et vådt tungekys",
+        pairs: [[1,3],[3,4]],
+        examples: [
+          "Jeg dyppede et svær i tomatsovsen og slap det langsomt inde foran mikrofonen.",
+          "Jeg rørte i makrellen med blyanten og fik straks en anmodning om en dedikation."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en tandbørste", "en blå kuglepen", "et postkort", "en lille shampoo", "en dåse ananas", "en pakke lommetørklæder"],
+    missions: [
+      {
+        text: "Find værelset fra nattens trekant",
+        pairs: [[1,2],[0,3]],
+        examples: [
+          "Vi skrev hvert vores bud på kortet, og alle tre havde sovet på forskellige etager.",
+          "Vi spurgte efter det værelse, hvor to havde glemt tandbørsten og én sin skælshampoo."
+        ]
+      },
+      {
+        text: "Send dit knald en sur anmeldelse",
+        pairs: [[1,5],[2,4]],
+        examples: [
+          "Jeg skrev »Fin udsigt, elendig betjening« på et lommetørklæde og tørrede en tåre væk.",
+          "Jeg sendte et postkort med en flad ananasring som symbol på madrassens tilstand."
+        ]
+      },
+      {
+        text: "Genopfyld swingerfestens minibar",
+        pairs: [[3,4],[0,5]],
+        examples: [
+          "Jeg fyldte hylden med en tropisk anretning af dåsefrugt og kokosshampoo.",
+          "Efter tolv drinks var vi løbet tør for penge, så nu har hotellet en minibar med personlig pleje."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["to citroner", "en rød slikkepind", "et billigt halstørklæde", "en pose saltstænger", "en sort tusch", "et æble"],
+    missions: [
+      {
+        text: "Træn et frækt stød på billardbaren",
+        pairs: [[0,3],[1,5]],
+        examples: [
+          "Jeg lagde kuglerne tæt og knækkede fire spiselige køer, før jeg kom imellem.",
+          "Jeg satte slikkepinden mod æblet og øvede mit »hov, den smuttede« i spejlet."
+        ]
+      },
+      {
+        text: "Forklæd pik og kugler som billard",
+        pairs: [[0,4],[2,3]],
+        examples: [
+          "Jeg skrev seks og ni på citronerne og lagde dem præcis dér på bukserne, hvor de manglede.",
+          "Jeg rullede tørklædet om saltstængerne og lod spidsen af køen titte frem fra skødet."
+        ]
+      },
+      {
+        text: "Fri til din eks på bord nummer otte",
+        pairs: [[4,5],[1,2]],
+        examples: [
+          "Jeg tegnede en sort otter på æblet og skar det i en ring med lidt for meget frugtkød.",
+          "Jeg gik på knæ på tørklædet og tilbød en rubin, der smagte af hindbær."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en flaske vand", "en pose lakrids", "en pakke lommetørklæder", "et fitnessblad", "en køleskabsmagnet", "et postkort"],
+    missions: [
+      {
+        text: "Omdøb en yogastilling til en sexleg",
+        pairs: [[1,3],[4,5]],
+        examples: [
+          "Jeg lagde lakridssnører i to løkker over billedet og døbte den »Den villige kringle«.",
+          "Jeg hængte kortet med Himmelbjerget op som illustration til »Den bestegne dansker«."
+        ]
+      },
+      {
+        text: "Undskyld din svedpøl til nøgenyoga",
+        pairs: [[0,2],[2,5]],
+        examples: [
+          "Jeg tørrede op og tilbød at fylde vandflasken igen, hvis gulvet stadig var tørstigt.",
+          "Jeg vedlagde et tørt lommetørklæde og skrev »Undskyld min indre Vesterhavskyst« på kortet."
+        ]
+      },
+      {
+        text: "Slip for at stritte med røven",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg lagde flasken på billedet af øvelsen og kaldte det en ekstra lang vandpause.",
+          "Jeg udlovede lakrids og en souvenir til den, der frivilligt ville stå for min del af månen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en notesbog", "en pose mel", "en pakke tyggegummi", "et par solbriller", "en engangsskraber", "en sort kaffe"],
+    missions: [
+      {
+        text: "Forklar din pornokarriere til HR",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Over kaffen åbnede jeg bogen på kapitlet om mine mange års erfaring med kundetilfredshed.",
+          "Jeg tog brillerne af og viste skraberen fra min sidste film, »Glat ansøger søger fast stilling«."
+        ]
+      },
+      {
+        text: "Bluf dig til jobbet som nøgenbager",
+        pairs: [[1,4],[0,1]],
+        examples: [
+          "Jeg troppede op med mel og skraber og sagde, at jeg var klar til at holde hårene ude af dejen.",
+          "Jeg slog op på min opskrift på nøgne boller og dryssede mel på siderne for troværdighedens skyld."
+        ]
+      },
+      {
+        text: "Skjul morgenens tungekys med chefen",
+        pairs: [[2,3],[2,5]],
+        examples: [
+          "Brillerne skjulte blikket, og vi tyggede begge to demonstrativt i hver sin ende af gangen.",
+          "Jeg tog kaffen uden sukker og tyggede, til min mund igen duftede af mandagsmøde."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["to kanelgifler", "en pakke smør", "en ternet blok", "en blyant", "en pose vingummi", "et papkrus"],
+    missions: [
+      {
+        text: "Tegn din drømmemand på sædbanken",
+        pairs: [[2,3],[0,4]],
+        examples: [
+          "Jeg gav ham et tern pr. centimeter og måtte bede om en blok mere til hans følsomhed.",
+          "Jeg lagde hans omrids med vingummi og brugte begge gifler dér, hvor krøllerne skulle være."
+        ]
+      },
+      {
+        text: "Skriv en salgstale for dine gener",
+        pairs: [[3,4],[1,2]],
+        examples: [
+          "Jeg skrev på posen, at familiens stramme bagdele skyldes mange års tyggearbejde.",
+          "Jeg tegnede stamtræet i blokken og lod smørret illustrere, hvor let vi smelter for hinanden."
+        ]
+      },
+      {
+        text: "Hold en afskedsfest for din sæd",
+        pairs: [[0,5],[1,5]],
+        examples: [
+          "Jeg hævede kruset og delte giflerne med den eneste anden gæst, min højre hånd.",
+          "Jeg smurte kanten på festens skål og lod mit papkrus holde talen »God vind til alle svømmere«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en dåse kiks", "en hængelås", "en tusch", "en lille lygte", "en rulle tape", "en pose salte fisk"],
+    missions: [
+      {
+        text: "Opfind et escape room for liderlige",
+        pairs: [[1,2],[3,4]],
+        examples: [
+          "Jeg skrev »Hvor mange knald i juli?« på låsen og håbede, at begge huskede samme tal.",
+          "Jeg tapede lygten fast under sengen, hvor de næste spor lå mellem to glemte sokker."
+        ]
+      },
+      {
+        text: "Gem en kode i et frækt natmåltid",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg skrev »Stilling nr. 69« under låget. De gættede koden før den sidste kiks.",
+          "I lygtens skær stavede fiskene til PIK, bortset fra det I, min makker allerede havde spist."
+        ]
+      },
+      {
+        text: "Lås jeres kyskhedsløfte inde",
+        pairs: [[1,4],[0,5]],
+        examples: [
+          "Jeg samlede æsken med tape og låste den, så vi først kunne bryde løftet efter midnat.",
+          "Jeg gemte papiret i kiksedåsen og lagde salte fisk ovenpå som et meget effektivt kysseværn."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en pose røde æbler", "en avis", "en pakke gær", "en pakke smør", "et fint gavebånd", "en blå kuglepen"],
+    missions: [
+      {
+        text: "Fri til din eks ved pantautomaten",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg bandt et bånd om æblet og tilbød endnu en bid af det, vi engang havde.",
+          "På bagsiden af avisen skrev jeg »Skal vi også give os selv en tur til?«."
+        ]
+      },
+      {
+        text: "Bortforklar gæren i underbukserne",
+        pairs: [[2,3],[1,2]],
+        examples: [
+          "Jeg viste smørret og forklarede, at det var indkøbsposen, der var revnet, da jeg satte mig.",
+          "Jeg pegede på avisens opskrift om hævning et lunt sted og indrømmede, at jeg var ny i køkkenet."
+        ]
+      },
+      {
+        text: "Vis indkøbslisten fra et sexretreat",
+        pairs: [[0,5],[3,4]],
+        examples: [
+          "Jeg skrev »to om dagen« på æbleposen og måtte understrege, at det gjaldt frugt.",
+          "Jeg bandt listen fast til smørret, så folk forstod, at der altså også var morgenmad."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "ude",
+    level: "wild",
+    items: ["en lille notesblok", "en pose fuglefrø", "en karton æg", "en rød pølse", "et madblad", "en blyant"],
+    missions: [
+      {
+        text: "Lær dit knald om fugle og bier",
+        pairs: [[1,2],[4,5]],
+        examples: [
+          "Jeg begyndte med et æg og en håndfuld frø, men hun bad mig springe direkte til parringen.",
+          "Jeg tegnede to små vinger på en grillkylling i bladet og kaldte det erotisk naturformidling."
+        ]
+      },
+      {
+        text: "Få din pik med i fuglebogen",
+        pairs: [[0,3],[3,5]],
+        examples: [
+          "På blokken tegnede jeg pølsen i naturlig størrelse under overskriften »Sjælden spætte«.",
+          "Jeg tegnede et næb på pølsen og sendte redaktionen et foto af den rødhovedede morgenfugl."
+        ]
+      },
+      {
+        text: "Kår ornitologernes flotteste æg",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Vi gav seks æg fra bakken karakterer i blokken, før herrerne opdagede, at de kunne beholde bukserne på.",
+          "Jeg brugte frø som stemmer og talte dem op på bladets midterside med de flotte rugbrødsmadder."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en flaske skyllemiddel", "en vaskepose", "en pose vingummibamser", "en tube håndcreme", "et par sokker", "en hvid tusch"],
+    missions: [
+      {
+        text: "Befri en g-streng fra fars skjorte",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg skilte parret ad og gav trusserne både egen vaskepose og lidt lavendel til at komme videre på.",
+          "Jeg fiskede dem ud med en sok på hånden og skrev »Kun sokker« på min fars vasketøjskurv."
+        ]
+      },
+      {
+        text: "Lav et orgie i vaskemaskinen",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg samlede bamserne i netposen, så ingen små gule deltagere blev væk i gummilisten.",
+          "To forelskede sokker og en hætte med duft af forår fik deres helt egen tur på uldprogrammet."
+        ]
+      },
+      {
+        text: "Giv onanisokken sin egen adresse",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg skrev »Højre hånd, anden sal« på vaskeposen og hængte den i bryggerset.",
+          "Jeg lod sokken flytte ind ved siden af cremen, så de kunne spare turen frem og tilbage."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en sæbe", "en pose havregryn", "to tandbørster", "en rulle køkkenfilm", "en frysepose", "en blå sodavand"],
+    missions: [
+      {
+        text: "Gem et aftryk af dit bryst i badet",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg trykkede brystet i den bløde sæbe og pakkede mesterværket ind som et levn fra oldtiden.",
+          "Jeg fyldte posen med fugtige gryn og pressede forsigtigt en lille havregrøft i midten."
+        ]
+      },
+      {
+        text: "Lav et nøgenbad for tandbørsterne",
+        pairs: [[2,5],[2,3]],
+        examples: [
+          "Jeg hældte blå sodavand i glasset og lod dem hoppe i uden rejseetui.",
+          "Jeg spændte filmen ud over vasken som hængekøje til to afklædte børster."
+        ]
+      },
+      {
+        text: "Sælg dit brugte badevand",
+        pairs: [[4,5],[0,1]],
+        examples: [
+          "Jeg hældte en dråbe blå farve fra sodavanden i posen og døbte den »Rivieraen, bagfra«.",
+          "Sæbe og lidt havre i vandet fordoblede prisen på min personlige spaoplevelse."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en rulle alufolie", "en agurk", "et madblad", "en dåse sardiner", "et salathoved", "et par gummihandsker"],
+    missions: [
+      {
+        text: "Forklar en agurk i natbordsskuffen",
+        pairs: [[1,2],[1,4]],
+        examples: [
+          "Jeg lagde bladet åbent ved opskriften på agurkevand og sagde, jeg læste på sengen.",
+          "Jeg flyttede salaten derind og kaldte skuffen for min nye grøntsagsskuffe."
+        ]
+      },
+      {
+        text: "Lav en pornofilm for pescetarer",
+        pairs: [[0,3],[3,4]],
+        examples: [
+          "Jeg foldede en dobbeltseng i sølv til de to sardiner, der allerede lå meget tæt.",
+          "Jeg lagde sardinerne på sprød salat og kaldte scenen »Våd i det grønne«."
+        ]
+      },
+      {
+        text: "Spil gynækolog på en hovedsalat",
+        pairs: [[4,5],[0,2]],
+        examples: [
+          "Jeg tog handskerne på og bad hovedsalaten slappe af i de yderste blade.",
+          "Jeg rullede en lille lampe af folie og slog op under »Sådan kommer du ind til hjertet«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["et par ørepropper", "en papirtallerken", "en pakke servietter", "en tyk tusch", "en pose chips", "et gavekort"],
+    missions: [
+      {
+        text: "Lav et dørskilt om igangværende sex",
+        pairs: [[1,3],[0,5]],
+        examples: [
+          "Jeg skrev »Bank kun på, hvis du vil afløse« på tallerkenen og hængte den indvendigt for en sikkerheds skyld.",
+          "Vi klemte ørepropperne fast på et kort med »Undskyld, vi tester madrassen igen«."
+        ]
+      },
+      {
+        text: "Bestil en skilsmisse til levering",
+        pairs: [[2,5],[3,4]],
+        examples: [
+          "Jeg pakkede kortet ind i en serviet med ordene »Til et måltid for én«.",
+          "Jeg skrev »Du kan beholde resten« på chipsposen og sendte den sammen med nøglerne."
+        ]
+      },
+      {
+        text: "Del ét toilet efter en stærk chili",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg gav hende servietterne og satte propper i ørene i god tid, før hun overtog tronen.",
+          "Vi trak chips på en tallerken, og den med det mest brændte eksemplar fik lov at gå først."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["sovsekulør", "et glas sennep", "en pakke køkkenrulle", "en rulle snor", "en lille dåse majs", "en pakke rugbrød"],
+    missions: [
+      {
+        text: "Forfalsk en lort til VVS-manden",
+        pairs: [[0,5],[1,4]],
+        examples: [
+          "Jeg æltede rugbrødet med kulør og lagde min model på et fad mærket »faktisk størrelse«.",
+          "Jeg rørte sennep og majs sammen, og så tilbød han selv at nøjes med min mundtlige forklaring."
+        ]
+      },
+      {
+        text: "Mål længden på familiens rekordlort",
+        pairs: [[2,3],[3,5]],
+        examples: [
+          "Jeg spændte snoren fra ende til anden og talte efter i ark, for vi ejer ingen tommestok.",
+          "Jeg lagde snoren på rugbrødet og kunne med stolthed meddele, at rekorden var halvanden pakke."
+        ]
+      },
+      {
+        text: "Afslør nattens toiletbandit",
+        pairs: [[0,2],[4,5]],
+        examples: [
+          "Jeg tegnede et signalement med kulør på køkkenrullen og efterlyste en brun sag på flugt.",
+          "Jeg satte majs og rugbrød på bordet og spurgte, hvem der havde spist præcis den kombination i går."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en termokop", "en terning", "en pose bolcher", "en kuglepen", "en blok", "en pose havsalt"],
+    missions: [
+      {
+        text: "Hold familieråd om din sugardaddy",
+        pairs: [[3,4],[0,2]],
+        examples: [
+          "Jeg tegnede et stamtræ med en stiplet linje til ham, der betaler min husleje.",
+          "Jeg satte en kop kaffe og bolcher frem, så de kunne hilse på manden bag alt det søde."
+        ]
+      },
+      {
+        text: "Fordel mors samling af frække film",
+        pairs: [[1,4],[2,3]],
+        examples: [
+          "Vi slog om titlerne og skrev alle ned, der frivilligt ville overtage serien om vinduespudseren.",
+          "Jeg skrev ét nummer på hvert bolchepapir, så ingen kunne beskylde mig for at have valgt »Bagvejen«."
+        ]
+      },
+      {
+        text: "Fæld en tåre over den tabte arv",
+        pairs: [[0,5],[1,5]],
+        examples: [
+          "Jeg viste min familie en termokop fuld af saltvand og sagde, at det bare var fra i formiddags.",
+          "Jeg lagde ét saltkorn ved terningen for hver million, der gik til mors nye poleklub."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en pakke kaffefiltre", "en pakke smør", "en pakke knækbrød", "en karton kakaopulver", "en pose ris", "en rulle tape"],
+    missions: [
+      {
+        text: "Lav en hjemmelavet skridtparyk",
+        pairs: [[0,5],[3,5]],
+        examples: [
+          "Jeg tapede strimler af kaffefilter på mine trusser og kaldte frisuren »Den lyse blanding«.",
+          "Jeg dryssede kakao på den klæbrige side af tapen, så mit undertøj fik en flot brun midterskilning."
+        ]
+      },
+      {
+        text: "Genskab lyden af et smadret bækken",
+        pairs: [[2,4],[1,2]],
+        examples: [
+          "Jeg knækkede brødet og lod ris drysse ned i en skål, mens min kæreste øvede sit »aldrig igen«.",
+          "Først en hånd i smørret og så et knæk, så havde vi lyden af vores første forsøg på sex i køkkenet."
+        ]
+      },
+      {
+        text: "Byg et spiseligt par mandebryster",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "Jeg brugte filterposerne som forme og dryssede kakao øverst på begge bakker.",
+          "Jeg trykkede ris i to smurte skåle og vendte dem ud på et særligt bredt spækkebræt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en pakke magneter", "en sprittusch", "en dåse flødeskum", "en pose perleløg", "en pakke skinke", "en tube remoulade"],
+    missions: [
+      {
+        text: "Sæt en fræk madplan på køleskabet",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Jeg skrev »Torsdag tager vi hinanden« og satte en magnet over resten af ugen.",
+          "Jeg lagde to skinker på en tallerken og skrev »I aften?« med remoulade."
+        ]
+      },
+      {
+        text: "Giv en skinkemad en kønslæbe",
+        pairs: [[2,4],[3,5]],
+        examples: [
+          "Jeg foldede skiven på midten og pyntede med en diskret stribe skum.",
+          "Jeg skar et løg i tynde blade og satte dem fast med en prik remoulade."
+        ]
+      },
+      {
+        text: "Forklar snakken om dine kolde løg",
+        pairs: [[1,3],[0,2]],
+        examples: [
+          "Jeg skrev »Mine løg« på posen for at vise, hvad jeg mente, da jeg råbte fra køkkenet.",
+          "Jeg flyttede magneten på køleskabet og viste, hvor langt jeg bøjede mig ind efter skummet i morges."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en pudseklud", "en pakke skrabere", "en pose kammerjunkere", "en liter koldskål", "et ugeblad", "en køkkenrulle"],
+    missions: [
+      {
+        text: "Skjul morgenknaldet for flyttemænd",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg tørrede spejlet af og lagde bladet over de to nøgne selfies i den åbne flyttekasse.",
+          "Jeg spildte koldskål på lagnet og bad om papir, før nogen fik tid til at gætte."
+        ]
+      },
+      {
+        text: "Sælg en seng med røven i facon",
+        pairs: [[1,2],[2,4]],
+        examples: [
+          "Jeg satte skraberen på højkant i fordybningen og lagde småkagerne langs kanten som målestok.",
+          "Jeg dækkede krateret med kammerjunkere og slog op på »Lyst til morgenmad på sengen?«."
+        ]
+      },
+      {
+        text: "Få sæd af den nye glasplade",
+        pairs: [[0,1],[0,5]],
+        examples: [
+          "Jeg tørrede glasset og skrabede de sidste pletter af med kanten af den uåbnede pakke.",
+          "Jeg tog det værste med papir og pudsede efter med kluden, mens han læste returreglerne op."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en pose sorte oliven", "en dåse ferskner", "en rød serviet", "et glas kapers", "en leverpostej", "en citron"],
+    missions: [
+      {
+        text: "Genskab din date som nøgen buffet",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg lagde oliven på to halve ferskner og bad min date nikke, når afstanden passede.",
+          "Jeg svøbte den nøgne postej i rødt og lod kun de to ender stikke ud."
+        ]
+      },
+      {
+        text: "Lav et hæmoridefad til læseklubben",
+        pairs: [[0,3],[1,2]],
+        examples: [
+          "Vi fyldte oliven med kapers og kaldte første kapitel »Det svier ved tanken«.",
+          "Jeg arrangerede de to halve frugter på en serviet, der lige akkurat stak frem i sprækken."
+        ]
+      },
+      {
+        text: "Skær en fræk citron til fiskebordet",
+        pairs: [[3,5],[4,5]],
+        examples: [
+          "Jeg skar citronen i to buer og gav den én lille kaper som prikken over i’et.",
+          "Jeg tegnede to læber med leverpostej og pressede citron ud over dem. Sikke en sur mine."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en snor", "en strikket hue", "en pose pebermynter", "en lille saks", "en gaveæske", "en rulle bagepapir"],
+    missions: [
+      {
+        text: "Pak din stive pik ind som gave",
+        pairs: [[0,4],[3,5]],
+        examples: [
+          "Jeg bandt snor om en lang æske og trådte frem bag den, da min kæreste gættede forkert.",
+          "Jeg klippede en kegle efter mål og lagde den på bukserne som verdens mindst diskrete gave."
+        ]
+      },
+      {
+        text: "Lav en nathue til dit sexlegetøj",
+        pairs: [[1,3],[0,5]],
+        examples: [
+          "Jeg klippede spidsen af huen, så kun kaninens ører stak ud.",
+          "Jeg foldede papiret som en lille hjelm og lod en snor hænge som kvast."
+        ]
+      },
+      {
+        text: "Fyld din julesok med sexløfter",
+        pairs: [[2,4],[1,2]],
+        examples: [
+          "Jeg lagde et frækt ønske under hver pastil i æsken og skrev »Kun til voksne med frisk ånde«.",
+          "Jeg brugte huen som sok og lovede et kys for hver pebermynte, hun kunne finde med bind for øjnene."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en dåse tomatpuré", "en pakke servietter", "en rød tusch", "en glasflaske", "en pose nødder", "et par blå strømper"],
+    missions: [
+      {
+        text: "Forklar din mens for din bolleven",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg lagde en klat tomat på en serviet og mindede ham om, at vaskemaskiner er opfundet.",
+          "Jeg satte en lille rød streg på flasken og forklarede, at det her var månedens gæst, ikke en gyserfilm."
+        ]
+      },
+      {
+        text: "Lav et stilleben af to blå nosser",
+        pairs: [[4,5],[3,4]],
+        examples: [
+          "Jeg stoppede to nødder ned i tåen på den blå strømpe og døbte værket »Hun skulle tidligt op«.",
+          "Jeg balancerede nødderne ved foden af flasken, så hele opstillingen lignede en skuffet mand."
+        ]
+      },
+      {
+        text: "Red en blodplettet madrasannonce",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg satte ring om pletten og lagde puréen ved siden af som mit knaldrøde alibi.",
+          "Jeg duppede pletten og lagde en enkelt strømpe over resten som bevis på hygge."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "hjemme",
+    level: "wild",
+    items: ["en lommekalender", "en flaske opvaskemiddel", "et par vanter", "en æske chokolade", "en kuglepen", "et vaskeskind"],
+    missions: [
+      {
+        text: "Sæt oralsex på rengøringsplanen",
+        pairs: [[0,4],[1,4]],
+        examples: [
+          "Jeg skrev »oral service« ind efter støvsugning og satte en hel time af til kanterne.",
+          "Jeg stregede »opvask« ud på flasken og skrev »afslut med et kys, hvis begge vil«."
+        ]
+      },
+      {
+        text: "Undskyld for at kalde sex en pligt",
+        pairs: [[0,3],[3,5]],
+        examples: [
+          "Jeg pakkede kalenderen væk og serverede chokolade helt uden afkrydsningsfelter.",
+          "Jeg gav hende chokoladen og overtog alle ruderne med et skind som tegn på, at jeg havde forstået forskellen."
+        ]
+      },
+      {
+        text: "Hold en uge fri fra onani",
+        pairs: [[0,2],[1,5]],
+        examples: [
+          "Jeg tog vanterne på og satte et nyt mærke i kalenderen for hver dag, jeg ikke fik dem af.",
+          "Jeg satte mine hænder i arbejde med opvask og polering, og nu kan jeg spejle mig i hver en teske."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en flaske jordbærsaft", "to ispinde", "et glas cocktailbær", "en avis", "en pakke isterninger", "en rød kuglepen"],
+    missions: [
+      {
+        text: "Fortæl, at du tænder på rødhårede",
+        pairs: [[3,5],[0,2]],
+        examples: [
+          "Jeg tegnede røde krøller på alle avisens kandidater og bad hende gætte min mærkesag.",
+          "Jeg serverede røde bær i rød saft og sagde, at kun hendes hår manglede på farvekortet."
+        ]
+      },
+      {
+        text: "Afvis et knald med en kold skulder",
+        pairs: [[1,4],[4,5]],
+        examples: [
+          "Jeg lagde en pose is på skulderen og rakte ham den anden ispind som plaster på såret.",
+          "Jeg skrev »Nej tak« med rød pen på posen, så selv en isbryder kunne forstå det."
+        ]
+      },
+      {
+        text: "Få din date til at slikke om kap",
+        pairs: [[1,2],[0,3]],
+        examples: [
+          "Vi satte et bær på hver is, og min date fik point for at redde sit før første dryp.",
+          "Jeg frøs saften i små glas og spredte avisen ud over bordet, for vi kendte begge vores teknik."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en købmandsavis", "et målebånd", "en blyant", "en papirpose", "en pose lakridsstænger", "en stor agurk"],
+    missions: [
+      {
+        text: "Indrøm, at du løj om de 20 cm",
+        pairs: [[1,5],[0,2]],
+        examples: [
+          "Jeg lagde målebåndet ved siden af agurken og forklarede, hvem af os billedet forestillede.",
+          "Jeg satte en pil på avisens »før og nu« og rettede tallet med en meget kort blyant."
+        ]
+      },
+      {
+        text: "Aftal en øvre grænse for dildoer",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Vi knækkede lakridsen ved den valgte streg på båndet og delte resten i fred og ro.",
+          "Vi lagde agurken i posen og foldede kanten ned, indtil vi begge begyndte at grine."
+        ]
+      },
+      {
+        text: "Giv din flirt håndværkerfradrag",
+        pairs: [[0,1],[2,4]],
+        examples: [
+          "Jeg målte hans hånd og slog prisen på en grundig omgang op i byggemarkedets tilbud.",
+          "Jeg noterede prisen på lakridsposen og gav rabat på alt arbejde udført med to hænder."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["et spil kort", "en ordbog", "en æske pastiller", "en pakke kridt", "en hvid papirdug", "en kuglepen"],
+    missions: [
+      {
+        text: "Afslør antallet af dine sexpartnere",
+        pairs: [[1,4],[0,4]],
+        examples: [
+          "Jeg viste listen i bogen og bredte dugen ud til de navne, vi skulle være to om at huske.",
+          "Jeg lagde kortene på dugen ét ad gangen og løb tør kort efter min første sommer på højskole."
+        ]
+      },
+      {
+        text: "Bed din date vælge et frækt alias",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Vi trak et billedkort og slog op på en tilfældig side, og nu hedder hun Dronning Skabsplads.",
+          "Jeg skrev tre muligheder under låget og lod ham vælge mellem Hr. Frisk, Hr. Stærk og Mentol-Mogens."
+        ]
+      },
+      {
+        text: "Kortlæg dine erogene zoner",
+        pairs: [[3,4],[1,5]],
+        examples: [
+          "Jeg lagde mig på dugen og lod hende tegne omridset med kridt, før jeg satte krydserne.",
+          "Jeg tegnede mig selv i bogen og lavede et lille udsnit i dobbelt størrelse af hensyn til læseren."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["skumfiduser", "en pakke smør", "en franskbrødsbolle", "en tube kaviar", "et æg", "en citron"],
+    missions: [
+      {
+        text: "Undskyld din eks’ navn midt i sex",
+        pairs: [[0,2],[1,3]],
+        examples: [
+          "Jeg fyldte munden med en bolle og skumfiduser og demonstrerede, hvor ens Mette og Morten kan lyde.",
+          "Jeg skrev det rigtige navn i kaviar på smørpakken, så jeg kunne øve mig til morgenmaden."
+        ]
+      },
+      {
+        text: "Tilbered en spiselig morgenrejsning",
+        pairs: [[2,4],[0,3]],
+        examples: [
+          "Jeg satte ægget på højkant mellem to halve boller og bad straks om et foto til mindebogen.",
+          "Jeg stablede hvide skumfiduser og gav toppen en lyserød hue af kaviar."
+        ]
+      },
+      {
+        text: "Forklar et surt opstød under sex",
+        pairs: [[1,5],[4,5]],
+        examples: [
+          "Jeg pegede på citronen og smørret og forklarede, at det var min indre hollandaisesovs, der kaldte.",
+          "Jeg tog æg og citron frem og sagde, at det var min måde at bede om mayo i sengen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en pakke tandtråd", "friske jordbær", "en rød papirserviet", "et bæger fløde", "en stak papkrus", "en mintpastil"],
+    missions: [
+      {
+        text: "Få et kønshår væk fra fortænderne",
+        pairs: [[0,2],[4,5]],
+        examples: [
+          "Jeg gemte mig bag servietten og lod tandtråden afgøre, om der var tale om en blondine.",
+          "Jeg skyllede efter i et krus og rakte tungen ud for at vise min nye pastil og tjekke resultatet."
+        ]
+      },
+      {
+        text: "Bed om fræk servering i sengen",
+        pairs: [[1,3],[2,4]],
+        examples: [
+          "Jeg lagde jordbær og fløde på hendes pude og sagde, at jeg godt selv kunne være tallerken.",
+          "Jeg dækkede op med krus og servietter oven på dynen og tog langsomt forklædet af."
+        ]
+      },
+      {
+        text: "Indfør smagstest før et fransk kys",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Vi prøvede først jordbær og så mint, og begge stemte for en ny blindtest.",
+          "Jeg hældte fløde i to krus og foreslog, at vi byttede overskæg."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en plastrose", "en genbrugspose", "to sorte sokker", "en gul tusch", "en indkøbsblok", "et gavekort"],
+    missions: [
+      {
+        text: "Giv din bolleven bytteret",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg lagde kortet i posen og sagde, at jeg kunne byttes til en hyggelig aften alene.",
+          "Jeg skrev »Ingen binding« under indkøbene og satte en gul ring om den frie weekend."
+        ]
+      },
+      {
+        text: "Dump din date for en vibrator",
+        pairs: [[0,2],[3,5]],
+        examples: [
+          "Jeg gav hende blomsten og bar min nye flamme hjem i to sokker, så den ikke fik kolde fødder.",
+          "Jeg skrev »Til dig fra mig og Duracell« på kortet og håbede, at han fangede brummelyden."
+        ]
+      },
+      {
+        text: "Bed om en skuffe til frækt undertøj",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg stillede posen med mine sorte sokker ved sengen og antydede, at der kom langt mindre tøj i morgen.",
+          "Jeg rullede min ønskeliste om rosen og tegnede en pil hen til den tomme skuffe."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en notesblok", "en dåse flødeskum", "et kaffefilter", "en blyant", "en pose saltlakrids", "en agurk"],
+    missions: [
+      {
+        text: "Anmeld din dates evner i sengen",
+        pairs: [[0,3],[1,4]],
+        examples: [
+          "På blokken fik han fem stjerner for fremmøde og én for at spørge, hvornår dommeren gik hjem.",
+          "Jeg lavede en smiley i skum og gav den et lidt skævt lakridssmil for realismen."
+        ]
+      },
+      {
+        text: "Tegn et cirkeldiagram over din kink",
+        pairs: [[2,3],[1,5]],
+        examples: [
+          "Jeg foldede filteret ud og tegnede et ganske lille lagkagestykke til almindelig missionær.",
+          "Jeg tegnede en skumcirkel og brugte agurken som pegepind, indtil hun bad om en praktisk prøve."
+        ]
+      },
+      {
+        text: "Aftal regler for et åbent forhold",
+        pairs: [[0,4],[2,5]],
+        examples: [
+          "Vi skrev aftalerne ned og lagde en salt sild ud for de punkter, som kunne blive svære at sluge.",
+          "Vi delte en agurk i to og trak sedler fra et filter for at afgøre, hvem der skulle starte samtalen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en pakke håndvarmere", "to kartoffelkager", "en papirrulle", "en pose is", "en sort tusch", "et blad om biler"],
+    missions: [
+      {
+        text: "Gør veteranbilen klar til et knald",
+        pairs: [[0,5],[2,4]],
+        examples: [
+          "Jeg tjekkede bagsædets mål i bladet og smed varme i betrækket, for man er vel gentleman.",
+          "Jeg skrev »På værksted« på et ark og hængte det på min lukkede garageport."
+        ]
+      },
+      {
+        text: "Bortforklar bulen i dine bukser",
+        pairs: [[0,1],[3,5]],
+        examples: [
+          "Jeg tømte bukselommen for to håndvarmere og en kage, jeg havde gemt som dessert.",
+          "Jeg tømte den ene lomme for is og den anden for et sammenrullet særnummer om Porsche."
+        ]
+      },
+      {
+        text: "Sælg dine nosser som brugte biler",
+        pairs: [[1,5],[3,4]],
+        examples: [
+          "Jeg stillede de to kager på siden med brugte biler og kaldte dem et pænt sæt med lavt kilometertal.",
+          "Jeg skrev »Kører bedst ved kølig opbevaring« på isposen og pegede ned mod mit understel."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en rulle stanniol", "to lakridspiber", "en avis", "en pakke smør", "et net appelsiner", "en opvaskesvamp"],
+    missions: [
+      {
+        text: "Opklar et erotisk mysterium sammen",
+        pairs: [[1,2],[0,5]],
+        examples: [
+          "Jeg rakte ham den ene pibe og slog op under »Mistet og fundet« på jagt efter mine trusser.",
+          "Jeg lavede et skilt af folie og tog svampen med som den eneste, der havde set mig i bad."
+        ]
+      },
+      {
+        text: "Afprøv din flirt som privat kok",
+        pairs: [[3,4],[2,3]],
+        examples: [
+          "Jeg gav hende smør og appelsiner og bad om en sauce, der kunne få mig til at smide tøjet.",
+          "Jeg slog op på smørrebrød i avisen og bad ham lave den frækkeste mad med et tykt lag smør."
+        ]
+      },
+      {
+        text: "Forklæd to appelsiner som bryster",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg formede folieskåle om frugten og kaldte sættet for »Brystpanser med frugtkød«.",
+          "Jeg skar en BH af svampen til appelsinerne og gav dem brystvorter af lakrids."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en pakke boller", "et glas nutella", "en engangsske", "en billig roman", "en blyant", "en lille flaske vand"],
+    missions: [
+      {
+        text: "Fortæl, at du kun vil bolle",
+        pairs: [[0,1],[0,4]],
+        examples: [
+          "Jeg satte boller på bordet og skrev »Kun dem her« med chokolade på den største.",
+          "Jeg stregede alt andet end bollerne ud på bonen og lod tilbuddet stå åbent."
+        ]
+      },
+      {
+        text: "Brug en dårlig roman som forspil",
+        pairs: [[3,4],[3,5]],
+        examples: [
+          "Vi satte en streg under hver kliché og kyssede, når den dukkede op igen på næste side.",
+          "Jeg åbnede vandet på side et, for at læse så mange fugtige blikke højt kræver en våd gane."
+        ]
+      },
+      {
+        text: "Beløn din dates beskidte mund",
+        pairs: [[1,2],[2,5]],
+        examples: [
+          "For hver rigtig slem replik fik hun en skefuld chokolade og en endnu mere beskidt mund.",
+          "Jeg overrakte ham en sølvske af plast og vand til at skylle det værste sprog væk med."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en opvaskebørste", "en flaske opvaskemiddel", "en pose slikringe", "to citroner", "en glasflaske", "en klud"],
+    missions: [
+      {
+        text: "Leg liderlig vinduespudser",
+        pairs: [[1,5],[0,4]],
+        examples: [
+          "Jeg tegnede et hjerte i skummet og fjernede det med kluden ét lille hoftevrik ad gangen.",
+          "Jeg spejlede mig i glasset og spurgte med børsten over skulderen, om han også ville have taget bagsiden."
+        ]
+      },
+      {
+        text: "Fri til din dates kæmpe ego",
+        pairs: [[2,4],[2,3]],
+        examples: [
+          "Jeg satte en ring om flaskehalsen og takkede min kommende ægtefælle på hans selvtillids vegne.",
+          "Jeg valgte posens største ring, men måtte bruge en citron som standin for hendes enorme ego."
+        ]
+      },
+      {
+        text: "Giv en erotisk frugtmassage",
+        pairs: [[0,3],[3,5]],
+        examples: [
+          "Jeg gav citronerne en grundig omgang med børsten og spurgte, om trykket var tilpas.",
+          "Jeg lagde frugten på en ren klud og forklarede min date, at hun gerne måtte afbryde demonstrationen."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "flirt",
+    level: "wild",
+    items: ["en pakke papkrus", "en karton kakao", "to klemmer", "en lille blok", "en pose vingummi", "en grøn tusch"],
+    missions: [
+      {
+        text: "Foreslå et knald uden ord",
+        pairs: [[0,5],[2,3]],
+        examples: [
+          "Jeg tegnede en seng på kruset og løftede spørgende begge øjenbryn over kanten.",
+          "Jeg viste hende en tegning af to klemmer, der slap tøjet på samme tid."
+        ]
+      },
+      {
+        text: "Lav et grønt kort til nøgenkram",
+        pairs: [[3,5],[4,5]],
+        examples: [
+          "Jeg farvede en side i blokken grøn og skrev »Kan indløses hos mig med eller uden bukser«.",
+          "Jeg tegnede en pil på den grønne vingummipose og brugte indersiden som gavekort."
+        ]
+      },
+      {
+        text: "Gæt din dates hemmelige fetich",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Hun satte en klemme på kakaoen, så jeg lagde hårdt ud med »mand i køkkenforklæde«.",
+          "Jeg gemte vingummi under krusene og gættede på en svaghed for gummi, indtil han nikkede."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en blok lodsedler", "et spil kort", "en pose saltstænger", "en sort tusch", "en citron", "en borddug"],
+    missions: [
+      {
+        text: "Sælg pladser til din skilsmissefest",
+        pairs: [[0,3],[1,5]],
+        examples: [
+          "Jeg skrev »Forreste række ved bodelingen« på hvert tredje lod og satte prisen op.",
+          "Jeg fordelte kort som bordnumre på dugen og solgte pladsen ved den nybagte single som trumf."
+        ]
+      },
+      {
+        text: "Del en trekant op i to hold",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Vi trak kort, og jokeren blev siddende som neutral dommer med alle saltstængerne.",
+          "Vi trak tre numre, og den, der trak det midterste, blev sur linjedommer med en citron."
+        ]
+      },
+      {
+        text: "Åbn en bod med salte ekskys",
+        pairs: [[2,4],[3,5]],
+        examples: [
+          "Vi solgte et kys med salt på læben og en skive til den bitre eftersmag.",
+          "Jeg skrev »Et sidste kys, halv pris« på dugen og lod resten af bordet stå gabende tomt."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en bagekartoffel", "en pose kartoffelchips", "en tyk tusch", "en rulle tape", "et par sokker", "et net løg"],
+    missions: [
+      {
+        text: "Vælg aftenens frækkeste kartoffel",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg tegnede et par netstrømper på den største knold og gav hende scenenavnet Bintje.",
+          "Vi trak to chips i sokker og bedømte dem på benarbejde, indtil den ene knækkede."
+        ]
+      },
+      {
+        text: "Giv festens største løg en pokal",
+        pairs: [[3,5],[0,1]],
+        examples: [
+          "Jeg tapede løgnettet om en pokal og lod vinderen selv foretage kontrolmålingen.",
+          "Jeg rejste kartoflen på en sokkel af chips og døbte den »Den gyldne pung«."
+        ]
+      },
+      {
+        text: "Dæk dine nosser til kartoffelfesten",
+        pairs: [[3,4],[2,5]],
+        examples: [
+          "Jeg satte en sok fast uden på bukserne med tape som min egen lille kartoffelsæk.",
+          "Jeg skrev »I må kigge på de her« på løgposen og stillede den foran skødet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en pakke kiks", "en karton kakaomælk", "en pose rosiner", "en lille flaske vand", "en tube tandpasta", "en papirserviet"],
+    missions: [
+      {
+        text: "Dyst om at slikke renest",
+        pairs: [[0,1],[2,5]],
+        examples: [
+          "Vi dyppede hver sin kiks i kakaomælk, og dommeren måtte afvise mit resultat som gennemtygget.",
+          "Jeg fordelte rosiner på en serviet og fik med ét slikkeslag hele arket med i købet."
+        ]
+      },
+      {
+        text: "Stop festen med en grim tunge",
+        pairs: [[0,2],[1,4]],
+        examples: [
+          "Jeg smuldrede kiks og rosiner i munden og bad om en frivillig til at se min nye piercing.",
+          "Jeg tog en slurk kakao, satte en klat tandpasta på hagen og spurgte, om det så normalt ud."
+        ]
+      },
+      {
+        text: "Genskab en pinlig sprøjteorgasme",
+        pairs: [[3,5],[3,4]],
+        examples: [
+          "Jeg stod med vandflasken i skødet og én lille serviet som forgæves beredskab.",
+          "På badeværelset genskabte jeg scenen med en vandstråle og en for højrøstet tube tandpasta."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en pakke spaghetti", "en citronmåne", "et franskbrød", "et rør chips", "en rød tusch", "en papirpose"],
+    missions: [
+      {
+        text: "Lav et penismål til bagedysten",
+        pairs: [[2,4],[0,3]],
+        examples: [
+          "Jeg tegnede centimeter på brødet og lagde en streg ved personlig rekord.",
+          "Vi brugte spaghettien som målepind og røret til en noget optimistisk kontrol af omkredsen."
+        ]
+      },
+      {
+        text: "Giv kagedommeren baghjul i slikning",
+        pairs: [[1,3],[1,5]],
+        examples: [
+          "Jeg øvede mig på glasuren og fejrede bagefter med alle de krydderier, der sad i bunden af røret.",
+          "Jeg trak kageposen op om månen, så ingen kunne beskylde mig for at have taget en bid."
+        ]
+      },
+      {
+        text: "Vær nøgen kok med nul råvarer",
+        pairs: [[4,5],[0,2]],
+        examples: [
+          "Jeg skrev »Dagens ret« på posen og stillede mig bag den iført mit venligste smil.",
+          "Jeg lagde sidste uges brød og en enkelt spaghetti på fadet og kaldte retten »Nødtørftigt dækket«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["et fødselsdagskort", "sukkerstjerner", "en dåse flødeskum", "et net appelsiner", "en kuglepen", "to sugerør"],
+    missions: [
+      {
+        text: "Hold tale for dit første blowjob",
+        pairs: [[0,4],[2,5]],
+        examples: [
+          "Jeg skrev »Tak, fordi du troede på mig, da jeg selv havde svært ved at få vejret«.",
+          "Jeg illustrerede teknikken med et sugerør og lod resten af skummet gøre arbejdet for fantasien."
+        ]
+      },
+      {
+        text: "Pynt festen til en brystreduktion",
+        pairs: [[1,3],[0,2]],
+        examples: [
+          "Jeg dryssede stjerner over to appelsiner og sagde farvel til det gamle format.",
+          "Jeg skrev »Til lykke med de nye« i flødeskum og gjorde bogstaverne en størrelse mindre."
+        ]
+      },
+      {
+        text: "Giv dit knald en Michelinstjerne",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Jeg tegnede en stjerne på posen og dryssede de små sukkerudgaver over hædersgæsten efter aftale.",
+          "Jeg stak to sugerør i en appelsin og roste evnen til at servere en saftig oplevelse for to."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en flaske danskvand", "en pakke postkort", "en dåse bønner", "en pakke servietter", "en sølvtusch", "en dåse ristede løg"],
+    missions: [
+      {
+        text: "Sæt en prut på auktion",
+        pairs: [[1,2],[0,4]],
+        examples: [
+          "Jeg lagde et billede af selve ophavsmanden oven på dåsen med råmaterialet.",
+          "Jeg skrev »Årgang 2026, let perlende« på flasken og åbnede for bud."
+        ]
+      },
+      {
+        text: "Skjul en bønneprut under talen",
+        pairs: [[0,5],[2,3]],
+        examples: [
+          "Jeg åbnede bruset og knasede løg, til taleren bad mig larme lidt mindre med mit tilbehør.",
+          "Jeg gemte dåsen i en serviet og fik den til at skrabe mod bordet på det afgørende tidspunkt."
+        ]
+      },
+      {
+        text: "Server luft i maven som gourmetret",
+        pairs: [[2,5],[3,4]],
+        examples: [
+          "Jeg hældte bønner i dåsen med løg og præsenterede det som to meget lovende timer på egen hånd.",
+          "Jeg skrev »Aftenens eftertryk serveres hjemme« i sølv på hver enkelt serviet."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en stak papkrus", "en pose chokolademønter", "en lang lakridssnøre", "en papirdug", "et spil kort", "en sort tusch"],
+    missions: [
+      {
+        text: "Åbn et kasino for nøgne gæster",
+        pairs: [[1,4],[3,5]],
+        examples: [
+          "Jeg delte kort og chokolade ud, for ingen havde lommer til rigtige penge.",
+          "Jeg tegnede felter på dugen og skrev »Din eneste indsats er din sidste sok«."
+        ]
+      },
+      {
+        text: "Vind din BH tilbage på et væddemål",
+        pairs: [[0,2],[4,5]],
+        examples: [
+          "Jeg gemte snøren under et krus og satsede den sidste strop på, at jeg kunne følge med.",
+          "Jeg skrev »Tilbage til ejeren« på hjerter dame og trak den ved rent held, cirka i syvende forsøg."
+        ]
+      },
+      {
+        text: "Udnævn en dealer til dine nosser",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg stillede to krus over guldet og spurgte, hvem der ville forvalte kronjuvelerne.",
+          "Jeg lagde en lang snøre på dugen og bad om en frivillig til at skubbe kuglerne på plads."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en pose hvedemel", "en pose mandler", "en æske kanel", "et æg", "skumfiduser", "en pakke tændstikker"],
+    missions: [
+      {
+        text: "Få to bagere til at måle boller",
+        pairs: [[0,1],[4,5]],
+        examples: [
+          "Vi trillede en dej med mel og mandler og bad dem hver især vise størrelsen på deres sæt.",
+          "Vi lagde tændstikker som måleskala langs de to største fiduser og bedømte spændstigheden."
+        ]
+      },
+      {
+        text: "Lav festens frækkeste snemand",
+        pairs: [[1,4],[2,3]],
+        examples: [
+          "Han fik en krop af skumfiduser og et par langt mere veludviklede mandler.",
+          "Jeg tegnede en lille brun busk med kanel på underdelen af et hvidt æg."
+        ]
+      },
+      {
+        text: "Bag en kage med skæve patter",
+        pairs: [[0,3],[1,2]],
+        examples: [
+          "Jeg delte dejen med mel og æg i to forme, men glemte at sige stop ved den første.",
+          "Jeg satte to mandler på kanelkagen i hver sin højde og kaldte det naturlig asymmetri."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en lille flaske sirup", "en dåse majs", "en pakke ispinde", "to papkrus", "en kvart piskefløde", "en pose lakrids"],
+    missions: [
+      {
+        text: "Hold polterabend for din klitoris",
+        pairs: [[0,3],[2,5]],
+        examples: [
+          "Jeg hældte sirup i små krus og skålede for en gæst, alle havde hørt om, men ingen kunne finde.",
+          "Jeg byggede en scene af ispinde og lod den mindste lakrids få sit livs første bifald."
+        ]
+      },
+      {
+        text: "Hold en dyst i tungekraft",
+        pairs: [[1,3],[0,4]],
+        examples: [
+          "Vi flyttede majs fra krus til krus med tungen, og jeg havde åbenbart spist halvdelen i kampens hede.",
+          "Jeg lagde to spor med sirup og fløde og udnævnte det reneste fad til vinder."
+        ]
+      },
+      {
+        text: "Byg et oralt forhindringsløb",
+        pairs: [[1,2],[4,5]],
+        examples: [
+          "Majsene skulle balancere på ispindene, før vi fik lov at bruge hænderne igen.",
+          "Først gennem et bjerg af flødeskum og så hen til den berygtede mur af lakrids."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en gammeldags isvaffel", "en pose boller", "en dåse ferskner", "en kuglepen", "en blok", "et par sokker"],
+    missions: [
+      {
+        text: "Døm en duel på rystende baller",
+        pairs: [[3,4],[2,5]],
+        examples: [
+          "Jeg gav et point for rytme og skrev et ekstra i margen for selvstændig bevægelse.",
+          "Jeg lagde en fersken i hver sok og viste juryen, hvad der skulle til for at få et tital."
+        ]
+      },
+      {
+        text: "Sæt navn på festen for store røve",
+        pairs: [[1,4],[0,3]],
+        examples: [
+          "Jeg lagde to boller på blokken som logo og bestemte mig for »Bageriets baglokale«.",
+          "Jeg skrev »Baller med ekstra guf« på papiret om isen, og så var invitationen klar."
+        ]
+      },
+      {
+        text: "Uddel trøstegaver til flade røve",
+        pairs: [[1,5],[0,2]],
+        examples: [
+          "Jeg fyldte sokkerne med boller og overrakte sættet til mig selv uden kamp.",
+          "Jeg satte to runde ferskner på en vaffel og døbte den »Bagdelen, du altid har ønsket dig«."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en pakke tebreve", "to små honningglas", "en karton kakao", "en pakke servietter", "en pose sukkerknalder", "et fyrfadslys"],
+    missions: [
+      {
+        text: "Få teklubben til at sige teabagging",
+        pairs: [[0,3],[0,4]],
+        examples: [
+          "Jeg foldede en lille seng af servietter og lod tebrevet lægge sig hen over hovedpuden.",
+          "Jeg udlovede en sukkerknald til den, der kunne oversætte min meget langsomme tur med posen."
+        ]
+      },
+      {
+        text: "Hold en fræk tesmagning i mørke",
+        pairs: [[1,5],[2,3]],
+        examples: [
+          "Jeg stillede honningen frem og pustede lyset ud, da gæsterne havde fundet hver deres ske.",
+          "Vi lagde servietter over øjnene og prøvede at gætte, hvem der havde fået kakao i stedet for te."
+        ]
+      },
+      {
+        text: "Lad som om klubben er et bordel",
+        pairs: [[1,2],[4,5]],
+        examples: [
+          "Jeg anrettede to glas i kakaostøv og skiltede med »Husets sødeste sager, to for én«.",
+          "Jeg byggede en reception af sukkerknalder og kaldte stearinlyset for vores røde lygte."
+        ]
+      }
+    ]
+  },
+  {
+    theme: "fest",
+    level: "wild",
+    items: ["en kuglepen", "en pakke postkort", "et rødt æble", "en rulle tape", "et par solbriller", "en pose vingummi"],
+    missions: [
+      {
+        text: "Send en hilsen fra sexafvænning",
+        pairs: [[0,1],[2,3]],
+        examples: [
+          "Jeg skrev »Dag to, savner jer alle, især din venstre hånd« på kortet fra sommerhuset.",
+          "Jeg tapede æblet fast til min gave og bad dem holde fristelsen langt væk fra værelse seks."
+        ]
+      },
+      {
+        text: "Spil en pornostjerne på pension",
+        pairs: [[0,4],[1,5]],
+        examples: [
+          "Jeg tog brillerne på og tilbød at skrive autografer på alt, der kunne tages med på plejehjem.",
+          "Jeg delte gamle billeder og bløde vingummier ud, for vi var flere, der havde fået nye tænder."
+        ]
+      },
+      {
+        text: "Afslør festens hemmelige nøgenklub",
+        pairs: [[1,3],[2,5]],
+        examples: [
+          "Jeg tapede deres postkort op på opslagstavlen med teksten »Åbent hus, lukket garderobe«.",
+          "Jeg klædte æblet helt af til kernehuset og delte de grønne vingummier ud som klubbens medlemskort."
+        ]
+      }
+    ]
   }
 ];
