@@ -23,7 +23,11 @@ async function play(browser) {
   const root = page.locator('.kiosk');
   const action = (id, value) => root.locator('[data-action="' + id + '"]' +
     (value === undefined ? '' : '[data-value="' + value + '"]'));
-  const tap = (id, value) => action(id, value).tap();
+  const tap = async (id, value) => {
+    // Deliberate taps across screens must clear the 380 ms guard. doubleTapAward still taps twice immediately.
+    if (['ready', 'confirm', 'tear', 'reveal', 'mark', 'next', 'again'].includes(id)) await page.waitForTimeout(410);
+    await action(id, value).tap();
+  };
   const text = async () => normalize(await root.textContent());
   const stage = async name => {
     await page.locator('.kiosk[data-stage="' + name + '"]').waitFor({ state: 'visible' });

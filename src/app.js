@@ -27,7 +27,13 @@ function tone(freq=660){if(!state.settings.sound)return;try{const ctx=new(window
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,state.settings.motion?ms:40));
 function stopTimer(){clearInterval(timerId);timerId=null;timerRunning=false;}
 const kiosk=createKiosk({
- app, storage, btn, icon, esc, tone, toast,
+ app, storage, btn, icon, esc, toast,
+ hasMotion:()=>state.settings.motion,
+ toggleMotion:()=>{
+   state.settings.motion=!state.settings.motion;
+   document.documentElement.classList.toggle('reduce-motion',!state.settings.motion);
+   persist();
+ },
  team:()=>state.players.map(player=>player.name),
  hasSound:()=>state.settings.sound,
  toggleSound:()=>{state.settings.sound=!state.settings.sound;persist();tone();},

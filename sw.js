@@ -1,8 +1,8 @@
-const CACHE = 'leg-druk-v2-kiosk';
+const CACHE = 'leg-druk-v3-kiosk-56';
 const FILES = [
   './', './index.html', './src/app.js', './src/engine.js', './src/data.js', './src/styles.css',
   './public/favicon.svg', './public/manifest.webmanifest', './public/bon.webp',
-  './src/kiosk/kiosk.css', './src/kiosk/ui.js', './src/kiosk/engine.js', './src/kiosk/scenarios.js',
+  './src/kiosk/kiosk.css', './src/kiosk/ui.js', './src/kiosk/engine.js', './src/kiosk/scenarios.js', './src/kiosk/effects.js',
   './public/fonts/lilita-one-latin-400-normal.woff2', './public/fonts/ibm-plex-mono-latin-500-normal.woff2',
   './public/fonts/dm-sans-latin-wght-normal.woff2',
   ...[600,700,800].map(w => `./public/fonts/barlow-condensed-latin-${w}-normal.woff2`)

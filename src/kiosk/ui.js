@@ -1,5 +1,6 @@
 import { newGame, publicSlip, restore, step } from './engine.js';
 import { SCENARIOS } from './scenarios.js';
+import { celebrate, motionAllowed } from './effects.js';
 
 const KEY = 'leg-druk.kiosk.v1';
 const DRAFT = KEY + '.setup';
@@ -7,7 +8,23 @@ const BON = './public/bon.webp';
 const picture = `<img src="${BON}" width="680" height="680" alt="" draggable="false">`;
 const num = n => String(n).padStart(2, '0');
 
-export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, hasSound, toggleSound, leave}) {
+// Some mobile browsers have no Danish hyphenation dictionary. Offer breaks
+// at compound boundaries on the narrow keys only. Keep the receipt unaltered.
+const compounds = new Map(`
+  engangs-regnfrakke lakrids-snører toilet-ruller farve-blyanter vingummi-bamser
+  strømpe-bukser mikro-fiberklud vingummi-ringe chokolade-muffin cappuc-cinoer
+  krydsords-blad selv-klæbende mint-pastiller gummi-handsker hals-pastiller
+  våd-servietter engangs-skraber mentol-tyggegummi affalds-poser chokolade-sovs
+  papir-lomme-tørklæder papir-servietter chokolade-bar salmiak-bolsjer lomme-tørklæder
+  vingummi-mænd honning-pastiller dannebrogs-flag pilot-briller bil-nøglering
+  appelsin-juice affalds-sække bade-håndklæde ægge-sandwich marcipan-brød fersken-ringe
+  hår-elastikker vingummi-tænder mint-chokolade pebermynte-te gummi-handske
+  cocktail-pølser tændstik-æske mini-romkugle tand-stikkere nylon-strømper
+  engangs-kamera sko-snørebånd øjenbryns-blyant husholdnings-film bolig-annoncer engangs-handsker
+`.trim().split(/\s+/).map(word => [word.replaceAll('-', ''), word.replaceAll('-', '&shy;')]));
+const keyLabel = item => item.split(' ').map(word => compounds.get(word) ?? word).join(' ');
+
+export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound, toggleSound, hasMotion, toggleMotion, leave}) {
   let game, draft, active = false, volatile = false, tickId, drag, lastTap;
   const read = key => { try { return storage.getItem(key); } catch { volatile = true; return null; } };
   function write(key, value) {
@@ -45,7 +62,7 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
       <div class="pack-card-art">${picture}<strong>Kvitteringen,<br>${tag}</strong></div>
       <div class="pack-card-body"><span class="eyebrow">DØGNKIOSKEN · 18+</span>
         <h2>Kvitteringen, tak!</h2><p>To varer og tre forklaringer. Kan I gætte, hvad indkøberen er ude på?</p>
-        <div class="pack-meta"><span>${icon('cards')} 6 scenarier</span><span>${icon('users')} 3–8 spillere</span></div>
+        <div class="pack-meta"><span>${icon('cards')} ${SCENARIOS.length} scenarier</span><span>${icon('users')} 3–8 spillere</span></div>
         ${btn('open-kiosk', saved ? (saved.stage === 'done' ? 'Se resultat' : 'Fortsæt spillet') : 'Spil med pakken', 'arrow', 'button primary')}
       </div></article>`;
   }
@@ -76,6 +93,7 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
         <h1 tabindex="-1">Kvitteringen, <span class="k-line">${tag}</span></h1>
       </div>
       <p>To varer. Tre forklaringer.<br>Kan I gætte den hemmelige mission?</p>
+      <div class="k-stock">${SCENARIOS.length} scenarier · ${SCENARIOS.length*3} missioner</div>
     </div>
     <div class="k-sheet"><form class="k-paper k-form">
       <div class="k-formtop"><h2>Hvem er med?</h2><span>3–8 spillere · 18+</span></div>
@@ -99,8 +117,8 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
       <p>Vælg to varer, du kan forklare bagefter.</p>
       <div class="k-goods">${scene.items.map((item, i) => {
         const picked = game.picked.includes(i);
-        return action('pick',check()+`<span>${item}</span>`,'','k-choice',
-          `data-value="${i}" aria-pressed="${picked}" ${!picked && count===2 ? 'disabled' : ''}`);
+        return action('pick',check()+`<span>${keyLabel(item)}</span>`,'','k-choice',
+          `data-value="${i}" aria-label="${esc(item)}" aria-pressed="${picked}" ${!picked && count===2 ? 'disabled' : ''}`);
       }).join('')}</div>
       <div class="k-hint" role="status">${count} af 2 valgt${count ? ' · Tryk igen for at fjerne' : ''}</div>
       ${primary('confirm','Godkend køb',count===2?'':'disabled')}
@@ -116,12 +134,13 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     return `<div class="k-sealed">
       ${heading('Købet er i hus!')}
       <p>Din mission er skjult. Stryg hen over bonen, og vend så skærmen mod bordet.</p>
-      <div class="k-tear">
+      <div class="k-printer"><div class="k-tear">
         <div class="k-sheet"><div class="k-paper">${slipTop()}
           ${goods(game.picked.map(i => SCENARIOS[game.rounds[game.index].scenario].items[i]))}
+          <div class="k-barcode" aria-hidden="true"></div>
           <div class="k-drag">Stryg her ${icon('arrow')}</div>
         </div></div>
-      </div>
+      </div></div>
       ${primary('tear','Riv kvitteringen af')}
     </div>`;
   }
@@ -144,6 +163,7 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
           <div id="k-seconds" role="timer">${game.timed?'10 s':'Fri taletid'}</div>
           ${action('timer',game.timed?'Slå timer fra':'Start 10 sekunder','clock','k-link')}
         </div>
+        ${game.timed ? '<div class="k-timebar" aria-hidden="true"><i></i></div>' : ''}
         <p>En god røverhistorie må gerne gå over tid.</p>
       </div></div>
       ${primary('mark','Giv point')}
@@ -197,8 +217,13 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
   function updateTimer() {
     const field = app.querySelector('#k-seconds');
     if (!field || !game?.deadline) return;
-    const left = Math.max(0, Math.ceil((game.deadline-Date.now())/1000));
-    field.textContent = left ? left+' s' : 'Tiden er gået';
+    const remaining = Math.max(0,game.deadline-Date.now());
+    const left = Math.ceil(remaining/1000);
+    const label = left ? left+' s' : 'Tiden er gået';
+    if (field.textContent !== label) field.textContent = label;
+    const fill = app.querySelector('.k-timebar i');
+    fill.style.transform = `scaleX(${Math.min(1,remaining/10000)})`;
+    fill.classList.toggle('k-last', left<=3);
     if (!left) clearInterval(tickId);
   }
   function draw(stay = false) {
@@ -235,13 +260,15 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     dialog.showModal();
   }
   function rules() {
-    modal('Spilleregler',`<ol class="k-rules">
+    modal('Spilleregler',`<p>${SCENARIOS.length} scenarier med alt fra hverdagsuheld til frække historier. Med samme hold trækker I nye scenarier, til hele bunken er brugt.</p>
+    <ol class="k-rules">
       <li>Giv telefonen til indkøberen. Kun indkøberen må se missionen og vælge to varer.</li>
       <li>Godkend købet og riv bonen af. Vend nu skærmen mod bordet.</li>
       <li>Alle andre viser samtidig 1, 2 eller 3 fingre for deres bud. Man kan altid sige pas.</li>
       <li>Afslør missionen. Indkøberen forsvarer købet med sin bedste røverhistorie. Timeren er frivillig.</li>
       <li>Værten giver ét point for hvert rigtigt gæt. Gætter alle rigtigt, kan indkøberen udbringe en frivillig fællesskål.</li>
     </ol><p>Øl, sodavand eller et løftet glas er lige godt. Det er altid okay at springe over.</p>
+    ${action('motion',hasMotion()?'Slå animationer fra':'Slå animationer til','sparkles','k-dismiss',`aria-pressed="${hasMotion()}"`)}
     ${game && game.stage!=='done' ? action('reset','Start et nyt spil','users','k-dismiss') : ''}`);
   }
   function commit(next, sameScreen = false) {
@@ -257,6 +284,7 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
       const next = newGame(names,draft.mode,draft.timed,demo);
       write(DRAFT,setup(names,draft.mode,draft.timed));
       commit(next);
+      celebrate(app.querySelector('.kiosk'),'pass',false);
     } catch (error) {
       const box = app.querySelector('#k-error');
       box.hidden = false;
@@ -288,6 +316,16 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     switch (id) {
       case 'back': protect(); leave(); return;
       case 'rules': rules(); return;
+      case 'motion': {
+        toggleMotion();
+        const button = app.querySelector('[data-action="motion"]');
+        button.innerHTML = icon('sparkles')+(hasMotion()?'Slå animationer fra':'Slå animationer til');
+        button.setAttribute('aria-pressed',String(hasMotion()));
+        if (!motionAllowed()) {
+          app.querySelectorAll('.kiosk *').forEach(el => el.getAnimations?.().forEach(a=>a.cancel()));
+        }
+        return;
+      }
       case 'audio': {
         toggleSound();
         const button = app.querySelector('[data-action="audio"]');
@@ -319,12 +357,17 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     }
     const next = step(game,id,value);
     if (next === game) return;
-    if (id==='tear') tone(540);
-    if (id==='award' && game.guessed.length) tone(820);
+    let cue = {confirm:'print',tear:'tear',reveal:'stamp'}[id];
+    if (id==='pick' && next.picked.includes(value)) cue='pick';
+    if (id==='guess' && next.guessed.includes(value)) cue='coin';
+    if (next.stage==='handoff') cue='pass';
+    if (next.stage==='toast' || (next.stage==='done' && next.scores.some(Boolean))) cue='win';
     if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed));
     const local = ['pick','guess','timer'].includes(id);
     commit(next,local);
-    if (local) app.querySelector(`[data-action="${id}"]${Number.isInteger(value)?`[data-value="${value}"]`:''}`)?.focus({preventScroll:true});
+    const choice = local ? app.querySelector(`[data-action="${id}"]${Number.isInteger(value)?`[data-value="${value}"]`:''}`) : null;
+    choice?.focus({preventScroll:true});
+    celebrate(app.querySelector('.kiosk'),cue,hasSound(),choice);
   }
   function tap(id,value,event) {
     // Ignore a second physical tap landing on a newly mounted control at the same spot.
@@ -369,12 +412,13 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     const paper = event.target.closest('.k-tear');
     if (!active || !paper || !event.isPrimary || event.button!==0) return;
     paper.setPointerCapture(event.pointerId);
-    drag={paper,id:event.pointerId,x:event.clientX,y:event.clientY};
+    drag={paper,id:event.pointerId,x:event.clientX,y:event.clientY,motion:motionAllowed()};
   });
   app.addEventListener('pointermove',event=>{
-    if (drag?.id!==event.pointerId) return;
+    if (drag?.id!==event.pointerId || !drag.motion) return;
     const dx = Math.min(115,Math.max(-115,event.clientX-drag.x));
-    drag.paper.style.transform=`translateX(${dx*.45}px) rotate(${dx*.035}deg)`;
+    const dy = Math.min(95,Math.max(-35,event.clientY-drag.y));
+    drag.paper.style.transform=`translate(${dx*.45}px, ${dy*.45}px) rotate(${dx*.045}deg)`;
   });
   function endDrag(event) {
     if (drag?.id!==event.pointerId) return;
@@ -393,6 +437,7 @@ export function createKiosk({app, storage, btn, icon, esc, tone, toast, team, ha
     document.documentElement.classList.add('k-open');
     document.querySelector('meta[name=theme-color]').content='#073e34';
     draw();
+    if (!game) celebrate(app.querySelector('.kiosk'),'open',false);
   }, close(){
     protect();
     active=false;lastTap=null;drag=null;clearInterval(tickId);

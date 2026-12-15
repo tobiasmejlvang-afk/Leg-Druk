@@ -7,14 +7,25 @@ const team = ['Tobias', 'Liv', 'Bo'];
 const reload = state => restore(JSON.stringify(state));
 const buy = state => step(step(step(step(state, 'ready'), 'pick', 0), 'pick', 1), 'confirm');
 
-test('six scenarios each contain six goods, three missions and two possible purchases per mission', () => {
-  assert.equal(SCENARIOS.length, 6);
+test('56 distinct scenarios, 168 different missions and 336 examples use valid goods', () => {
+  assert.equal(SCENARIOS.length, 56);
+  const normalize = s => s.trim().toLocaleLowerCase('da-DK');
+  const allMissions = SCENARIOS.flatMap(s=>s.missions);
+  assert.equal(new Set(allMissions.map(m=>normalize(m.text))).size,168);
+  assert.equal(new Set(allMissions.flatMap(m=>m.examples.map(normalize))).size,336);
+  assert.equal(new Set(SCENARIOS.map(s=>s.items.map(normalize).sort().join('|'))).size,56);
+  assert.equal(new Set(SCENARIOS.map(s=>s.theme)).size,4);
   for (const scene of SCENARIOS) {
     assert.equal(scene.items.length, 6);
     assert.equal(new Set(scene.items).size, 6);
     assert.equal(scene.missions.length, 3);
     assert.equal(new Set(scene.missions.map(m => m.text)).size, 3);
-    for (const { pairs } of scene.missions) {
+    assert.equal(new Set(scene.missions.flatMap(m=>m.pairs.flat())).size,6);
+    for (const { pairs, text, examples } of scene.missions) {
+      assert.ok(text && text.length <= 38, text);
+      assert.equal(pairs.length, 2);
+      assert.equal(examples.length, 2);
+      assert.ok(examples.every(s=>s && s.trim().length>10));
       assert.ok(new Set(pairs.map(p => [...p].sort().join(','))).size >= 2);
       for (const [a, b] of pairs) {
         assert.ok(scene.items[a] && scene.items[b] && a !== b);
@@ -23,7 +34,7 @@ test('six scenarios each contain six goods, three missions and two possible purc
   }
 });
 
-test('each mode covers 3–8 buyers, no repeated scene before six or repeated mission after six', () => {
+test('both normal and demo starts cover 3–8 buyers without repeats', () => {
   assert.throws(() => newGame(team.slice(1)));
   assert.throws(() => newGame([...team, ' liv ']));
   assert.throws(() => newGame([...team, ' ']));
@@ -35,9 +46,59 @@ test('each mode covers 3–8 buyers, no repeated scene before six or repeated mi
       assert.deepEqual(reload(state), state);
       const { rounds } = state;
       assert.equal(rounds.length, n);
-      assert.equal(new Set(rounds.slice(0, 6).map(r => r.scenario)).size, Math.min(n, 6));
+      assert.equal(new Set(rounds.map(r => r.scenario)).size, n);
+      assert.equal(new Set(rounds.slice(0,4).map(r=>SCENARIOS[r.scenario].theme)).size,Math.min(n,4));
       assert.equal(new Set(rounds.map(r => [r.scenario, r.answer].join(','))).size, n);
       if (n > 6) assert.notEqual(rounds[5].scenario, rounds[6].scenario);
+    }
+  }
+});
+
+test('replays use all 56 scenes before repeats, including across reloads and deck boundaries', () => {
+  for (const n of [3,4,5,6,7,8]) {
+    const names = Array.from({length:n},(_,i)=>'Ven '+i);
+    let s = newGame(names,n===6?'six':'each');
+    const history=[];
+    while (history.length<112) {
+      const current=s.rounds.map(r=>r.scenario);
+      history.push(...current);
+      assert.equal(new Set(current).size,n);
+      for (let i=0;i<n;i++) s=step(s,'skip',i);
+      s=step(reload(s),'again');
+      assert.ok(!s.rounds.some(r=>current.includes(r.scenario)));
+    }
+    assert.equal(new Set(history.slice(0,56)).size,56);
+    assert.equal(new Set(history.slice(56,112)).size,56);
+  }
+});
+
+test('a saved eight-player v1 game still has the same clue, receipt, answer and points', () => {
+  const names = Array.from({length:8},(_,i)=>'Ven '+i);
+  const legacy={names,mode:'each',timed:false,stage:'vote',index:6,deadline:null,
+    picked:[0,1],guessed:[],scores:[1,1,1,0,0,0,0,0],
+    rounds:[0,1,2,3,4,5,0,2].map((scenario,i)=>({scenario,answer:i<6?1:0,order:[2,0,1]}))};
+  const saved=reload(legacy);
+  assert.deepEqual(publicSlip(saved),{items:['gaffatape','makrel i tomat'],
+    options:['Bliv venner med naboens kat','Red en første date','Lap en utæt campingvogn']});
+  assert.deepEqual(saved.scores,legacy.scores);
+  assert.equal(saved.remaining.length,50);
+  assert.deepEqual(reload(saved),saved);
+  assert.equal(reload({...legacy,stage:'secret'}).stage,'handoff');
+});
+
+test('every one of the 15 choices for every scenario works for each possible mission', () => {
+  const base = step(newGame(team),'ready');
+  for (const [scenario,scene] of SCENARIOS.entries()) {
+    for(let answer=0;answer<3;answer++) {
+      const order=[(answer+1)%3,(answer+2)%3,answer];
+      const game={...base,rounds:[{scenario,answer,order},...base.rounds.slice(1)]};
+      for(let a=0;a<5;a++) for(let b=a+1;b<6;b++){
+        const sealed=step(step(step(game,'pick',a),'pick',b),'confirm');
+        const printed=publicSlip(step(sealed,'tear'));
+        assert.deepEqual(printed.items,[scene.items[a],scene.items[b]]);
+        assert.equal(printed.options[2],scene.missions[answer].text);
+        assert.deepEqual(Object.keys(printed),['items','options']);
+      }
     }
   }
 });
@@ -158,6 +219,7 @@ test('damaged saves fail closed', () => {
   for (const invalid of [
     { stage: 'vote' }, { index: 6 }, { picked: [1, 1] }, { picked: [-1] }, { scores: [1, 2, 3] },
     { deadline: 'bad' }, { rounds: [] }, { stage: 'done' }, { guessed: [1] }, { mode: 'other' },
+    { remaining:[1,1] }, { remaining:[-1] }, { remaining:[56] }, { remaining:'bad' },
     { rounds: state.rounds.map(r => ({ ...r, order: [0, 0, 2] })) },
     { rounds: state.rounds.map(r => ({ ...r, answer: 9 })) }
   ]) assert.equal(reload({ ...state, ...invalid }), null);

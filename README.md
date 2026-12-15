@@ -24,6 +24,10 @@ node scripts/serve.mjs dist
 
 Værten indtaster 3–8 forskellige navne. En festtest har seks runder. Med **Én tur til hver** får alle en tur som indkøber. Knappen **Prøv eksemplet med en første date** lader første spiller afprøve en på forhånd kendt mission. Vælg **Start spillet** for at blande alle missioner.
 
+De 56 scenarier har hver seks varer, tre mulige missioner og to forsvar pr. mission. Hver af de 15 varekombinationer er tilladt. Spillet blander situationer fra fester, flirt, hjemmeliv og ture ud i byen. Humoren er for voksne. Ved **Spil igen med samme hold** fortsætter I gennem bunken af ubrugte scenarier, også efter genindlæsning. Først når bunken er tom, blandes den igen.
+
+Brug højttaleren til at slå kasselydene til eller fra. I **Spilleregler** kan I ændre appens indstilling for animationer. Spillet følger også enhedens indstilling for reduceret bevægelse.
+
 1. Ræk telefonen videre. Indkøberen trykker **Jeg er klar**, vælger to varer og godkender.
 2. Stryg hen over bonen eller tryk **Riv kvitteringen af**, og vis så skærmen til bordet. De andre viser samtidig 1, 2 eller 3 fingre.
 3. Afslør svaret og hør historien. Timeren er frivillig. Efter afsløringen kan I også læse to eksempler på køb.
@@ -36,7 +40,7 @@ Spillet skjuler facit i brugerfladen. Der er ingen adgangskode, og en person med
 ## Det kan appen
 
 - Seks spilmotorer: Lucky Spin med sekventielt hjulstop, to terninger, roulette, kort, 12 Mystery Boxes og Random, som vælger næste motor.
-- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med seks scenarier.
+- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med 56 scenarier og 168 missioner.
 - 2–16 spillere, individuelle ture, 3/5/10/20 runder, fem intensitetsniveauer, pause og spring over.
 - Smart Random udtømmer den relevante pulje før gentagelser og balancerer kategorier pr. spiller, når motoren ikke vælger en kategori.
 - Action Board med drag-and-drop, tastaturvenlige flytteknapper, spillerfordeling, filtre, kortvisning og gennemført-status.

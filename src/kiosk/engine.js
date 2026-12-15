@@ -14,23 +14,36 @@ function shuffled(values) {
   return copy;
 }
 
-function deal(count, demo) {
+const all = SCENARIOS.map((_, i) => i);
+const theme = id => SCENARIOS[id].theme;
+
+// Draw from a shuffled bag. Balance the four settings without making their
+// order predictable. Carry the unused scenes into "Spil igen med samme hold".
+function deal(count, demo, previous) {
   const rounds = [];
-  const ids = SCENARIOS.map((_, i) => i);
-  let deck = demo ? [0, ...shuffled(ids.slice(1))] : shuffled(ids);
+  let remaining = shuffled(previous?.remaining ?? all);
+  const lastGame = new Set(previous?.rounds.map(r => r.scenario));
+  let last = previous?.rounds.at(-1)?.scenario;
   while (rounds.length < count) {
-    if (!deck.length) {
-      deck = shuffled(ids);
-      if (deck[0] === rounds.at(-1).scenario) deck.push(deck.shift());
+    if (!remaining.length) remaining = shuffled(all);
+    const eligible = remaining.filter(id => !rounds.some(r => r.scenario === id));
+    const fresh = eligible.filter(id => !lastGame.has(id));
+    let choices = fresh.length ? fresh : eligible;
+    if (last !== undefined && choices.some(id => theme(id) !== theme(last))) {
+      choices = choices.filter(id => theme(id) !== theme(last));
     }
-    const scenario = deck.shift();
-    const used = rounds.filter(r => r.scenario === scenario).map(r => r.answer);
-    const missions = SCENARIOS[scenario].missions.map((_, i) => i);
-    // Both answer and order refer to original mission IDs, never screen positions.
-    const answer = demo && !rounds.length ? 0 : shuffled(missions.filter(i => !used.includes(i)))[0];
-    rounds.push({ scenario, order: shuffled(missions), answer });
+    // Break ties by preferring the largest remaining suit, then shuffled order.
+    const weight = id => remaining.filter(n => theme(n) === theme(id)).length -
+      all.length * rounds.filter(r => theme(r.scenario) === theme(id)).length;
+    const example = demo && rounds.length === 0;
+    const scenario = example ? 0 : choices.reduce((best,id) => weight(id) > weight(best) ? id : best);
+    remaining = remaining.filter(n => n !== scenario);
+    const ids = SCENARIOS[scenario].missions.map((_, i) => i);
+    const answer = example ? 0 : shuffled(ids)[0];
+    rounds.push({ scenario, order: shuffled(ids), answer });
+    last = scenario;
   }
-  return rounds;
+  return { rounds, remaining };
 }
 
 function validSetup(names, mode, timed) {
@@ -40,11 +53,11 @@ function validSetup(names, mode, timed) {
     ['six', 'each'].includes(mode) && typeof timed === 'boolean';
 }
 
-export function newGame(names, mode = 'six', timed = true, demo = false) {
+export function newGame(names, mode = 'six', timed = true, demo = false, previous = null) {
   const team = names.map(name => name.trim());
   if (!validSetup(team, mode, timed)) throw new Error('Skriv 3–8 forskellige navne på højst 24 tegn hver.');
   return {
-    names: team, mode, timed, rounds: deal(mode === 'six' ? 6 : team.length, demo),
+    names: team, mode, timed, ...deal(mode === 'six' ? 6 : team.length, demo, previous),
     index: 0, stage: 'handoff', picked: [], guessed: [], scores: team.map(() => 0), deadline: null
   };
 }
@@ -108,7 +121,7 @@ export function step(state, action, value) {
       if (action === 'next') return advance(state);
       break;
     case 'done':
-      if (action === 'again') return newGame(names, state.mode, timed);
+      if (action === 'again') return newGame(names, state.mode, timed, false, state);
       break;
   }
   return state;
@@ -116,10 +129,12 @@ export function step(state, action, value) {
 
 function validRounds(rounds, count) {
   if (!Array.isArray(rounds) || rounds.length !== count) return false;
+  // A v1 game for seven or eight players recycled the first six scenes.
+  const batchSize = count > 6 && rounds.every(r => inRange(r.scenario,6)) ? 6 : SCENARIOS.length;
   return rounds.every(({ scenario, order, answer }, i) => {
     if (!inRange(scenario, SCENARIOS.length) || !Array.isArray(order) || order.length !== 3 ||
         !unique(order) || !order.every(id => inRange(id, 3)) || !order.includes(answer)) return false;
-    const batch = i - i % SCENARIOS.length;
+    const batch = i - i % batchSize;
     return unique(rounds.slice(batch, i + 1).map(r => r.scenario)) &&
       !rounds.slice(0, i).some(r => r.scenario === scenario && r.answer === answer);
   });
@@ -130,10 +145,12 @@ function validRounds(rounds, count) {
 export function restore(raw) {
   if (typeof raw !== 'string') return null;
   try {
-    const { names, mode, timed, rounds, index, stage, picked, guessed, scores, deadline } = JSON.parse(raw);
+    const { names, mode, timed, rounds, index, stage, picked, guessed, scores, deadline, remaining } = JSON.parse(raw);
     if (!validSetup(names, mode, timed) || !validRounds(rounds, mode === 'six' ? 6 : names.length) ||
         !inRange(index, rounds.length) || ![...skippable, 'toast', 'done'].includes(stage)) return null;
     if (stage === 'done' && index !== rounds.length - 1) return null;
+    if (remaining !== undefined && (!Array.isArray(remaining) || !unique(remaining) ||
+        !remaining.every(id => inRange(id, all.length)))) return null;
     if (!Array.isArray(picked) || !unique(picked) || picked.length > 2 || !picked.every(i => inRange(i, 6))) return null;
     if (stage === 'done' && picked.length) return null;
     if (!['handoff', 'secret', 'done'].includes(stage) && picked.length !== 2) return null;
@@ -151,6 +168,7 @@ export function restore(raw) {
     } else if (deadline !== null) return null;
     return {
       names, mode, timed, rounds, index, stage: stage === 'secret' ? 'handoff' : stage,
+      remaining: remaining ?? all.filter(id => !rounds.some(r => r.scenario === id)),
       picked, guessed, scores, deadline
     };
   } catch {
