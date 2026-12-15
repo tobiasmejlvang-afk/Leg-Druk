@@ -1,19 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newGame, publicSlip, restore, step } from '../src/kiosk/engine.js';
+import { MOODS, newGame, publicSlip, restore, step } from '../src/kiosk/engine.js';
 import { SCENARIOS } from '../src/kiosk/scenarios.js';
 
 const team = ['Tobias', 'Liv', 'Bo'];
 const reload = state => restore(JSON.stringify(state));
 const buy = state => step(step(step(step(state, 'ready'), 'pick', 0), 'pick', 1), 'confirm');
 
-test('56 distinct scenarios, 168 different missions and 336 examples use valid goods', () => {
-  assert.equal(SCENARIOS.length, 56);
+test('156 distinct scenarios, 468 different missions and 936 examples use valid goods', () => {
+  assert.equal(SCENARIOS.length, 156);
   const normalize = s => s.trim().toLocaleLowerCase('da-DK');
   const allMissions = SCENARIOS.flatMap(s=>s.missions);
-  assert.equal(new Set(allMissions.map(m=>normalize(m.text))).size,168);
-  assert.equal(new Set(allMissions.flatMap(m=>m.examples.map(normalize))).size,336);
-  assert.equal(new Set(SCENARIOS.map(s=>s.items.map(normalize).sort().join('|'))).size,56);
+  assert.equal(new Set(allMissions.map(m=>normalize(m.text))).size,468);
+  assert.equal(new Set(allMissions.flatMap(m=>m.examples.map(normalize))).size,936);
+  assert.equal(new Set(SCENARIOS.map(s=>s.items.map(normalize).sort().join('|'))).size,156);
   assert.equal(new Set(SCENARIOS.map(s=>s.theme)).size,4);
   for (const scene of SCENARIOS) {
     assert.equal(scene.items.length, 6);
@@ -54,22 +54,67 @@ test('both normal and demo starts cover 3–8 buyers without repeats', () => {
   }
 });
 
-test('replays use all 56 scenes before repeats, including across reloads and deck boundaries', () => {
-  for (const n of [3,4,5,6,7,8]) {
-    const names = Array.from({length:n},(_,i)=>'Ven '+i);
-    let s = newGame(names,n===6?'six':'each');
-    const history=[];
-    while (history.length<112) {
-      const current=s.rounds.map(r=>r.scenario);
-      history.push(...current);
-      assert.equal(new Set(current).size,n);
-      for (let i=0;i<n;i++) s=step(s,'skip',i);
-      s=step(reload(s),'again');
-      assert.ok(!s.rounds.some(r=>current.includes(r.scenario)));
-    }
-    assert.equal(new Set(history.slice(0,56)).size,56);
-    assert.equal(new Set(history.slice(56,112)).size,56);
+test('the chosen level applies to all options, examples and demo rounds', () => {
+  assert.equal(newGame(team).level,'mixed');
+  assert.throws(() => newGame(team,'six',true,false,'unknown'));
+  for (const level of ['cozy','cheeky','wild','mixed']) {
+    const pool = SCENARIOS.filter(s => level==='mixed' || s.level===level);
+    assert.equal(pool.length,level==='mixed'?156:52);
+    assert.equal(new Set(pool.map(s=>s.theme)).size,4);
+    const additions=SCENARIOS.slice(56).filter(s=>level==='mixed'||s.level===level);
+    assert.equal(new Set(additions.map(s=>s.theme)).size,4);
+    const game = newGame(team,'six',true,true,level);
+    assert.equal(game.rounds[0].scenario,MOODS[level].example);
+    assert.equal(game.rounds[0].answer,0);
+    assert.deepEqual(reload(game),game);
+    assert.ok([...game.rounds.map(r=>r.scenario),...game.remaining].every(id => pool.includes(SCENARIOS[id])));
+    if(level==='mixed') continue;
+    const other=SCENARIOS.findIndex(s=>s.level!==level);
+    assert.equal(reload({...game,remaining:[other]}),null);
+    assert.equal(reload({...game,rounds:game.rounds.map((r,i)=>i?r:{...r,scenario:other})}),null);
   }
+});
+
+test('each level uses the whole bag before repeats, through two cycles with 3–8 players', () => {
+  for (const level of Object.keys(MOODS)) {
+    const size = level === 'mixed' ? 156 : 52;
+    for (const n of [3,4,5,6,7,8]) {
+      const names = Array.from({length:n},(_,i)=>'Ven '+i);
+      let s = newGame(names,n===6?'six':'each',true,false,level);
+      const history=[];
+      while (history.length<2*size) {
+        const current=s.rounds.map(r=>r.scenario);
+        history.push(...current);
+        assert.equal(new Set(current).size,n);
+        assert.equal(s.level,level);
+        const levels=current.map(i=>SCENARIOS[i].level);
+        if (level==='mixed') {
+          for(const v of ['cozy','cheeky','wild']) {
+            const count=levels.filter(l=>l===v).length;
+            assert.ok(count>=Math.floor(n/3) && count<=Math.ceil(n/3),levels.join(','));
+          }
+        } else assert.ok(levels.every(l=>l===level));
+        for (let i=0;i<n;i++) s=step(s,'skip',i);
+        s=step(reload(s),'again');
+        assert.ok(!s.rounds.some(r=>current.includes(r.scenario)));
+      }
+      assert.equal(new Set(history.slice(0,size)).size,size);
+      assert.equal(new Set(history.slice(size,2*size)).size,size);
+    }
+  }
+});
+
+test('a saved 56-scene game adds the new stock once without replacing its current round', () => {
+  const old = { ...newGame(team), level:undefined, remaining:[9,10,14,30],
+    rounds:[17,20,45,38,12,52].map(scenario=>({scenario,answer:1,order:[2,0,1]})),
+    stage:'vote', picked:[2,3], scores:[0,1,1], index:1 };
+  const migrated=reload(old);
+  assert.deepEqual(migrated.rounds,old.rounds);
+  assert.deepEqual(migrated.scores,old.scores);
+  assert.deepEqual(publicSlip(migrated),publicSlip(old));
+  assert.equal(migrated.level,'mixed');
+  assert.deepEqual(migrated.remaining,[...old.remaining,...Array.from({length:100},(_,i)=>56+i)]);
+  assert.deepEqual(reload(migrated),migrated);
 });
 
 test('a saved eight-player v1 game still has the same clue, receipt, answer and points', () => {
@@ -81,7 +126,7 @@ test('a saved eight-player v1 game still has the same clue, receipt, answer and 
   assert.deepEqual(publicSlip(saved),{items:['gaffatape','makrel i tomat'],
     options:['Bliv venner med naboens kat','Red en første date','Lap en utæt campingvogn']});
   assert.deepEqual(saved.scores,legacy.scores);
-  assert.equal(saved.remaining.length,50);
+  assert.equal(saved.remaining.length,150);
   assert.deepEqual(reload(saved),saved);
   assert.equal(reload({...legacy,stage:'secret'}).stage,'handoff');
 });
@@ -219,7 +264,8 @@ test('damaged saves fail closed', () => {
   for (const invalid of [
     { stage: 'vote' }, { index: 6 }, { picked: [1, 1] }, { picked: [-1] }, { scores: [1, 2, 3] },
     { deadline: 'bad' }, { rounds: [] }, { stage: 'done' }, { guessed: [1] }, { mode: 'other' },
-    { remaining:[1,1] }, { remaining:[-1] }, { remaining:[56] }, { remaining:'bad' },
+    { remaining:[1,1] }, { remaining:[-1] }, { remaining:[156] }, { remaining:'bad' },
+    { level:'invalid' }, { level: ['mixed'] }, { level:'__proto__' },
     { rounds: state.rounds.map(r => ({ ...r, order: [0, 0, 2] })) },
     { rounds: state.rounds.map(r => ({ ...r, answer: 9 })) }
   ]) assert.equal(reload({ ...state, ...invalid }), null);

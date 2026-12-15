@@ -1,4 +1,4 @@
-import { newGame, publicSlip, restore, step } from './engine.js';
+import { MOODS, newGame, publicSlip, restore, step } from './engine.js';
 import { SCENARIOS } from './scenarios.js';
 import { celebrate, motionAllowed } from './effects.js';
 
@@ -21,6 +21,12 @@ const compounds = new Map(`
   hår-elastikker vingummi-tænder mint-chokolade pebermynte-te gummi-handske
   cocktail-pølser tændstik-æske mini-romkugle tand-stikkere nylon-strømper
   engangs-kamera sko-snørebånd øjenbryns-blyant husholdnings-film bolig-annoncer engangs-handsker
+  hus-holdnings-snor fiske-frikadelle sadel-overtrækker jordbær-marmelade chokolade-knapper
+  chokolade-linser pap-tallerkener kranse-kage-stænger hylde-blomst-saft appelsin-sodavand
+  jordbær-syltetøj lykønsknings-kort chokolade-sauce hindbær-snitter sol-sikke-kerner
+  vingummi-hjerter chokolade-stang engangs-håndvarmer fiske-frikadeller chokolade-mønter
+  krydsords-blyant chokolade-hjerter klistermærke-ark bogstav-lakrids
+  trekant-sandwich lakrids-konfekt kranse-kage-stykke kondolence-kort hånd-ventilator mini-marshmallows
 `.trim().split(/\s+/).map(word => [word.replaceAll('-', ''), word.replaceAll('-', '&shy;')]));
 const keyLabel = item => item.split(' ').map(word => compounds.get(word) ?? word).join(' ');
 
@@ -34,16 +40,16 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       toast('Lagring er slået fra. Hold spillet åbent, så I ikke mister jeres point.');
     }
   }
-  function setup(names = [], mode = 'six', timed = true) {
+  function setup(names = [], mode = 'six', timed = true, level = 'mixed') {
     names = names.slice(0,8);
     while (names.length < 3) names.push('');
-    return {names, mode, timed};
+    return {names, mode, timed, level:typeof level === 'string' && Object.hasOwn(MOODS,level) ? level : 'mixed'};
   }
   function loadDraft() {
     try {
       const d = JSON.parse(read(DRAFT));
       if (Array.isArray(d?.names) && d.names.every(n => typeof n === 'string' && n.length <= 24))
-        return setup(d.names, d.mode === 'each' ? 'each' : 'six', d.timed !== false);
+        return setup(d.names, d.mode === 'each' ? 'each' : 'six', d.timed !== false, d.level);
     } catch { /* Start on an empty slip after a bad save. */ }
     const names = team();
     return setup(names.length <= 8 ? names : []);
@@ -87,6 +93,25 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       ${removable ? action('remove','','close','k-remove',`data-value="${i}" aria-label="Fjern spiller ${i+1}"`) : ''}
     </div>`;
   }
+  function levelLabel() {
+    const mood = MOODS[draft.level];
+    const count = SCENARIOS.filter(s => draft.level === 'mixed' || s.level === draft.level).length;
+    const title = draft.level === 'mixed' ? 'Blandet · alle niveauer' : mood.label;
+    return `${icon(mood.icon)}<span><small>Missioner · ${count} scenarier</small>${title}</span><b>Skift ${icon('arrow')}</b>`;
+  }
+  function demoLabel() {
+    if (draft.level === 'cheeky') return 'Prøv eksemplet med desserten';
+    if (draft.level === 'wild') return 'Prøv eksemplet fra swingerklubben';
+    return 'Prøv eksemplet med en første date';
+  }
+  const choices = Object.keys(MOODS);
+  function chooseLevel() {
+    modal('Vælg missioner', `<div class="k-moods">${choices.map((key,i) => {
+      const {label, hint, icon: symbol} = MOODS[key];
+      return action('level', `${icon(symbol)}<span>${label}<small>${hint}</small></span>${check()}`,'','k-mood',
+        `data-value="${i}" aria-pressed="${draft.level === key}"`);
+    }).join('')}</div>`);
+  }
   function startPage() {
     return `<div class="k-intro">
       <div class="k-art">${picture}
@@ -99,6 +124,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       <div class="k-formtop"><h2>Hvem er med?</h2><span>3–8 spillere · 18+</span></div>
       <div class="k-names">${draft.names.map(inputRow).join('')}</div>
       ${draft.names.length < 8 ? action('add','Tilføj spiller','plus','k-add') : ''}
+      ${action('levels',levelLabel(),'','k-level','aria-haspopup="dialog"')}
       <fieldset class="k-length"><legend>Spillængde</legend>
         <div>${[['six','Festtest · 6 runder'],['each','Én tur til hver']].map(([value,label]) =>
           `<label><input type="radio" name="mode" value="${value}" ${draft.mode===value?'checked':''}><span>${label}</span></label>`).join('')}</div>
@@ -106,7 +132,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       <label class="k-time">${icon('clock')} 10 sekunders taletid<input type="checkbox" role="switch" name="timed" ${draft.timed?'checked':''}><span></span></label>
       <div id="k-error" role="alert" hidden></div>
       <button class="button k-btn k-primary" type="submit" data-action="start">Start spillet ${icon('arrow')}</button>
-      <div class="k-bottom">${action('demo','Prøv eksemplet med en første date','','k-link')}</div>
+      <div class="k-bottom">${action('demo',demoLabel(),'','k-link')}</div>
     </form></div>`;
   }
   function shopping() {
@@ -209,7 +235,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
           ${heading(leaders.length===1 ? esc(leaders[0])+' vinder!' : 'Delt førsteplads!')}
           ${table()}<div class="k-print"><b>Tak for i aften!</b><span>${game.rounds.length} runder</span></div>
         </article></div>${primary('again','Spil igen med samme hold')}
-        ${action('edit','Ret hold og spillængde','users','k-link')}`;
+        ${action('edit','Skift missioner, hold eller spillængde','users','k-link')}`;
       }
     }
   }
@@ -260,7 +286,8 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     dialog.showModal();
   }
   function rules() {
-    modal('Spilleregler',`<p>${SCENARIOS.length} scenarier med alt fra hverdagsuheld til frække historier. Med samme hold trækker I nye scenarier, til hele bunken er brugt.</p>
+    const mood = MOODS[game?.level ?? draft.level];
+    modal('Spilleregler',`<p><b>${mood.label}.</b> ${mood.hint} Værten kan skifte niveau på startskærmen. I en blandet festtest får I to runder på hvert niveau. Ved genkamp fortsætter I gennem bunken.</p>
     <ol class="k-rules">
       <li>Giv telefonen til indkøberen. Kun indkøberen må se missionen og vælge to varer.</li>
       <li>Godkend købet og riv bonen af. Vend nu skærmen mod bordet.</li>
@@ -281,8 +308,8 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
   function start(demo) {
     try {
       const names = draft.names.map(n=>n.trim()).filter(Boolean);
-      const next = newGame(names,draft.mode,draft.timed,demo);
-      write(DRAFT,setup(names,draft.mode,draft.timed));
+      const next = newGame(names,draft.mode,draft.timed,demo,draft.level);
+      write(DRAFT,setup(names,draft.mode,draft.timed,draft.level));
       commit(next);
       celebrate(app.querySelector('.kiosk'),'pass',false);
     } catch (error) {
@@ -316,6 +343,15 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     switch (id) {
       case 'back': protect(); leave(); return;
       case 'rules': rules(); return;
+      case 'levels': chooseLevel(); return;
+      case 'level': {
+        draft.level = choices[value];
+        write(DRAFT,draft);
+        app.querySelector('[data-action="levels"]').innerHTML = levelLabel();
+        app.querySelector('[data-action="demo"]').textContent = demoLabel();
+        app.querySelector('dialog').close();
+        return;
+      }
       case 'motion': {
         toggleMotion();
         const button = app.querySelector('[data-action="motion"]');
@@ -337,7 +373,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       case 'standing': modal('Stillingen',table()+action('reset','Start et nyt spil','users','k-dismiss')); return;
       case 'reset': modal('Begynd forfra?', '<p>Pointene fra denne omgang forsvinder. I beholder navnene.</p>','edit','Start forfra'); return;
       case 'edit':
-        draft = setup(game.names,game.mode,game.timed);
+        draft = setup(game.names,game.mode,game.timed,game.level);
         write(DRAFT,draft);write(KEY,null);game=null;draw();return;
       case 'add': case 'remove':
         if (id==='add' && draft.names.length < 8) draft.names.push('');
@@ -362,7 +398,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     if (id==='guess' && next.guessed.includes(value)) cue='coin';
     if (next.stage==='handoff') cue='pass';
     if (next.stage==='toast' || (next.stage==='done' && next.scores.some(Boolean))) cue='win';
-    if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed));
+    if (id==='again') write(DRAFT,setup(next.names,next.mode,next.timed,next.level));
     const local = ['pick','guess','timer'].includes(id);
     commit(next,local);
     const choice = local ? app.querySelector(`[data-action="${id}"]${Number.isInteger(value)?`[data-value="${value}"]`:''}`) : null;
