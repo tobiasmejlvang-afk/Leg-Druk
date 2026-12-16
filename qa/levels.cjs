@@ -29,7 +29,7 @@ async function run(browser) {
   }
   await page.goto(url);
   await stage('setup');
-  assert.match(await action('levels').textContent(),/Blandet/);
+  assert.match(await action('levels').textContent(),/Hyggelige/);
   for (const [i,n] of names.entries()) await page.locator('[data-player]').nth(i).fill(n);
   await capture('phone');
   for(const [level,w,h] of [['cozy',390,844],['cheeky',924,1480],['wild',320,640],['mixed',1480,924]]) {

@@ -41,6 +41,8 @@ async function run(browser) {
   };
   await p.goto(url);
   await phase('setup');
+  await act('levels');
+  await tap('dialog [data-action=level][data-value="3"]');
   for(const [i,n] of names.entries()) await field('[data-player]').nth(i).fill(n);
   await open();
   assert.deepEqual(await parts(),[2,2,2]);

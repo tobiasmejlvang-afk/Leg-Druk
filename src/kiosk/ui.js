@@ -1,4 +1,5 @@
-import { MOODS, LEVELS, LIMIT, preview, sum, validMix, newGame, publicSlip, restore, step } from './engine.js';
+import { MOODS, LEVELS, LIMIT, preview, sum, validMix, newGame, publicSlip, restore, step, currentScene, missionFor, questionFor } from './engine.js';
+import { UNDER_CARDS, EXTRAS } from './under-disken.js';
 import { openMixer, roundText } from './mixer.js';
 import { SCENARIOS } from './scenarios.js';
 import { celebrate, motionAllowed } from './effects.js';
@@ -33,6 +34,8 @@ const compounds = new Map(`
   mynte-pastiller grøntsags-sandwich chokolade-croissant oplader-ledning aluminiums-folie
   indretnings-blad arbejds-handsker papir-tallerken franskbrøds-bolle kartoffel-kager
   kartoffel-chips fødselsdags-kort sukker-stjerner
+  laminerings-maskine label-printer kabel-bindere glide-creme kønummer-display stempel-pude
+  reklamations-ret batteri-pakke engangs-kamera fødselsdags-lys
 `.trim().split(/\s+/).map(word => [word.replaceAll('-', ''), word.replaceAll('-', '&shy;')]));
 const keyLabel = item => item.split(' ').map(word => compounds.get(word) ?? word).join(' ');
 
@@ -46,12 +49,12 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       toast('Lagring er slået fra. Hold spillet åbent, så I ikke mister jeres point.');
     }
   }
-  function setup(names = [], mode = 'six', timed = true, level = 'mixed', options = {}) {
+  function setup(names = [], mode = 'six', timed = true, level = 'cozy', options = {}) {
     names = names.slice(0,8);
     while (names.length < 3) names.push('');
     const mix = level==='custom' && validMix(options.mix) ? options.mix : null;
     if (!mix && (typeof level !== 'string' || !Object.hasOwn(MOODS,level))) level = 'mixed';
-    const data = {names, mode, timed, level, mix, amount:options.amount};
+    const data = {names, mode, timed, level, mix, amount:options.amount, pack:'base', variant:'mixed'};
     if (!['six','each','custom'].includes(mode) || !preview(data,names.length)) data.mode='six';
     return data;
   }
@@ -59,7 +62,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     try {
       const d = JSON.parse(read(DRAFT));
       if (Array.isArray(d?.names) && d.names.every(n => typeof n === 'string' && n.length <= 24))
-        return setup(d.names, d.mode, d.timed !== false, d.level, d);
+        return setup(d.names, d.mode, d.timed !== false, d.pack==='base'?d.level:'cozy', d);
     } catch { /* Start on an empty slip after a bad save. */ }
     const names = team();
     return setup(names.length <= 8 ? names : []);
@@ -78,7 +81,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       <div class="pack-card-art">${picture}<strong>Kvitteringen,<br>${tag}</strong></div>
       <div class="pack-card-body"><span class="eyebrow">DØGNKIOSKEN · 18+</span>
         <h2>Kvitteringen, tak!</h2><p>To varer og tre forklaringer. Kan I gætte, hvad indkøberen er ude på?</p>
-        <div class="pack-meta"><span>${icon('cards')} ${SCENARIOS.length} scenarier</span><span>${icon('users')} 3–8 spillere</span></div>
+        <div class="pack-meta"><span>${icon('cards')} ${SCENARIOS.length + UNDER_CARDS.length} scenarier</span><span>${icon('users')} 3–8 spillere</span></div>
         ${btn('open-kiosk', saved ? (saved.stage === 'done' ? 'Se resultat' : 'Fortsæt spillet') : 'Spil med pakken', 'arrow', 'button primary')}
       </div></article>`;
   }
@@ -86,7 +89,9 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
   function header() {
     const playing = game && game.stage !== 'done';
     return `<header class="k-bar">
-      ${action('back','<span>Spilpakker</span>','back','k-link','aria-label="Tilbage til spilpakker"')}
+      ${playing && game.stage!=='toast'
+        ? action('new-slip','Ny bon','','k-redraw',`data-value="${game.revision||0}" title="Nyt kort til samme indkøber uden point"`)
+        : action('back','<span>Spilpakker</span>','back','k-link','aria-label="Tilbage til spilpakker"')}
       ${playing ? `<button type="button" class="k-round" data-action="standing" aria-label="Runde ${game.index+1} af ${game.rounds.length}. Se stillingen">${icon('trophy')} Runde ${game.index+1} / ${game.rounds.length}</button>`
         : `<div class="k-brand">Druk!<span>Når festen skal have et pift!</span></div>`}
       <div class="k-tools">
@@ -119,6 +124,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     return `${icon(mood.icon)}<span><small>Missioner · ${count} scenarier</small>${title}</span><b>Skift ${icon('arrow')}</b>`;
   }
   function demoLabel() {
+    if (draft.pack==='under') return draft.variant==='extra' ? 'Prøv brudesuiten' : 'Prøv kortet med sugekoppen';
     const level = draft.level==='custom' ? LEVELS[recipe().findIndex(Boolean)] : draft.level;
     if (level === 'cheeky') return 'Prøv eksemplet med desserten';
     if (level === 'wild') return 'Prøv eksemplet fra swingerklubben';
@@ -144,29 +150,47 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     });
   }
   function refreshSetup() {
-    app.querySelector('[data-action="levels"]').innerHTML=levelLabel();
     app.querySelector('[data-action="demo"]').textContent=demoLabel();
+    if (draft.pack==='under') return;
+    app.querySelector('[data-action="levels"]').innerHTML=levelLabel();
     const custom = app.querySelector('.k-length [data-action="mix"]');
     custom.setAttribute('aria-pressed',String(draft.mode==='custom'));
     custom.textContent=draft.mode==='custom' ? roundText(draft.amount) : 'Vælg selv';
   }
+  const stamp = '<span class="k-under-stamp">UNDER DISKEN</span>';
+  function variants() {
+    const choices = [
+      ['mixed','Begge korttyper','Ekstravare hver tredje runde'],
+      ['clerk','Forklar det lort','Ét spørgsmål fra ekspedienten'],
+      ['extra','Kunden har selv medbragt …','En ekstra vare på hver bon']
+    ];
+    return `<fieldset class="k-variants"><legend>Korttype</legend>${choices.map(([id,label,hint])=>
+      `<label><input type="radio" name="variant" value="${id}" ${draft.variant===id?'checked':''}>
+        <span>${label}<small>${hint}</small></span></label>`).join('')}</fieldset>`;
+  }
   function startPage() {
+    const adult = draft.pack==='under';
     return `<div class="k-intro">
       <div class="k-art">${picture}
         <h1 tabindex="-1">Kvitteringen, <span class="k-line">${tag}</span></h1>
       </div>
       <p>To varer. Tre forklaringer.<br>Kan I gætte den hemmelige mission?</p>
-      <div class="k-stock">${SCENARIOS.length} scenarier · ${SCENARIOS.length*3} missioner</div>
+      ${adult ? stamp : ''}
+      <div class="k-stock">${adult ? `${UNDER_CARDS.length} scenarier · ${EXTRAS.length} ekstravarer` : `${SCENARIOS.length} scenarier · ${SCENARIOS.length*3} missioner`}</div>
     </div>
     <div class="k-sheet"><form class="k-paper k-form">
       <div class="k-formtop"><h2>Hvem er med?</h2><span>3–8 spillere · 18+</span></div>
       <div class="k-names">${draft.names.map(inputRow).join('')}</div>
       ${draft.names.length < 8 ? action('add','Tilføj spiller','plus','k-add') : ''}
-      ${action('levels',levelLabel(),'','k-level','aria-haspopup="dialog"')}
+      <div class="k-packs" role="group" aria-label="Vælg pakke">
+        ${action('base','Grundpakken','','k-pack',`aria-pressed="${!adult}"`)}
+        ${action('adult','Under disken · 18+','','k-pack',`aria-pressed="${adult}"`)}
+      </div>
+      ${adult ? variants() : action('levels',levelLabel(),'','k-level','aria-haspopup="dialog"')}
       <fieldset class="k-length"><legend>Antal runder</legend>
-        <div>${[['six','6 runder'],['each','Én tur til hver']].map(([value,label]) =>
+        <div class="${adult?'k-two':''}">${[['six','6 runder'],['each','Én tur til hver']].map(([value,label]) =>
           `<label><input type="radio" name="mode" value="${value}" ${draft.mode===value?'checked':''}><span>${label}</span></label>`).join('')}
-          ${action('mix',draft.mode==='custom'?roundText(draft.amount):'Vælg selv','','k-choose',
+          ${adult ? '' : action('mix',draft.mode==='custom'?roundText(draft.amount):'Vælg selv','','k-choose',
             `aria-pressed="${draft.mode==='custom'}" aria-haspopup="dialog" aria-label="Vælg antal runder og bland selv"`)}
         </div>
       </fieldset>
@@ -177,10 +201,10 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     </form></div>`;
   }
   function shopping() {
-    const r = game.rounds[game.index], scene = SCENARIOS[r.scenario], count = game.picked.length;
+    const scene = currentScene(game), count = game.picked.length;
     return `<div class="k-secret">
       <div class="k-mini">${icon('shield')} Kun for ${buyer()}</div>
-      ${heading(`<span class="k-mission">${scene.missions[r.answer].text}</span>`)}
+      ${heading(`<span class="k-mission">${esc(missionFor(game).text)}</span>`)}
       <p>Vælg to varer, du kan forklare bagefter.</p>
       <div class="k-goods">${scene.items.map((item, i) => {
         const picked = game.picked.includes(i);
@@ -192,10 +216,10 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     </div>`;
   }
   function goods(items) {
-    return `<ul class="k-items">${items.map(item => `<li><span>1 ×</span> ${item}</li>`).join('')}</ul>`;
+    return `<ul class="k-items">${items.map(item => `<li><span>1 ×</span> <bdi>${esc(item)}</bdi></li>`).join('')}</ul>`;
   }
   function slipTop() {
-    return `<div class="k-print"><b>Døgnkiosken</b><span>Bon nr. ${num(game.index+1)}</span></div>`;
+    return `<div class="k-print">${game.pack==='under' ? stamp : '<b>Døgnkiosken</b>'}<span>Bon nr. ${num(game.index+1)}</span></div>`;
   }
   function sealed() {
     return `<div class="k-sealed">
@@ -203,27 +227,49 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
       <p>Din mission er skjult. Stryg hen over bonen, og vend så skærmen mod bordet.</p>
       <div class="k-printer"><div class="k-tear">
         <div class="k-sheet"><div class="k-paper">${slipTop()}
-          ${goods(game.picked.map(i => SCENARIOS[game.rounds[game.index].scenario].items[i]))}
+          ${goods(game.picked.map(i => currentScene(game).items[i]))}
           <div class="k-barcode" aria-hidden="true"></div>
           <div class="k-drag">Stryg her ${icon('arrow')}</div>
         </div></div>
       </div></div>
-      ${primary('tear','Riv kvitteringen af')}
+      ${primary('tear','Riv bonen af')}
     </div>`;
+  }
+  function counter() {
+    const clerk = game.stage==='clerk';
+    const name = esc(game.names[game.rounds[game.index].helper]);
+    const who = `<strong class="k-helper">${name}</strong>`;
+    const question = game.question==='suggest'
+      ? `<p>${who}, her er et forslag</p><blockquote>“${esc(questionFor(game))}”</blockquote>`
+      : `<p>${who}, stil dit eget spørgsmål højt.</p>`;
+    const actions = clerk ? (game.question
+      ? `${question}<p>${buyer()}, svar uden at røbe missionen.</p>${primary('to-vote','Videre til afstemning')}`
+      : `<p>${who} er ekspedient. Stil ${buyer()} ét mistænksomt spørgsmål om købet.</p>
+        ${primary('suggest','Se et forslag')}
+        ${action('own-question','Jeg har et værre spørgsmål','','k-alternative')}`)
+      : `<p>${who}, tilføj én vare. ${buyer()} skal forsvare alle tre, når vi har stemt.</p>
+        ${primary('draw-extra','Træk en lortevare')}
+        ${action('write-extra','Skriv noget værre','','k-alternative')}
+        ${action('spoken-extra','Sig den højt','','k-alternative')}`;
+    return `<div class="k-sheet"><article class="k-paper k-slip k-desk">
+      ${slipTop()}${goods(publicSlip(game).items)}
+      ${heading(clerk?'Forklar det lort':'Kunden har selv medbragt …')}
+      ${actions}
+    </article></div>`;
   }
   // The vote template only receives the printed shopping list and unmarked options.
   function vote({items, options}) {
     return `<div class="k-sheet"><article class="k-paper k-slip">${slipTop()}${goods(items)}
       ${heading('Hvad var missionen?')}
-      <ol class="k-options">${options.map((text,i)=>`<li><b>${i+1}</b><span>${text}</span></li>`).join('')}</ol>
+      <ol class="k-options${options.some(t=>t.length>70)?' k-long':''}">${options.map((text,i)=>`<li><b>${i+1}</b><span>${esc(text)}</span></li>`).join('')}</ol>
       <p>Alle undtagen ${buyer()} stemmer samtidig.<br><strong>Vis 1, 2 eller 3 fingre, eller sig pas.</strong></p>
-    </article></div>${primary('reveal','Afslør missionen')}`;
+    </article></div>${primary('reveal','Afslør')}`;
   }
   function story() {
-    const r = game.rounds[game.index], mission = SCENARIOS[r.scenario].missions[r.answer];
+    const r = game.rounds[game.index], mission = missionFor(game);
     const number = r.order.indexOf(r.answer)+1;
     return `<div class="k-story">
-      <div class="k-mini">${buyer()}, forsvar dit køb!</div>
+      <div class="k-mini">${buyer()}, ${game.extra?'forklar alle tre varer!':'forsvar dit køb!'}</div>
       ${heading(`<span class="k-answer">${number}</span><span class="k-mission">${mission.text}</span>`)}
       <div class="k-sheet"><div class="k-paper">${goods(publicSlip(game).items)}
         <div class="k-counter">
@@ -234,7 +280,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
         <p>En god røverhistorie må gerne gå over tid.</p>
       </div></div>
       ${primary('mark','Giv point')}
-      ${action('inspire','Se to bud på et køb','sparkles','k-link')}
+      ${action('inspire',game.pack==='under'?'Lidt inspiration':'Se to bud på et køb','sparkles','k-link')}
     </div>`;
   }
   function scoring() {
@@ -264,6 +310,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
         ${primary('ready','Jeg er klar')}</div>`;
       case 'secret': return shopping();
       case 'sealed': return sealed();
+      case 'clerk': case 'extra': return counter();
       case 'vote': return vote(publicSlip(game));
       case 'story': return story();
       case 'score': return scoring();
@@ -298,11 +345,11 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     drag = null;
     const phase = game?.stage || 'setup';
     const skip = game && !['done','toast'].includes(phase);
-    app.innerHTML = `<div class="kiosk" data-stage="${phase}">${header()}
+    app.innerHTML = `<div class="kiosk" data-stage="${phase}" data-pack="${(game||draft).pack==='under'?'under':'base'}">${header()}
       ${volatile ? '<p class="k-warning">Lokal lagring er slået fra. Hold spillet åbent.</p>' : ''}
       <main class="${game?'k-turn':'k-start'}">
         ${game ? stage() : startPage()}
-        ${skip ? action('skip','Spring runden over','arrow','k-link k-skip') : ''}
+        ${skip ? `<footer class="k-escape">${action('back','Spilpakker','back','k-link')}${action('skip','Spring runden over','arrow','k-link k-skip')}</footer>` : ''}
       </main></div>`;
     if (game?.deadline) {
       tickId = setInterval(updateTimer,200);
@@ -327,17 +374,21 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     dialog.showModal();
   }
   function rules() {
-    const mood = MOODS[game?.level ?? draft.level];
+    const mood = MOODS[(game||draft).level ?? 'cozy'];
     const detail = mood ? `<b>${mood.label}.</b> ${mood.hint}` :
       `<b>Egen blanding</b> · ${describeMix(game?.mix ?? recipe())}.`;
-    modal('Spilleregler',`<p>${detail} Tryk på »Vælg selv« på startskærmen for at tilpasse antal og blanding. Ved genkamp fortsætter I med ubrugte scenarier på hvert niveau.</p>
+    const adult = (game||draft).pack==='under';
+    const intro = adult ? '<b>Under disken · 18+</b> Alt er opdigtet. I vælger selv, hvor grov historien bliver.' :
+      detail+' Brug »Vælg selv« til at blande niveauer og tilpasse antallet af runder.';
+    modal('Spilleregler',`<p>${intro} Ved genkamp fortsætter I med ubrugte kort.</p>
     <ol class="k-rules">
       <li>Giv telefonen til indkøberen. Kun indkøberen må se missionen og vælge to varer.</li>
       <li>Godkend købet og riv bonen af. Vend nu skærmen mod bordet.</li>
+      ${adult?'<li>Ekspedienten stiller ét spørgsmål. Svar uden at afsløre missionen. På kort med en ekstra vare får en anden i stedet lov at sætte en tredje ting på bonen.</li>':''}
       <li>Alle andre viser samtidig 1, 2 eller 3 fingre for deres bud. Man kan altid sige pas.</li>
       <li>Afslør missionen. Indkøberen forsvarer købet med sin bedste røverhistorie. Timeren er frivillig.</li>
       <li>Værten giver ét point for hvert rigtigt gæt. Gætter alle rigtigt, kan indkøberen udbringe en frivillig fællesskål.</li>
-    </ol><p>Øl, sodavand eller et løftet glas er lige godt. Det er altid okay at springe over.</p>
+    </ol><p>»Ny bon« giver samme indkøber et nyt kort uden point. »Spring runden over« giver turen videre. Øl, sodavand og et løftet glas er lige gode.</p>
     ${action('motion',hasMotion()?'Slå animationer fra':'Slå animationer til','sparkles','k-dismiss',`aria-pressed="${hasMotion()}"`)}
     ${game && game.stage!=='done' ? action('reset','Start et nyt spil','users','k-dismiss') : ''}`);
   }
@@ -352,7 +403,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     try {
       const names = draft.names.map(n=>n.trim()).filter(Boolean);
       const next = newGame(names,draft.mode,draft.timed,demo,draft.level,{
-        amount:draft.amount, mix:draft.level==='custom' ? recipe() : null
+        pack:draft.pack, variant:draft.variant, amount:draft.amount, mix:draft.level==='custom' ? recipe() : null
       });
       write(DRAFT,setup(names,draft.mode,draft.timed,draft.level,next));
       commit(next);
@@ -388,6 +439,24 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     switch (id) {
       case 'back': protect(); leave(); return;
       case 'rules': rules(); return;
+      case 'base': case 'adult':
+        draft.pack = id==='adult'?'under':'base';
+        if (draft.pack==='under' && draft.mode==='custom') draft.mode='six';
+        write(DRAFT,draft);draw(true);
+        app.querySelector('[data-action="'+id+'"]').focus({preventScroll:true});
+        return;
+      case 'write-extra':
+        modal('Skriv noget værre',`<label class="k-write">Hvad skal der stå på bonen?
+          <textarea id="k-extra-text" rows="3" spellcheck="false" autocomplete="off"></textarea></label>
+          ${primary('save-extra','Sæt på bonen')}`);
+        app.querySelector('#k-extra-text').focus();
+        return;
+      case 'save-extra': {
+        const field=app.querySelector('#k-extra-text');
+        value=field.value;
+        if (!value.trim()) {field.focus();toast('Skriv en vare, eller vælg »Sig den højt«.');return;}
+        break;
+      }
       case 'levels': chooseLevel(); return;
       case 'mix': openBlend();return;
       case 'level': {
@@ -433,8 +502,15 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
         return;
       case 'start': case 'demo': start(id==='demo');return;
       case 'inspire': {
-        const r = game.rounds[game.index], scene = SCENARIOS[r.scenario], m = scene.missions[r.answer];
-        modal('Sådan kunne det gå',m.pairs.map((pair,i)=>
+        const scene = currentScene(game), m = missionFor(game);
+        const added = game.extra?.text.trim().toLowerCase();
+        const pair = game.picked.includes(0) && game.picked.includes(1);
+        let line = '';
+        if (pair && m.id==='brudesuiten' && /^(et )?nummerapparat fra slagteren$/.test(added))
+          line='Bruden har otte ekskærester. Sidste gang stod de bare og råbte i entréen.';
+        if (pair && scene.items[0]==='strap-on' && /^(et )?vaterpas$/.test(added))
+          line='Jeg blandede mig ikke, da du ville have navneskilte på. Men hvem fanden har krævet, at den skal hænge i vater?';
+        modal('Sådan kunne det gå',(line?`<p>“${line}”</p>`:'')+m.pairs.map((pair,i)=>
           `<p><b>${pair.map(n=>scene.items[n]).join(' + ')}</b><br>“${m.examples[i]}”</p>`).join(''));
         return;
       }
@@ -461,7 +537,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     const previous = lastTap;
     if (previous && event.detail!==0 && now-previous.time < 380 &&
         Math.hypot(previous.x-event.clientX,previous.y-event.clientY)<25 &&
-        (previous.stage!==game?.stage || previous.id==='award' || previous.id==='skip-ok')) return;
+        (previous.stage!==game?.stage || ['award','skip-ok','new-slip'].includes(previous.id))) return;
     lastTap = {time:now,x:event.clientX,y:event.clientY,stage:game?.stage,id};
     act(id,value);
   }
@@ -478,6 +554,7 @@ export function createKiosk({app, storage, btn, icon, esc, toast, team, hasSound
     const input=event.target;
     if (input.hasAttribute('data-player')) draft.names[Number(input.dataset.player)] = input.value;
     if (input.name==='mode') {draft.mode = input.value;refreshSetup();}
+    if (input.name==='variant') {draft.variant=input.value;refreshSetup();}
     if (input.hasAttribute('data-player') && draft.mode==='each' && draft.level==='custom') refreshSetup();
     if (input.name==='timed') draft.timed = input.checked;
     app.querySelector('#k-error').hidden = true;

@@ -1,5 +1,6 @@
-const CACHE = 'leg-druk-v5-kiosk-306';
+const CACHE = 'leg-druk-v6-under-disken';
 const FILES = [
+  './src/kiosk/under-disken.js',
   './', './index.html', './src/app.js', './src/engine.js', './src/data.js', './src/styles.css',
   './public/favicon.svg', './public/manifest.webmanifest', './public/bon.webp',
   './src/kiosk/kiosk.css', './src/kiosk/ui.js', './src/kiosk/engine.js', './src/kiosk/scenarios.js', './src/kiosk/effects.js', './src/kiosk/mixer.js',

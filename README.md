@@ -24,6 +24,19 @@ node scripts/serve.mjs dist
 
 Værten indtaster 3–8 forskellige navne. En festtest har som standard seks runder. Med **Én tur til hver** får alle en tur som indkøber. Vælg **Start spillet** for at trække en hemmelig mission. Prøveknappen nedenunder giver en kendt første mission på et af de valgte niveauer.
 
+Vælg **Grundpakken** eller tryk aktivt på **Under disken · 18+**. Begge pakker tilbyder seks runder og én tur til hver. En genkamp beholder holdet og pakken, nulstiller point og fortsætter i bunken.
+
+### Under disken · 18+
+
+Der er 18 kort med 54 missioner, 48 ekstravarer og 75 spørgsmål, der passer til bestemte varepar. Øvrige køb får et åbent spørgsmål. Vælg begge korttyper eller en favorit til hele spillet.
+
+- **Forklar det lort** lader en anden spiller stille ét spørgsmål før afstemningen. Brug forslaget eller stil dit eget højt. Prøv kortet med sugekoppen og køb de første to varer for at høre om garantien.
+- **Kunden har selv medbragt …** kommer hver tredje runde ved blandet spil. En anden spiller trækker, skriver eller siger en ekstra vare. Svar og facit ligger fast. Vælg denne korttype alene og tryk **Prøv brudesuiten** for at spille eksemplet med håndjern, glidecreme og slagterens nummerapparat.
+
+Tryk **Ny bon** for et nyt kort til samme indkøber uden point. **Spring runden over** går videre til næste indkøber. Begge muligheder findes også i grundpakken. Et kasseret kort tæller som brugt i bunken. Den hemmelige skærm lukkes ved genindlæsning eller tab af fokus. Den offentlige bon kan genåbnes direkte under afstemningen.
+
+### Grundpakken
+
 Tryk på **Vælg selv** under **Antal runder**. I **Bland selv** kan du skrive tal direkte eller bruge plus og minus.
 
 - Ret det samlede antal for at fordele runderne på de valgte niveauer. Tryk på fluebenene for at vælge niveauerne og fordele runderne ligeligt.
@@ -34,17 +47,17 @@ En omgang kan have 1–306 runder med højst 102 pr. niveau. Under **Skift** kan
 
 | Missioner | Indhold | Scenarier |
 |---|---|---:|
-| Hyggelige | Skæve hverdagsuheld og søde påfund | 102 |
+| Hyggelige (standard) | Skæve hverdagsuheld og søde påfund | 102 |
 | Frække | Flirt, pinlige dates og frække hentydninger | 102 |
 | Grænseoverskridende | Sex, tabuer og grove røverhistorier | 102 |
-| Blandet (standard) | Alle tre niveauer, to runder af hver i en festtest | 306 |
+| Blandet | Alle tre niveauer, to runder af hver i en festtest | 306 |
 
 Niveauet gælder hele scenariet med seks varer, tre mulige missioner og to forsvar pr. mission. Alle 15 varekombinationer er tilladt. Ved **Spil igen med samme hold** beholder I antal og fordeling. Hvert niveau har sin egen bunke, som først blandes igen, når alle scenarier på niveauet er brugt. I kan også ændre fordelingen fra resultatskærmen og beholde navnene.
 
 Brug højttaleren til at slå kasselydene til eller fra. I **Spilleregler** kan I ændre appens indstilling for animationer. Spillet følger også enhedens indstilling for reduceret bevægelse.
 
 1. Ræk telefonen videre. Indkøberen trykker **Jeg er klar**, vælger to varer og godkender.
-2. Stryg hen over bonen eller tryk **Riv kvitteringen af**, og vis så skærmen til bordet. De andre viser samtidig 1, 2 eller 3 fingre.
+2. Stryg hen over bonen eller tryk **Riv bonen af**, og vis så skærmen til bordet. De andre viser samtidig 1, 2 eller 3 fingre.
 3. Afslør svaret og hør historien. Timeren er frivillig. Efter afsløringen kan I også læse to eksempler på køb.
 4. Værten markerer de rigtige gæt og godkender. Hvert rigtigt gæt giver ét point. Hvis alle gætter rigtigt, er en fællesskål valgfri. Alle kan sige pas.
 
@@ -55,7 +68,7 @@ Spillet skjuler facit i brugerfladen. Der er ingen adgangskode, og en person med
 ## Det kan appen
 
 - Seks spilmotorer: Lucky Spin med sekventielt hjulstop, to terninger, roulette, kort, 12 Mystery Boxes og Random, som vælger næste motor.
-- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med 306 scenarier og 918 missioner.
+- Fire kortpakker med 67 originale danske kort og det selvstændige spil Kvitteringen, tak! med 306 grundscenarier og 18 ekstra scenarier i Under disken.
 - 2–16 spillere, individuelle ture, 3/5/10/20 runder, fem intensitetsniveauer, pause og spring over.
 - Smart Random udtømmer den relevante pulje før gentagelser og balancerer kategorier pr. spiller, når motoren ikke vælger en kategori.
 - Action Board med drag-and-drop, tastaturvenlige flytteknapper, spillerfordeling, filtre, kortvisning og gennemført-status.
@@ -92,7 +105,7 @@ Designmaterialets fem koncepter er fortolket til én samlet app. Studio bygger i
 ## Struktur
 
 - `src/kiosk/` indeholder spillets regler, scenarier, visninger og typografi. Spilvælgeren genbruger den fælles pakkekomponent, og spillet bruger appens knapper, ikoner, lyd og bevægelsesindstillinger.
-- `tests/kiosk.test.mjs` tester spillereglerne. Kør begge testsæt med `node --test tests/engine.test.mjs tests/kiosk.test.mjs`.
+- Kør `npm test` for alle tre testsæt. Efter `npm run portable` kan browserprøverne køres med `node qa/play-party.cjs`, `node qa/under-disken.cjs` og `node qa/under-layout.cjs`. De kræver Playwright og en Chromium-browser.
 
 - `src/data.js` – spilpakker, kort, kategorier og motorer.
 - `src/engine.js` – spiltilstand, kortpulje, ture, lagring og importvalidering.

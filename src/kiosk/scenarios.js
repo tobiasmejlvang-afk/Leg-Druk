@@ -1,4 +1,5 @@
 // Scenernes indeks gemmes på enheden. Bevar rækkefølgen ved udvidelser.
+// Bevar hver missions id på kortet. Gemte spil bruger id’et som facit.
 // De to eksempler til hver mission følger vareparrenes rækkefølge.
 // Alle 15 kombinationer er tilladt. Første seks scener stammer fra den oprindelige pakke.
 export const SCENARIOS = [
@@ -8,6 +9,7 @@ export const SCENARIOS = [
     items: ["gaffatape", "makrel i tomat", "tyggegummi", "fyrfadslys", "en frysepose", "en engangsregnfrakke"],
     missions: [
       {
+        id: 0,
         text: "Red en første date",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -16,6 +18,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lap en utæt campingvogn",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -24,6 +27,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bliv venner med naboens kat",
         pairs: [[1,4],[0,5]],
         examples: [
@@ -39,6 +43,7 @@ export const SCENARIOS = [
     items: ["balloner", "en sprittusch", "en citronmåne", "sølvpapir", "lakridssnører", "papkrus"],
     missions: [
       {
+        id: 0,
         text: "Skaf en pokal til taberen",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -47,6 +52,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tryl en 50-årsgave frem",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -55,6 +61,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg en dobbeltgænger af far",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -70,6 +77,7 @@ export const SCENARIOS = [
     items: ["isterninger", "en lommelygte", "toiletruller", "flødeskum på dåse", "kakaopulver", "gulerødder"],
     missions: [
       {
+        id: 0,
         text: "Få det til at spøge på loftet",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -78,6 +86,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bevis, at julemanden var her",
         pairs: [[3,5],[2,4]],
         examples: [
@@ -86,6 +95,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg en snemand i juli",
         pairs: [[2,5],[0,3]],
         examples: [
@@ -101,6 +111,7 @@ export const SCENARIOS = [
     items: ["en avis", "solbriller", "hårgelé", "en pakke plaster", "sorte sokker", "en nakkepude"],
     missions: [
       {
+        id: 0,
         text: "Gem dig for din eks i bussen",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -109,6 +120,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vær Elvis til firmafesten",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -117,6 +129,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få en lur på banegården",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -132,6 +145,7 @@ export const SCENARIOS = [
     items: ["en grillpølse", "et glas syltede agurker", "spegepølse i skiver", "ketchup", "træspyd", "en dåse majs"],
     missions: [
       {
+        id: 0,
         text: "Lav en buket til slagteren",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -140,6 +154,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Start et band i pølsevognen",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -148,6 +163,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav sushi uden fisk og ris",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -163,6 +179,7 @@ export const SCENARIOS = [
     items: ["køkkenrulle", "danskvand", "en papirdug", "spillekort", "farveblyanter", "vingummibamser"],
     missions: [
       {
+        id: 0,
         text: "Skjul rødvin på den hvide dug",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -171,6 +188,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Opfind et spil til sommerhuset",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -179,6 +197,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en bordplan til 40 gæster",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -194,6 +213,7 @@ export const SCENARIOS = [
     items: ["sorte strømpebukser", "en tandbørste", "en croissant", "en stor sort kaffe", "en buket tulipaner", "en hårklemme"],
     missions: [
       {
+        id: 0,
         text: "Mød svigermor i gårsdagens tøj",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -202,6 +222,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør ét engangsknald til to",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -210,6 +231,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "List ud, før din date vågner",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -225,6 +247,7 @@ export const SCENARIOS = [
     items: ["AA-batterier", "en lommelygte", "et par tykke sokker", "skumfiduser", "gavepapir", "et gavemærke"],
     missions: [
       {
+        id: 0,
         text: "Genopliv jeres trofaste vibrator",
         pairs: [[0,1],[0,5]],
         examples: [
@@ -233,6 +256,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Dæmp brummen fra din kuffert",
         pairs: [[2,3],[1,2]],
         examples: [
@@ -241,6 +265,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Slør faconen på en sexshopgave",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -256,6 +281,7 @@ export const SCENARIOS = [
     items: ["et bilblad", "en køkkensvamp", "hvide stearinlys", "en rulle plaster", "ørepropper", "en æske chokolade"],
     missions: [
       {
+        id: 0,
         text: "Få sengen til at knirke mindre",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -264,6 +290,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sig undskyld for nattens sexlyde",
         pairs: [[4,5],[0,4]],
         examples: [
@@ -272,6 +299,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul bulen efter sengegavlen",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -287,6 +315,7 @@ export const SCENARIOS = [
     items: ["en mikrofiberklud", "en duftgran", "en isskraber", "to varme kakaoer", "en p-skive", "en pose popcorn"],
     missions: [
       {
+        id: 0,
         text: "Fjern sporene efter et bagsædeknald",
         pairs: [[0,1],[0,2]],
         examples: [
@@ -295,6 +324,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bortforklar bilens duggede ruder",
         pairs: [[3,5],[2,4]],
         examples: [
@@ -303,6 +333,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold en hed date på en rasteplads",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -318,6 +349,7 @@ export const SCENARIOS = [
     items: ["en banan", "to klementiner", "en fransk hotdog", "ketchup", "en pakke kondomer", "vingummiringe"],
     missions: [
       {
+        id: 0,
         text: "Send et stuerent pikbillede",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -326,6 +358,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Øv dig i at rulle et kondom på",
         pairs: [[0,4],[2,4]],
         examples: [
@@ -334,6 +367,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fri til din bolleven på tanken",
         pairs: [[0,5],[3,5]],
         examples: [
@@ -349,6 +383,7 @@ export const SCENARIOS = [
     items: ["en sprittusch", "en rulle malertape", "kuverter", "saltlakrids", "en ternet blok", "fryseposer"],
     missions: [
       {
+        id: 0,
         text: "Del jeres sexlegetøj efter bruddet",
         pairs: [[0,5],[2,4]],
         examples: [
@@ -357,6 +392,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Afmærk din halvdel af dobbeltsengen",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -365,6 +401,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få nøglen fra din eks uden at ses",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -380,6 +417,7 @@ export const SCENARIOS = [
     items: ["vaskepulver", "en chokolademuffin", "to cappuccinoer", "et krydsordsblad", "en kuglepen", "tøjklemmer"],
     missions: [
       {
+        id: 0,
         text: "Giv dit nummer på møntvaskeriet",
         pairs: [[4,5],[2,4]],
         examples: [
@@ -388,6 +426,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forlæng flirten med et ekstra skyl",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -396,6 +435,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find ejeren af de røde trusser",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -411,6 +451,7 @@ export const SCENARIOS = [
     items: ["selvklæbende etiketter", "en kuglepen", "plastkrus", "en lommelampe", "tandtråd", "mintpastiller"],
     missions: [
       {
+        id: 0,
         text: "Sortér nøglerne i swingerklubben",
         pairs: [[0,1],[1,2]],
         examples: [
@@ -419,6 +460,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Find dine bukser efter et orgie",
         pairs: [[0,3],[3,4]],
         examples: [
@@ -427,6 +469,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hils på tandlægen til swingerfest",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -442,6 +485,7 @@ export const SCENARIOS = [
     items: ["gummihandsker", "en karklud", "halspastiller", "en pakke plaster", "et boligblad", "en stor vaskesvamp"],
     missions: [
       {
+        id: 0,
         text: "Leg fræk læge efter lukketid",
         pairs: [[0,2],[2,3]],
         examples: [
@@ -450,6 +494,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil VVS’er i et frækt rollespil",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -458,6 +503,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv din kæreste en topløs bilvask",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -473,6 +519,7 @@ export const SCENARIOS = [
     items: ["hudfarvet plaster", "vådservietter", "en engangsskraber", "en halsedisse", "en lommekam", "en energidrik"],
     missions: [
       {
+        id: 0,
         text: "Skjul et sugemærke for chefen",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -481,6 +528,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul, at du sov på kontoret",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -489,6 +537,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fjern læbestift før morgenmødet",
         pairs: [[1,3],[1,4]],
         examples: [
@@ -504,6 +553,7 @@ export const SCENARIOS = [
     items: ["en dåse cola", "flæskesvær", "mundskyl", "mentoltyggegummi", "affaldsposer", "en luftfrisker"],
     missions: [
       {
+        id: 0,
         text: "Bortforklar en prut midt i akten",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -512,6 +562,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul din natlige tur på kebabbar",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -520,6 +571,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Red kysset efter hvidløgsbrødet",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -535,6 +587,7 @@ export const SCENARIOS = [
     items: ["chokoladesovs", "flødeskum på dåse", "et bæger vaniljeis", "små træskeer", "kaffefiltre", "en flaske vand"],
     missions: [
       {
+        id: 0,
         text: "Servér dig selv som dessert",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -543,6 +596,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar chokolade på hotelpuden",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -551,6 +605,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få flødeskummet ud af navlen",
         pairs: [[4,5],[2,3]],
         examples: [
@@ -566,6 +621,7 @@ export const SCENARIOS = [
     items: ["en regnponcho", "en badebold", "en stor kop kaffe", "uldsokker", "kildevand", "papirlommetørklæder"],
     missions: [
       {
+        id: 0,
         text: "Kom fra nøgenbad til natbus",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -574,6 +630,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Varm din flirt op efter vinterbadet",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -582,6 +639,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få sandet ud af røvsprækken",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -597,6 +655,7 @@ export const SCENARIOS = [
     items: ["en sort tusch", "et hvidt kort", "en rulle tape", "papirservietter", "rød læbestift", "et dameblad"],
     missions: [
       {
+        id: 0,
         text: "Slet eksen fra bryllupstalen",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -605,6 +664,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Undgå svigermor som borddame",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -613,6 +673,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send gommen et frækt telegram",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -628,6 +689,7 @@ export const SCENARIOS = [
     items: ["et glas karrysild", "røde servietter", "pebernødder", "gavepapir", "en juleøl", "smuttede mandler"],
     missions: [
       {
+        id: 0,
         text: "Dæk over kysset med chefen",
         pairs: [[1,4],[0,1]],
         examples: [
@@ -636,6 +698,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Snyd dig til mandelgaven",
         pairs: [[2,5],[1,5]],
         examples: [
@@ -644,6 +707,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Smut tidligt med en kollega",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -659,6 +723,7 @@ export const SCENARIOS = [
     items: ["en ternet blok", "en kuglepen", "saltstænger", "en muffin", "vingummiringe", "en pose peanuts"],
     missions: [
       {
+        id: 0,
         text: "Forklar bilaget fra stripklubben",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -667,6 +732,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bluf dig gennem budgetmødet",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -675,6 +741,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bed om mere i løn uden et ord",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -690,6 +757,7 @@ export const SCENARIOS = [
     items: ["en æske vaskepulver", "en bærepose", "et par sorte sokker", "malertape", "gule huskesedler", "en chokoladebar"],
     missions: [
       {
+        id: 0,
         text: "Skjul din string i fællesvasken",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -698,6 +766,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Flirt med naboen via tørresnoren",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -706,6 +775,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Snup opgangens bedste vasketid",
         pairs: [[4,5],[0,1]],
         examples: [
@@ -721,6 +791,7 @@ export const SCENARIOS = [
     items: ["mørke solbriller", "salmiakbolsjer", "lommetørklæder", "chilinødder", "en buket roser", "en æske fyldte chokolader"],
     missions: [
       {
+        id: 0,
         text: "Fæld en tåre under fars tale",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -729,6 +800,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Slip for den date, mor har fikset",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -737,6 +809,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bliv mosters yndlingsarving",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -752,6 +825,7 @@ export const SCENARIOS = [
     items: ["en pakke kondomer", "en flaske danskvand", "tre bananer", "sugerør", "vingummibamser", "en sovemaske"],
     missions: [
       {
+        id: 0,
         text: "Lav en fræk polterabendquiz",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -760,6 +834,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg bryllupsnatten i miniature",
         pairs: [[3,4],[0,4]],
         examples: [
@@ -768,6 +843,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Arrangér en billig striptease",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -783,6 +859,7 @@ export const SCENARIOS = [
     items: ["et ugeblad", "en sprittusch", "vingummimænd", "en foliebakke", "fyrfadslys", "en flaske boblevand"],
     missions: [
       {
+        id: 0,
         text: "Få flertal for nøgenbadning i gården",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -791,6 +868,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør årsmødet til en date",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -799,6 +877,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afbryd formandens enetale",
         pairs: [[3,5],[1,4]],
         examples: [
@@ -814,6 +893,7 @@ export const SCENARIOS = [
     items: ["en æske tændstikker", "kaffebønner", "en rulle halsbolsjer", "en kuglepen", "et skrabelod", "pastaskruer"],
     missions: [
       {
+        id: 0,
         text: "Red dig efter et falsk banko",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -822,6 +902,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Scor ham, der råber tallene op",
         pairs: [[3,4],[1,2]],
         examples: [
@@ -830,6 +911,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skaf brikker til tre bankoplader",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -845,6 +927,7 @@ export const SCENARIOS = [
     items: ["en pose chips", "en flaske cola", "en pose ris", "papkrus", "en citron", "honningpastiller"],
     missions: [
       {
+        id: 0,
         text: "Lav torden til kirkekorets koncert",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -853,6 +936,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør koret klar til en sømandsvise",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -861,6 +945,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Snup soloen fra førstesopranen",
         pairs: [[4,5],[1,5]],
         examples: [
@@ -876,6 +961,7 @@ export const SCENARIOS = [
     items: ["en sportsdrik", "sportstape", "en engangsskraber", "barberskum", "et par lange strømper", "et lille dannebrogsflag"],
     missions: [
       {
+        id: 0,
         text: "Spil skadet før straffesparket",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -884,6 +970,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vind prisen for holdets bedste ben",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -892,6 +979,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold sejrsfest efter et nederlag",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -907,6 +995,7 @@ export const SCENARIOS = [
     items: ["et bilblad", "et dufttræ", "pilotbriller", "en lommekam", "hårvoks", "en bilnøglering"],
     missions: [
       {
+        id: 0,
         text: "Spil rig til 25-årstræffet",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -915,6 +1004,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul månen på gruppebilledet",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -923,6 +1013,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Genskab dit look fra gymnasiet",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -938,6 +1029,7 @@ export const SCENARIOS = [
     items: ["en tandbørste", "to croissanter", "appelsinjuice", "en søndagsavis", "vådservietter", "en liter mælk"],
     missions: [
       {
+        id: 0,
         text: "Få din nattegæst ud i al hemmelighed",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -946,6 +1038,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få nattens flirt til at flytte ind",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -954,6 +1047,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forklar din hjemkomst klokken ni",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -969,6 +1063,7 @@ export const SCENARIOS = [
     items: ["to franske hotdogbrød", "ristede løg", "remoulade", "en dåse baked beans", "en pose flæskesvær", "stærk sennep"],
     missions: [
       {
+        id: 0,
         text: "Red grillfestens eneste veganer",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -977,6 +1072,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et frækt fad til vejfesten",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -985,6 +1081,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul de forkullede grillpølser",
         pairs: [[1,4],[0,2]],
         examples: [
@@ -1000,6 +1097,7 @@ export const SCENARIOS = [
     items: ["gule gummihandsker", "en cykellygte", "en sprittusch", "tøjklemmer", "sorte affaldssække", "stanniol"],
     missions: [
       {
+        id: 0,
         text: "Find dit telt efter sidste koncert",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1008,6 +1106,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul teltsex for nabolejren",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -1016,6 +1115,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en natklub i festivallejren",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -1031,6 +1131,7 @@ export const SCENARIOS = [
     items: ["en bøllehat", "et ugeblad", "en bakke jordbær", "solcreme", "et badehåndklæde", "en køletaske"],
     missions: [
       {
+        id: 0,
         text: "Skjul en rejsning på nudiststranden",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -1039,6 +1140,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en fræk strandkalender",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -1047,6 +1149,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få Blokhus til at ligne Bali",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -1062,6 +1165,7 @@ export const SCENARIOS = [
     items: ["en æggesandwich", "et marcipanbrød", "en appelsin", "en pose chips", "lynlåsposer", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Skjul en prut i stillezonen",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -1070,6 +1174,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spis lydløst i lyntoget",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -1078,6 +1183,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Flirt uden et ord i stillezonen",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -1093,6 +1199,7 @@ export const SCENARIOS = [
     items: ["ferskenringe", "en citronvand", "et postkort", "en kuglepen", "salte sild", "en lakridspibe"],
     missions: [
       {
+        id: 0,
         text: "Hold bryllup på færgen",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1101,6 +1208,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Invitér din flirt med i kahytten",
         pairs: [[2,5],[0,3]],
         examples: [
@@ -1109,6 +1217,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Begrav et forlist forhold til søs",
         pairs: [[1,4],[2,4]],
         examples: [
@@ -1124,6 +1233,7 @@ export const SCENARIOS = [
     items: ["hårelastikker", "vingummitænder", "en lommekam", "solbriller", "mintpastiller", "vådservietter"],
     missions: [
       {
+        id: 0,
         text: "Vind dagens vildeste rutsjebanefoto",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -1132,6 +1242,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bliv kysseklar efter karrusellen",
         pairs: [[4,5],[2,3]],
         examples: [
@@ -1140,6 +1251,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Spil vampyr i Sommerland",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -1155,6 +1267,7 @@ export const SCENARIOS = [
     items: ["et ugeblad", "en toiletrulle", "pakketape", "en tyk tusch", "et dufttræ", "mintchokolade"],
     missions: [
       {
+        id: 0,
         text: "Vis, at et wc uden lås er optaget",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -1163,6 +1276,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv havnens lokum fem stjerner",
         pairs: [[1,4],[0,5]],
         examples: [
@@ -1171,6 +1285,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Læg op til en date i toiletkøen",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -1186,6 +1301,7 @@ export const SCENARIOS = [
     items: ["en fransk hotdog", "kaffe med låg", "en papirpose", "en kuglepen", "en powerbank", "et ladekabel"],
     missions: [
       {
+        id: 0,
         text: "Find festen med en død mobil",
         pairs: [[4,5],[2,3]],
         examples: [
@@ -1194,6 +1310,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Mød din blinddate i taxakøen",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -1202,6 +1319,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold dig vågen i taxaen til Køge",
         pairs: [[0,1],[1,4]],
         examples: [
@@ -1217,6 +1335,7 @@ export const SCENARIOS = [
     items: ["en hårbørste", "skumfiduser", "rød læbestift", "en regnponcho", "hårspray", "saltede peanuts"],
     missions: [
       {
+        id: 0,
         text: "Få hele bodegaen til at synge med",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -1225,6 +1344,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Posér til dit første dansktopcover",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -1233,6 +1353,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Dans striptease til krobal",
         pairs: [[1,3],[0,3]],
         examples: [
@@ -1248,6 +1369,7 @@ export const SCENARIOS = [
     items: ["et net brænde", "sejlgarn", "mariekiks", "skumfiduser", "en plade mørk chokolade", "grillspyd"],
     missions: [
       {
+        id: 0,
         text: "Byg et shelter til en mus",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1256,6 +1378,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed om et kys ved lejrbålet",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -1264,6 +1387,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en sexet dessert i et shelter",
         pairs: [[3,5],[2,4]],
         examples: [
@@ -1279,6 +1403,7 @@ export const SCENARIOS = [
     items: ["varm kakao", "et par uldsokker", "en appelsin", "pebermyntete", "to kanelsnegle", "et stort håndklæde"],
     missions: [
       {
+        id: 0,
         text: "Vind prisen for saunaens bedste røv",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -1287,6 +1412,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Opfind en ny duft til saunagus",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -1295,6 +1421,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold en billig date på badebroen",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -1310,6 +1437,7 @@ export const SCENARIOS = [
     items: ["en pakke plastre", "en sort tusch", "en rød læbestift", "et postkort", "en æske kondomer", "et rødt tørklæde"],
     missions: [
       {
+        id: 0,
         text: "Forklæd dig som en rockstjerne",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1318,6 +1446,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv dit engangsknald en souvenir",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -1326,6 +1455,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Husk dit garderobenummer i byen",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -1341,6 +1471,7 @@ export const SCENARIOS = [
     items: ["to nakkepuder", "et fleecetæppe", "to tandbørster", "en pose müslibarer", "en plastikdug", "to kopper kaffe"],
     missions: [
       {
+        id: 0,
         text: "Snup en lur på en tysk rasteplads",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1349,6 +1480,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Servér brunch i bagagerummet",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -1357,6 +1489,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør klar til et knald i bilen",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -1372,6 +1505,7 @@ export const SCENARIOS = [
     items: ["ketchup", "en hvid papirdug", "to papkrus", "en pose popcorn", "en rød sodavand", "en bakke fritter"],
     missions: [
       {
+        id: 0,
         text: "Lav et spiseligt Dannebrog",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -1380,6 +1514,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Pisk stemningen op på tribunen",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -1388,6 +1523,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Trøst en svensk fan efter 0-5",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -1403,6 +1539,7 @@ export const SCENARIOS = [
     items: ["en grapefrugt", "en gummihandske", "en dåse ferskner", "en grydeske", "en pose chips", "en tube remoulade"],
     missions: [
       {
+        id: 0,
         text: "Dub en pornofilm i dit køkken",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1411,6 +1548,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indspil et mord til en krimi",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -1419,6 +1557,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv en tegnefilmsprut mere bund",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -1434,6 +1573,7 @@ export const SCENARIOS = [
     items: ["en måtte til bilen", "en buket roser", "et dameblad", "en rulle pakketape", "en flaske hvidvin", "et duftlys"],
     missions: [
       {
+        id: 0,
         text: "Skjul hullet efter en stripperstang",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1442,6 +1582,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sælg din sexkælder som wellnessrum",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -1450,6 +1591,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør klar til en nøgen fremvisning",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -1465,6 +1607,7 @@ export const SCENARIOS = [
     items: ["selvbruner", "køkkensvamp", "en dåse tun", "et målebånd", "babyolie", "en proteinbar"],
     missions: [
       {
+        id: 0,
         text: "Mal en sixpack til nøgenkalenderen",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -1473,6 +1616,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Snyd dig til et før- og efterbillede",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -1481,6 +1625,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sælg et mirakelmiddel til skaldede",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -1496,6 +1641,7 @@ export const SCENARIOS = [
     items: ["to pitabrød", "en tube mayonnaise", "en chili", "et glas asparges", "en bakke karse", "røde cocktailpølser"],
     missions: [
       {
+        id: 0,
         text: "Servér en pølse i negligé",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -1504,6 +1650,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Servér mandehørm på et fad",
         pairs: [[0,5],[2,4]],
         examples: [
@@ -1512,6 +1659,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Pift salt og peber op til en sexfest",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -1527,6 +1675,7 @@ export const SCENARIOS = [
     items: ["en tændstikæske", "et bundt dild", "en kiks med chokolade", "en miniromkugle", "en pakke tandstikkere", "en serviet"],
     missions: [
       {
+        id: 0,
         text: "Hold statsbegravelse for en reje",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1535,6 +1684,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg verdens mindste stripklub",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -1543,6 +1693,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en miniature af din eks",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -1558,6 +1709,7 @@ export const SCENARIOS = [
     items: ["rød neglelak", "et par nylonstrømper", "en citron", "en rulle gavebånd", "groft havsalt", "et engangskamera"],
     missions: [
       {
+        id: 0,
         text: "Sælg dit første fodfoto",
         pairs: [[0,5],[1,3]],
         examples: [
@@ -1566,6 +1718,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør opvaskebaljen til et fodspa",
         pairs: [[2,4],[1,4]],
         examples: [
@@ -1574,6 +1727,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fri til en med en tåfetich",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -1589,6 +1743,7 @@ export const SCENARIOS = [
     items: ["et ugeblad", "to dåser energidrik", "en citronmåne", "et sæt skosnørebånd", "en pakke røde sugerør", "en pose pebernødder"],
     missions: [
       {
+        id: 0,
         text: "Opfind en religion før frokost",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -1597,6 +1752,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Uddriv en dæmon af din støvsuger",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -1605,6 +1761,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kron dig selv som konge af kollegiet",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -1620,6 +1777,7 @@ export const SCENARIOS = [
     items: ["tørshampoo", "en øjenbrynsblyant", "et sæt hårelastikker", "en pakke vat", "en lommekam", "en rulle husholdningsfilm"],
     missions: [
       {
+        id: 0,
         text: "Giv din kønsbehåring en sideskilning",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -1628,6 +1786,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tag hævn over en dårlig permanent",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -1636,6 +1795,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få brysthår nok til en pornofilm",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -1651,6 +1811,7 @@ export const SCENARIOS = [
     items: ["en fløjte", "en dåse flødeskum", "et billigt armbåndsur", "en pose popcorn", "et kladdehæfte", "sportstape"],
     missions: [
       {
+        id: 0,
         text: "Hold DM i falske orgasmer",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -1659,6 +1820,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør sovekammeret klar til VAR",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -1667,6 +1829,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Træn op til en fræk spisekonkurrence",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -1682,6 +1845,7 @@ export const SCENARIOS = [
     items: ["en karklud", "en flaske vinduesrens", "en sort affaldssæk", "et termometer", "en pakke smør", "en avis med boligannoncer"],
     missions: [
       {
+        id: 0,
         text: "Fjern to balletryk fra et vindue",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1690,6 +1854,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Udstil din røv som moderne kunst",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -1698,6 +1863,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få din udlejer til at tænde for varmen",
         pairs: [[3,4],[1,3]],
         examples: [
@@ -1713,6 +1879,7 @@ export const SCENARIOS = [
     items: ["en liter letmælk", "kanel", "en dåse ananas", "en halv liter kaffe", "en lakridspibe", "et par engangshandsker"],
     missions: [
       {
+        id: 0,
         text: "Åbn en topløs kaffebar hjemme",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -1721,6 +1888,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Optag en erotisk vejrudsigt",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -1729,6 +1897,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skab en parfume til en fræk pirat",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -1744,6 +1913,7 @@ export const SCENARIOS = [
     items: ["tøjklemmer", "husholdningssnor", "bacon i skiver", "en fiskefrikadelle", "en lille spand", "elastikker"],
     missions: [
       {
+        id: 0,
         text: "Fang en krabbe på molen",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1752,6 +1922,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Åbn en café for havnens krabber",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -1760,6 +1931,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få en krabbe til at posere",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -1775,6 +1947,7 @@ export const SCENARIOS = [
     items: ["rødt gavebånd", "en sadelovertrækker", "reflekstape", "en cykellygte", "et postkort", "tøjklemmer"],
     missions: [
       {
+        id: 0,
         text: "Find din cykel på Nørreport",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1783,6 +1956,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Pynt fars cykel til fødselsdag",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -1791,6 +1965,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en brevkasse i cykelkurven",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -1806,6 +1981,7 @@ export const SCENARIOS = [
     items: ["en papirpose", "sejlgarn", "papirsugerør", "malertape", "en let bærepose", "en avis"],
     missions: [
       {
+        id: 0,
         text: "Send en hjemmelavet drage til vejrs",
         pairs: [[1,4],[2,5]],
         examples: [
@@ -1814,6 +1990,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Se hvor vinden kommer fra",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -1822,6 +1999,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv dragen en hale på to meter",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -1837,6 +2015,7 @@ export const SCENARIOS = [
     items: ["en notesblok", "en blyant", "en lille lup", "madpapir", "farvekridt", "en frysepose"],
     missions: [
       {
+        id: 0,
         text: "Find rådyrets vej gennem skoven",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -1845,6 +2024,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tag et træ med hjem på papir",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -1853,6 +2033,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Tegn en rute til skovens trold",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -1868,6 +2049,7 @@ export const SCENARIOS = [
     items: ["små klistermærker", "en kuglepen", "en madkasse", "papkrus", "en pose makroner", "en blok papir"],
     missions: [
       {
+        id: 0,
         text: "Åbn en loppebod på torvet",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1876,6 +2058,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Opfind en møntfod til markedet",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -1884,6 +2067,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skab kø ved mosters loppebod",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -1899,6 +2083,7 @@ export const SCENARIOS = [
     items: ["en kraftig affaldssæk", "en avis", "en tom papkasse", "sejlgarn", "små dannebrogsflag", "flormelis"],
     missions: [
       {
+        id: 0,
         text: "Byg en kælk inden tøvejr",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1907,6 +2092,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en målstreg på kælkebakken",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -1915,6 +2101,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg en skihytte til en nisse",
         pairs: [[2,5],[1,4]],
         examples: [
@@ -1930,6 +2117,7 @@ export const SCENARIOS = [
     items: ["vabelplastre", "rene sokker", "en pose rosiner", "en banan", "en sprittusch", "en müslibar"],
     missions: [
       {
+        id: 0,
         text: "Få din vandremakker i mål",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -1938,6 +2126,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tæl kilometerne på Hærvejen",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -1946,6 +2135,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Uddel en pris for turens bedste ben",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -1961,6 +2151,7 @@ export const SCENARIOS = [
     items: ["en strandspand", "en plastikske", "en pakke papkrus", "to ispinde", "sugerør", "en pose vingummibamser"],
     missions: [
       {
+        id: 0,
         text: "Byg et slot i vandkanten",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -1969,6 +2160,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Åbn en færgerute i voldgraven",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -1977,6 +2169,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Flyt kongen før højvande",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -1992,6 +2185,7 @@ export const SCENARIOS = [
     items: ["franskbrød", "jordbærmarmelade", "ost i skiver", "blåbær", "en banan", "et æg"],
     missions: [
       {
+        id: 0,
         text: "Giv morgenmaden overskæg",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -2000,6 +2194,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg Rundetårn til søndagsbrunch",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -2008,6 +2203,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Servér et ur på en tallerken",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -2023,6 +2219,7 @@ export const SCENARIOS = [
     items: ["to par sokker", "tøjklemmer", "hårelastikker", "en vaskepose", "et ark klistermærker", "en tusch"],
     missions: [
       {
+        id: 0,
         text: "Red sokkerne fra at blive væk",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -2031,6 +2228,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Start en eftersøgning i bryggerset",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -2039,6 +2237,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en sokkedukke med rottehaler",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -2054,6 +2253,7 @@ export const SCENARIOS = [
     items: ["en pose popcorn", "bagepapir", "tøjklemmer", "en lommelygte", "chokoladeknapper", "papkrus"],
     missions: [
       {
+        id: 0,
         text: "Hold filmpremiere i stuen",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -2062,6 +2262,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav skyggespil over sofaen",
         pairs: [[1,3],[2,5]],
         examples: [
@@ -2070,6 +2271,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sælg bland selv-slik i entréen",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -2085,6 +2287,7 @@ export const SCENARIOS = [
     items: ["en flaske vand", "bomuldssnor", "en karton mælk", "papirsugerør", "to ispinde", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Vand stueplanten i ferien",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -2093,6 +2296,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv vindueskarmen navneskilte",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -2101,6 +2305,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Støt en forvokset potteplante",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -2116,6 +2321,7 @@ export const SCENARIOS = [
     items: ["en rulle færdig dej", "kanelsukker", "rosiner", "mandler", "flormelis", "en citron"],
     missions: [
       {
+        id: 0,
         text: "Bag et kuld snegle med øjne",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -2124,6 +2330,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få køkkenet til at dufte af jul",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -2132,6 +2339,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skriv en hilsen på bradepanden",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -2147,6 +2355,7 @@ export const SCENARIOS = [
     items: ["en stak aviser", "pakketape", "kaffefiltre", "en sprittusch", "en dåse småkager", "papkrus"],
     missions: [
       {
+        id: 0,
         text: "Få farmors stel helt frem",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -2155,6 +2364,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Mærk den vigtigste flyttekasse",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -2163,6 +2373,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Beløn de sidste flyttefolk",
         pairs: [[4,5],[3,4]],
         examples: [
@@ -2178,6 +2389,7 @@ export const SCENARIOS = [
     items: ["stanniol", "en lommelygte", "papkrus", "små skumfiduser", "en køkkenrulle", "chokoladelinser"],
     missions: [
       {
+        id: 0,
         text: "Forvandl sofaen til et rumskib",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -2186,6 +2398,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis månen over spisebordet",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -2194,6 +2407,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en besked til rumvæsnerne",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -2209,6 +2423,7 @@ export const SCENARIOS = [
     items: ["madpapir", "en farveblyant", "små tomater", "knækbrød", "osteskiver", "en agurk"],
     missions: [
       {
+        id: 0,
         text: "Få madpakken til at smile",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -2217,6 +2432,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg et højhus til frokost",
         pairs: [[3,4],[2,4]],
         examples: [
@@ -2225,6 +2441,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et danmarkskort til frokost",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -2240,6 +2457,7 @@ export const SCENARIOS = [
     items: ["en tom kagedåse", "gavebånd", "en sort tusch", "paptallerkener", "lakridssnører", "en pose karameller"],
     missions: [
       {
+        id: 0,
         text: "Skaf en tønde til fastelavn",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -2248,6 +2466,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få katten på fastelavnsriset",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -2256,6 +2475,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kron årets kattekonge",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -2271,6 +2491,7 @@ export const SCENARIOS = [
     items: ["sølvpapir", "en rulle sejlgarn", "hvide kaffefiltre", "en blå kuglepen", "rundstykker", "en pakke smør"],
     missions: [
       {
+        id: 0,
         text: "Red æresporten til sølvbrylluppet",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -2279,6 +2500,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få sølvbrudeparret ud af huset",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -2287,6 +2509,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skriv en morgensang i en fart",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -2302,6 +2525,7 @@ export const SCENARIOS = [
     items: ["farvede servietter", "en rulle stanniol", "papkrus", "træpinde", "en tyk tusch", "en pose chokoladelinser"],
     missions: [
       {
+        id: 0,
         text: "Del tolv point ud i Grand Prix",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -2310,6 +2534,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg en scene til vindersangen",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -2318,6 +2543,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav viftende flag til finalen",
         pairs: [[3,4],[0,1]],
         examples: [
@@ -2333,6 +2559,7 @@ export const SCENARIOS = [
     items: ["en rulle serpentiner", "en pakke små lys", "en citronmåne", "vingummiorme", "en brunsviger", "flag på pinde"],
     missions: [
       {
+        id: 0,
         text: "Pynt kagen til en lystfisker",
         pairs: [[3,5],[0,2]],
         examples: [
@@ -2341,6 +2568,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få hele selskabet til at tælle år",
         pairs: [[1,4],[0,5]],
         examples: [
@@ -2349,6 +2577,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv fødselaren et sødt portræt",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -2364,6 +2593,7 @@ export const SCENARIOS = [
     items: ["en rulle gavepapir", "en saks", "papkrus", "et lille vækkeur", "en pose mandler", "kransekagestænger"],
     missions: [
       {
+        id: 0,
         text: "Få nytårsklokken til at slå tolv",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -2372,6 +2602,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et festligt drys til midnat",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -2380,6 +2611,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Opfind en nedtælling til nytår",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -2395,6 +2627,7 @@ export const SCENARIOS = [
     items: ["en flaske hyldeblomstsaft", "en bakke hindbær", "en pose isterninger", "en citron", "papirsugerør", "muffinforme"],
     missions: [
       {
+        id: 0,
         text: "Åbn en saftebod til vejfesten",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -2403,6 +2636,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv sommerdrikken en parasol",
         pairs: [[4,5],[3,4]],
         examples: [
@@ -2411,6 +2645,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sæt små isbjerge i saftskålen",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -2426,6 +2661,7 @@ export const SCENARIOS = [
     items: ["røde servietter", "appelsinsodavand", "en lyskæde på batteri", "en pose saltstænger", "en pakke papirposer", "gule balloner"],
     missions: [
       {
+        id: 0,
         text: "Hold sankthans uden et bål",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -2434,6 +2670,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tryl en solnedgang frem i regnvejr",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -2442,6 +2679,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Del midsommerkurve ud til naboerne",
         pairs: [[1,4],[0,4]],
         examples: [
@@ -2457,6 +2695,7 @@ export const SCENARIOS = [
     items: ["gule huskesedler", "en æske tebreve", "en pakke kiks", "en kuglepen", "en rulle gavebånd", "en æske fyldte chokolader"],
     missions: [
       {
+        id: 0,
         text: "Tag afsked med kontorets tekonge",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -2465,6 +2704,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Saml kollegernes bedste råd",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -2473,6 +2713,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Uddel medaljer for tro tjeneste",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -2488,6 +2729,7 @@ export const SCENARIOS = [
     items: ["to tebirkes", "en pose morgenboller", "en lille bakke smør", "jordbærsyltetøj", "et postkort", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Invitér din nabo på morgenmad",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -2496,6 +2738,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv jeres navne på morgenbrødet",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -2504,6 +2747,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sig det med et spiseligt hjerte",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -2519,6 +2763,7 @@ export const SCENARIOS = [
     items: ["en paraply", "en rulle vingummier", "en engangsregnfrakke", "en lokalavis", "to kopper kakao", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Følg dit crush hjem i regnen",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -2527,6 +2772,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få regnvejret til at vare længere",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -2535,6 +2781,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Aftal at ses i tørvejr",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -2550,6 +2797,7 @@ export const SCENARIOS = [
     items: ["et lykønskningskort", "en blå kuglepen", "en pose lakridsæg", "en lille saks", "hvide kaffefiltre", "en pose chokoladeknapper"],
     missions: [
       {
+        id: 0,
         text: "Send et kærligt gækkebrev",
         pairs: [[3,4],[0,1]],
         examples: [
@@ -2558,6 +2806,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv din hemmelige ven et spor",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -2566,6 +2815,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Betal din gækkebrevsgæld",
         pairs: [[2,4],[0,2]],
         examples: [
@@ -2581,6 +2831,7 @@ export const SCENARIOS = [
     items: ["to vaffelis", "en pakke servietter", "en bakke jordbær", "en lille ske", "chokoladesauce", "et bæger vaniljeis"],
     missions: [
       {
+        id: 0,
         text: "Del den sidste is med dit crush",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -2589,6 +2840,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tegn en hilsen til din sommerflirt",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -2597,6 +2849,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Opfind jeres helt egen isdessert",
         pairs: [[0,2],[2,3]],
         examples: [
@@ -2612,6 +2865,7 @@ export const SCENARIOS = [
     items: ["en lille blok papir", "en kuglepen", "en pakke tyggegummi", "et rødt bånd", "en pakke papirlommetørklæder", "en rose"],
     missions: [
       {
+        id: 0,
         text: "Byd din gamle flamme op til dans",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -2620,6 +2874,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Husk trinene til den første vals",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -2628,6 +2883,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem et minde om jeres første dans",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -2643,6 +2899,7 @@ export const SCENARIOS = [
     items: ["en pose popcorn", "en æske chokolader", "et postkort", "en rulle små klistermærker", "to sodavand", "en tusch"],
     missions: [
       {
+        id: 0,
         text: "Invitér til en gammel dansk film",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -2651,6 +2908,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Reservér to pladser i sofaen",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -2659,6 +2917,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv filmen to hjerter ud af seks",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -2674,6 +2933,7 @@ export const SCENARIOS = [
     items: ["et rør chips", "en lommelygte", "en lille notesbog", "en rød slikpose", "et tæppe", "en pose stjernemix"],
     missions: [
       {
+        id: 0,
         text: "Vis din date Karlsvognen",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -2682,6 +2942,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Find bænken til jeres stjernestund",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -2690,6 +2951,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Opfind et stjernebillede sammen",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -2705,6 +2967,7 @@ export const SCENARIOS = [
     items: ["en buket tulipaner", "en rulle gavebånd", "et engangskamera", "to hindbærsnitter", "et postkort", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Genskab jeres første møde",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -2713,6 +2976,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tæl årene siden første kys",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -2721,6 +2985,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem en hilsen til næste årsdag",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -2736,6 +3001,7 @@ export const SCENARIOS = [
     items: ["en ostemad", "en rød snor", "to papkrus", "en sort tusch", "en pose rosiner", "en lille lommelygte"],
     missions: [
       {
+        id: 0,
         text: "Åbn et museum for gamle madpakker",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -2744,6 +3010,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en skoleklasse gennem museet",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -2752,6 +3019,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skab illusionen af et dinosauræg",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -2767,6 +3035,7 @@ export const SCENARIOS = [
     items: ["en rulle bogpapir", "en blyant", "en pose skumbananer", "et målebånd", "en pakke gule sedler", "en lille juice"],
     missions: [
       {
+        id: 0,
         text: "Skjul din bøde på biblioteket",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -2775,6 +3044,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg en bogstøtte til krimihylden",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -2783,6 +3053,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find den længste bogorm i byen",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -2798,6 +3069,7 @@ export const SCENARIOS = [
     items: ["en agurk", "en pose solsikkekerner", "en vandforstøver", "en bonrulle", "en rød kuglepen", "en bakke karse"],
     missions: [
       {
+        id: 0,
         text: "Før regnskab for kolonihaven",
         pairs: [[3,4],[0,5]],
         examples: [
@@ -2806,6 +3078,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Åbn et kurbad for dine radiser",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -2814,6 +3087,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vind havens mindste græsplæne",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -2829,6 +3103,7 @@ export const SCENARIOS = [
     items: ["et dameblad", "en hvid papirpose", "to slikkepinde", "en rulle tape", "en pose blandet slik", "en kuglepen med fire farver"],
     missions: [
       {
+        id: 0,
         text: "Hold bogklub uden at have læst",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -2837,6 +3112,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Genopfør romanens store kys",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -2845,6 +3121,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Uddel en litteraturpris i stuen",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -2860,6 +3137,7 @@ export const SCENARIOS = [
     items: ["et spil kort", "et sæt spisepinde", "en pose ostepops", "en rulle sejlgarn", "seks sodavand med kapsel", "en æske chokoladeknapper"],
     missions: [
       {
+        id: 0,
         text: "Hold OL for strikkeklubben",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -2868,6 +3146,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Genskab de forsvundne skakbrikker",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -2876,6 +3155,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Træk ludo i langdrag",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -2891,6 +3171,7 @@ export const SCENARIOS = [
     items: ["en sort affaldssæk", "tandstikkere", "et postkort", "en kuglepen", "vingummiringe", "en stor varm kakao"],
     missions: [
       {
+        id: 0,
         text: "Giv en stjerne din dates navn",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -2899,6 +3180,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lok din flirt ind under tæppet",
         pairs: [[4,5],[0,5]],
         examples: [
@@ -2907,6 +3189,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find et frækt stjernebillede",
         pairs: [[1,4],[2,4]],
         examples: [
@@ -2922,6 +3205,7 @@ export const SCENARIOS = [
     items: ["to caffè latte", "kakaopulver", "en teske", "en pakke servietter", "en kuglepen", "en kanelsnegl"],
     missions: [
       {
+        id: 0,
         text: "Gør kaffeskummet lidt uartigt",
         pairs: [[0,1],[1,2]],
         examples: [
@@ -2930,6 +3214,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Aftal en ny date før sidste slurk",
         pairs: [[0,4],[3,4]],
         examples: [
@@ -2938,6 +3223,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Del en snegl som et filmkys",
         pairs: [[2,5],[3,5]],
         examples: [
@@ -2953,6 +3239,7 @@ export const SCENARIOS = [
     items: ["en gul rose", "en grøn sodavand", "en avis med sportssektion", "en pose popcorn", "et ark klistermærker", "et par solbriller"],
     missions: [
       {
+        id: 0,
         text: "Genkend din date på en fyldt bar",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -2961,6 +3248,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar rosen til den forkerte",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -2969,6 +3257,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis din flirt, at pladsen er fri",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -2984,6 +3273,7 @@ export const SCENARIOS = [
     items: ["en blyant", "et papkrus", "lakridssnører", "en pose bolcher", "to isvafler", "et lykønskningskort"],
     missions: [
       {
+        id: 0,
         text: "Opfind hul 19 på minigolfdaten",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -2992,6 +3282,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv taberen en romantisk præmie",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -3000,6 +3291,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Foreslå en revanche hjemme hos dig",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -3015,6 +3307,7 @@ export const SCENARIOS = [
     items: ["et par strømper", "en skopudsesvamp", "hvid sportstape", "en rulle køkkenpapir", "et bilmagasin", "en sikkerhedsnål"],
     missions: [
       {
+        id: 0,
         text: "Red en bukseflænge til bowling",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -3023,6 +3316,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Imponér din flirt med lejede sko",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -3031,6 +3325,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Dæk over dit knæfald på bane syv",
         pairs: [[1,3],[4,5]],
         examples: [
@@ -3046,6 +3341,7 @@ export const SCENARIOS = [
     items: ["et par cykellygter", "en rød slikkepind", "to energibarer", "en lappeæske", "en lille notesblok", "en sprittusch"],
     missions: [
       {
+        id: 0,
         text: "Flirt på cykel ved det røde lys",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -3054,6 +3350,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en cykeldate ud af en punktering",
         pairs: [[2,3],[3,5]],
         examples: [
@@ -3062,6 +3359,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis din flirt vej til kyssebroen",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -3077,6 +3375,7 @@ export const SCENARIOS = [
     items: ["en bagagerem", "en pose vingummihjerter", "en kuffertmærkat", "en tandbørste", "en kuglepen", "en stor mulepose"],
     missions: [
       {
+        id: 0,
         text: "Fang dine trusser på bagagebåndet",
         pairs: [[0,5],[2,5]],
         examples: [
@@ -3085,6 +3384,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fri ved bagageudleveringen",
         pairs: [[2,4],[0,1]],
         examples: [
@@ -3093,6 +3393,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør en flyforsinkelse romantisk",
         pairs: [[1,3],[4,5]],
         examples: [
@@ -3108,6 +3409,7 @@ export const SCENARIOS = [
     items: ["et teaterblad", "en æske halspastiller", "to papkrus", "et rødt bånd", "en lille lommelygte", "en pakke lommetørklæder"],
     missions: [
       {
+        id: 0,
         text: "Send et kys fra operabalkonen",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -3116,6 +3418,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en duet med tenoren i pausen",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -3124,6 +3427,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul dit fnis under scenekysset",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -3139,6 +3443,7 @@ export const SCENARIOS = [
     items: ["en læbepomade", "en pose skumfiduser", "to varme kopper te", "et par vanter", "en chokoladestang", "en engangshåndvarmer"],
     missions: [
       {
+        id: 0,
         text: "Tø op til et kys i skiliften",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -3147,6 +3452,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv din skiflirt et hemmeligt tegn",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -3155,6 +3461,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få en ekstra tur med liftpasseren",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -3170,6 +3477,7 @@ export const SCENARIOS = [
     items: ["en gul regnponcho", "to postkort", "et sæt farveblyanter", "en rulle lakrids", "et lommespejl", "et par hvide sokker"],
     missions: [
       {
+        id: 0,
         text: "Posér som museets frække statue",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -3178,6 +3486,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tegn en diskret flirt til guiden",
         pairs: [[1,2],[1,3]],
         examples: [
@@ -3186,6 +3495,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en privat udstilling for to",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -3201,6 +3511,7 @@ export const SCENARIOS = [
     items: ["en dåse majs", "en rulle fiskeline", "en pakke knækbrød", "to fiskefrikadeller", "en tube remoulade", "en bøtte rejer"],
     missions: [
       {
+        id: 0,
         text: "Få lystfiskeren til at bide på",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -3209,6 +3520,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Servér en bid kærlighed på molen",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -3217,6 +3529,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv din fiskedate en fin medalje",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -3232,6 +3545,7 @@ export const SCENARIOS = [
     items: ["cocktailbær", "isterninger", "to sugerør", "fint salt", "en lime", "en flaske tonic"],
     missions: [
       {
+        id: 0,
         text: "Bland en drink med et frækt navn",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -3240,6 +3554,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis bartenderen, at du er ledig",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -3248,6 +3563,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vind barens første kyssekonkurrence",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -3263,6 +3579,7 @@ export const SCENARIOS = [
     items: ["sorte servietter", "en pose elastikker", "en hvid rose", "en æske pebermynter", "chokolademønter", "guldbånd"],
     missions: [
       {
+        id: 0,
         text: "Forfør på maskebal uden at tale",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -3271,6 +3588,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør din maske mere mystisk",
         pairs: [[0,1],[0,4]],
         examples: [
@@ -3279,6 +3597,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hjælp din flirt med at finde dig",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -3294,6 +3613,7 @@ export const SCENARIOS = [
     items: ["en hårbørste", "sølvpapir", "et ugeblad", "en blyant", "en flaske solbærsaft", "en pose saltlakrids"],
     missions: [
       {
+        id: 0,
         text: "Få din eks med på en kærlighedsduet",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -3302,6 +3622,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Find din dybeste scorestemme",
         pairs: [[4,5],[0,4]],
         examples: [
@@ -3310,6 +3631,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skriv et frækt ekstra omkvæd",
         pairs: [[1,3],[2,5]],
         examples: [
@@ -3325,6 +3647,7 @@ export const SCENARIOS = [
     items: ["en rød peberfrugt", "en agurk", "en pose citronbolsjer", "tandstikkere", "en pakke paptallerkener", "grønne vindruer"],
     missions: [
       {
+        id: 0,
         text: "Indfør trafiklys til singlefesten",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -3333,6 +3656,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis din type uden at sige noget",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -3341,6 +3665,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sæt tænderne i et spiseligt kys",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -3356,6 +3681,7 @@ export const SCENARIOS = [
     items: ["hårnåle", "en pakke plaster", "et blåt gavebånd", "en flaske vand", "en pakke tyggegummi", "et par nylonstrømper"],
     missions: [
       {
+        id: 0,
         text: "Red en bh-strop under brudevalsen",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -3364,6 +3690,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en langsom dans med forloveren",
         pairs: [[3,4],[1,2]],
         examples: [
@@ -3372,6 +3699,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv strømpebåndet et ekstra liv",
         pairs: [[2,5],[0,3]],
         examples: [
@@ -3387,6 +3715,7 @@ export const SCENARIOS = [
     items: ["en køkkenrulle", "en lakridspibe", "to engangskrus", "en rulle bagepapir", "en kringle", "en pose kaffebønner"],
     missions: [
       {
+        id: 0,
         text: "Mim jeres allerførste kys",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -3395,6 +3724,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil genert i en fræk stumfilm",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -3403,6 +3733,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Mim jeres nat på café",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -3418,6 +3749,7 @@ export const SCENARIOS = [
     items: ["en pakke balloner", "en avis", "to klemmer", "en pakke knæklys", "en fløjte", "rødt gavebånd"],
     missions: [
       {
+        id: 0,
         text: "Byg en kyssebod til vejfesten",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -3426,6 +3758,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Aftal et kys, når lyset går",
         pairs: [[3,5],[1,4]],
         examples: [
@@ -3434,6 +3767,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Start en flirtende stopdans",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -3449,6 +3783,7 @@ export const SCENARIOS = [
     items: ["en rulle sølvpapir", "en blå slushice", "en dåse ananas", "en pakke saltstænger", "en kokosbar", "en flaske solcreme"],
     missions: [
       {
+        id: 0,
         text: "Vind festen som fræk havfrue",
         pairs: [[0,5],[1,3]],
         examples: [
@@ -3457,6 +3792,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold hvedebrødsdage på altanen",
         pairs: [[2,5],[1,4]],
         examples: [
@@ -3465,6 +3801,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kår poolfestens scorekonge",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -3480,6 +3817,7 @@ export const SCENARIOS = [
     items: ["en pose snackskruer", "gule huskesedler", "en sprittusch", "en pose vingummiringe", "en rulle tape", "to dåser cola"],
     missions: [
       {
+        id: 0,
         text: "Gem et frieri i et samlesæt",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -3488,6 +3826,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forlæng en date med et klædeskab",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -3496,6 +3835,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør samlevejledningen lidt hed",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -3511,6 +3851,7 @@ export const SCENARIOS = [
     items: ["en sort affaldspose", "et par sokker", "et boligblad", "en tøjklemme", "en kop kaffe", "en rulle malertape"],
     missions: [
       {
+        id: 0,
         text: "Skjul dine boxershorts på Teams",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -3519,6 +3860,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed din kæreste om bukser i smug",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -3527,6 +3869,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Markér hjemmekontorets kyssezone",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -3542,6 +3885,7 @@ export const SCENARIOS = [
     items: ["en tube tandpasta", "tandtråd", "to tandbørster", "rød læbestift", "vatrondeller", "et stykke sæbe"],
     missions: [
       {
+        id: 0,
         text: "Lad jeres tandbørster blive gift",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -3550,6 +3894,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Læg et morgenkys på spejlet",
         pairs: [[0,3],[3,4]],
         examples: [
@@ -3558,6 +3903,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Invitér på et hemmeligt fællesbad",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -3573,6 +3919,7 @@ export const SCENARIOS = [
     items: ["hundekiks", "en tennisbold", "en rulle hundeposer", "et billigt fleecetæppe", "en pose tørfoder", "en stor papirpose"],
     missions: [
       {
+        id: 0,
         text: "Byt din bh tilbage fra hunden",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -3581,6 +3928,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få hunden ud af dobbeltsengen",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -3589,6 +3937,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem dit lingeri før første besøg",
         pairs: [[3,5],[0,2]],
         examples: [
@@ -3604,6 +3953,7 @@ export const SCENARIOS = [
     items: ["en potte basilikum", "en dåse flåede tomater", "en pakke spaghetti", "et glas pesto", "et stykke parmesan", "en krydsordsblyant"],
     missions: [
       {
+        id: 0,
         text: "Læs en opskrift som en hed roman",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -3612,6 +3962,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv et kærestebrev i pasta",
         pairs: [[0,2],[2,5]],
         examples: [
@@ -3620,6 +3971,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Navngiv en ret efter din flirt",
         pairs: [[1,5],[0,3]],
         examples: [
@@ -3635,6 +3987,7 @@ export const SCENARIOS = [
     items: ["en buket tulipaner", "en liter æblemost", "en pakke træspyd", "en kuglepen", "en pose blomsterfrø", "kaffefiltre"],
     missions: [
       {
+        id: 0,
         text: "Flirt med genboen fra altankassen",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -3643,6 +3996,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Så et lille hint om forlovelse",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -3651,6 +4005,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bed om en date med grønne fingre",
         pairs: [[3,5],[1,4]],
         examples: [
@@ -3666,6 +4021,7 @@ export const SCENARIOS = [
     items: ["to AA-batterier", "en pose ostepops", "et tv-blad", "en rulle gavebånd", "en plade mørk chokolade", "en pakke papirlommetørklæder"],
     missions: [
       {
+        id: 0,
         text: "Få et kys i hver reklamepause",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -3674,6 +4030,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Udskyd godnat til næste afsnit",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -3682,6 +4039,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv sofaens bedste kram en pris",
         pairs: [[3,4],[3,5]],
         examples: [
@@ -3697,6 +4055,7 @@ export const SCENARIOS = [
     items: ["et glas salsa", "en pose tortillachips", "et rødt tørklæde", "to hårnåle", "en lime", "en vådserviet"],
     missions: [
       {
+        id: 0,
         text: "Få et hoftevrik ud af din date",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -3705,6 +4064,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fisk efter et kys i salsapausen",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -3713,6 +4073,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Red kjolen efter et dybt dyk",
         pairs: [[2,3],[0,5]],
         examples: [
@@ -3728,6 +4089,7 @@ export const SCENARIOS = [
     items: ["en æske chokoladehjerter", "et æggeur", "en roll-on", "et klistermærkeark", "en notesbog", "en pink highlighter"],
     missions: [
       {
+        id: 0,
         text: "Sortér syv kys på en speeddate",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -3736,6 +4098,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Køb dig tid med den lækre kok",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -3744,6 +4107,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Husk navnet på den lækre i rødt",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -3759,6 +4123,7 @@ export const SCENARIOS = [
     items: ["et ark julemærker", "en pakke røde kuverter", "en lakridsstang", "læbepomade med kirsebær", "en lille pakke kaffe", "et postkort fra Odense"],
     missions: [
       {
+        id: 0,
         text: "Bed postbuddet om en ekstra tur",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -3767,6 +4132,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Send et kys uden at slikke på noget",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -3775,6 +4141,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Invitér på et langt fransk kys",
         pairs: [[2,3],[2,4]],
         examples: [
@@ -3790,6 +4157,7 @@ export const SCENARIOS = [
     items: ["et engangskamera", "en rød ballon", "en pakke papirclips", "en sølvtusch", "et lommespejl", "en pose skumhjerter"],
     missions: [
       {
+        id: 0,
         text: "Tag et pikant foto til din kæreste",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -3798,6 +4166,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul din eks på de nye feriefotos",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -3806,6 +4175,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få din flirt med i fotoboksen",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -3821,6 +4191,7 @@ export const SCENARIOS = [
     items: ["en lille flaske mandelolie", "en stor kakao", "to vaskeklude", "en pakke tøjklemmer", "en sovepose", "et krydsordsblad"],
     missions: [
       {
+        id: 0,
         text: "Sælg parmassage i forteltet",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -3829,6 +4200,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Smugflirt over campinghækken",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -3837,6 +4209,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Del én sovepose på en kølig date",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -3852,6 +4225,7 @@ export const SCENARIOS = [
     items: ["en p-skive", "en sportsdrik", "en kuglepen", "et skrabelod", "chokolademønter", "en blok"],
     missions: [
       {
+        id: 0,
         text: "Ros et knald på ni sekunder",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -3860,6 +4234,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed om en omkamp i sengen",
         pairs: [[1,3],[2,5]],
         examples: [
@@ -3868,6 +4243,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv dit knald en kontrolafgift",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -3883,6 +4259,7 @@ export const SCENARIOS = [
     items: ["en tysk avis", "en pakke kiks", "en dåse flødeskum", "bogstavlakrids", "et postkort", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Lær at stønne på tysk",
         pairs: [[0,1],[0,5]],
         examples: [
@@ -3891,6 +4268,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv et haiku om din pik",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -3899,6 +4277,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vind nøgen-Scrabble på et frækt ord",
         pairs: [[2,3],[0,3]],
         examples: [
@@ -3914,6 +4293,7 @@ export const SCENARIOS = [
     items: ["en lommelampe", "et papkrus", "en pakke vådservietter", "en lommekam", "en rulle tape", "en pose peanuts"],
     missions: [
       {
+        id: 0,
         text: "Red gebisset fra din dates BH",
         pairs: [[0,1],[1,2]],
         examples: [
@@ -3922,6 +4302,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Find din toupé efter oralsex",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -3930,6 +4311,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få en falsk øjenvippe ud af gylpen",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -3945,6 +4327,7 @@ export const SCENARIOS = [
     items: ["et boligblad", "en køkkensvamp", "en rulle malertape", "en tusch", "en citronmåne", "to dåser cola"],
     missions: [
       {
+        id: 0,
         text: "Tegn en samlevejledning til sex",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -3953,6 +4336,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en lapdance med knirkende knæ",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -3961,6 +4345,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Læg op til sex midt i sofahyggen",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -3976,6 +4361,7 @@ export const SCENARIOS = [
     items: ["en trekantsandwich", "tre juicebrikker", "en pose saltskruer", "en papirdug", "en rød kuglepen", "et lykønskningskort"],
     missions: [
       {
+        id: 0,
         text: "Foreslå en trekant over frokosten",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -3984,6 +4370,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav husregler for jeres trekant",
         pairs: [[2,4],[1,3]],
         examples: [
@@ -3992,6 +4379,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Meld afbud til aftenens trekant",
         pairs: [[0,5],[2,5]],
         examples: [
@@ -4007,6 +4395,7 @@ export const SCENARIOS = [
     items: ["en kuvert", "et danmarkskort", "en sprittusch", "en rulle gavebånd", "en toilettaske", "en pose lakridskonfekt"],
     missions: [
       {
+        id: 0,
         text: "Send analproppen retur til din eks",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -4015,6 +4404,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv din dildo en falsk identitet",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -4023,6 +4413,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Invitér din bolleven på piknik",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -4038,6 +4429,7 @@ export const SCENARIOS = [
     items: ["en lommeregner", "et regnehæfte", "en pakke spillekort", "en rød sodavand", "en rulle møntchokolade", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Leg købmand med et blowjob",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -4046,6 +4438,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Åbn et bordel i Matador",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -4054,6 +4447,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et skatteregnskab for jeres sex",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -4069,6 +4463,7 @@ export const SCENARIOS = [
     items: ["lakridssnører", "en flaske vand", "et liggeunderlag", "et vejkort", "et par snørebånd", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Sælg jeres S/M-tur som telttur",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -4077,6 +4472,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vælg et safeword til jeres sexleg",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -4085,6 +4481,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få sexgyngen forbi receptionen",
         pairs: [[3,4],[1,2]],
         examples: [
@@ -4100,6 +4497,7 @@ export const SCENARIOS = [
     items: ["et par sokker", "en pose rosiner", "en pose ostepops", "et papkrus", "en gul tusch", "en sprød baguette"],
     missions: [
       {
+        id: 0,
         text: "Lad din pik holde en takketale",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -4108,6 +4506,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Mim en slap pik til sexcharader",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -4116,6 +4515,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv dit sexlegetøj et kælenavn",
         pairs: [[1,4],[2,5]],
         examples: [
@@ -4131,6 +4531,7 @@ export const SCENARIOS = [
     items: ["et svedbånd", "en banan", "en lille flaske vand", "en rød cykellygte", "et par sokker", "en müslibar"],
     missions: [
       {
+        id: 0,
         text: "Vind nøgenløbet med hængepatter",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4139,6 +4540,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør din bare røv til en baglygte",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -4147,6 +4549,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Modtag en pris for længste løg",
         pairs: [[1,4],[2,5]],
         examples: [
@@ -4162,6 +4565,7 @@ export const SCENARIOS = [
     items: ["en gammeldags vaffel", "en pose bolcher", "en sort affaldssæk", "et krydsordsblad", "en køkkenrulle", "en rulle tape"],
     missions: [
       {
+        id: 0,
         text: "Åbn et peepshow på kræmmermarkedet",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -4170,6 +4574,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sælg dine brugte trusser fra boden",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -4178,6 +4583,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vind markedets frækkeste slikshow",
         pairs: [[0,1],[0,4]],
         examples: [
@@ -4193,6 +4599,7 @@ export const SCENARIOS = [
     items: ["en plastmappe", "en kuglepen", "et par solbriller", "en dåse energidrik", "en rulle klistermærker", "en pose skumbananer"],
     missions: [
       {
+        id: 0,
         text: "Få en pornostjernes navn på røven",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4201,6 +4608,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Søg job som standin i en pornofilm",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -4209,6 +4617,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gå inkognito på erotikmessen",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -4224,6 +4633,7 @@ export const SCENARIOS = [
     items: ["en engangsske", "en hvid papirdug", "gummihandsker", "en lille håndsæbe", "en æske rosiner", "en opvaskebørste"],
     missions: [
       {
+        id: 0,
         text: "Red din røv på et wc uden papir",
         pairs: [[1,3],[1,4]],
         examples: [
@@ -4232,6 +4642,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fjern en lort, der nægter at skylle",
         pairs: [[3,5],[2,5]],
         examples: [
@@ -4240,6 +4651,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kår festivalens flotteste lort",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -4255,6 +4667,7 @@ export const SCENARIOS = [
     items: ["en pose sukker", "en flaske sirup", "en hotdog", "et bæger risalamande", "en pakke servietter", "en nissehue"],
     missions: [
       {
+        id: 0,
         text: "Lav et frækt julekort med din pølse",
         pairs: [[2,5],[2,4]],
         examples: [
@@ -4263,6 +4676,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg et par patter til julemarkedet",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -4271,6 +4685,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forgyld en pik af marcipan",
         pairs: [[0,1],[1,4]],
         examples: [
@@ -4286,6 +4701,7 @@ export const SCENARIOS = [
     items: ["et par regnbukser", "et refleksbånd", "et sadelbetræk", "en flaske danskvand", "en pose vat", "en rød slikkepind"],
     missions: [
       {
+        id: 0,
         text: "Polstr skridtet til nøgencykelløbet",
         pairs: [[0,4],[2,4]],
         examples: [
@@ -4294,6 +4710,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Markér din bare røv som bred last",
         pairs: [[1,2],[1,5]],
         examples: [
@@ -4302,6 +4719,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bortforklar en tisseplet i skridtet",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -4317,6 +4735,7 @@ export const SCENARIOS = [
     items: ["en rulle serpentiner", "en tusch", "en pose knæklys", "et kransekagestykke", "en pakke papkrus", "en partyfløjte"],
     missions: [
       {
+        id: 0,
         text: "Lav en nytårsraket med slap pik",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -4325,6 +4744,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skål for alle årets dårlige knald",
         pairs: [[1,4],[3,4]],
         examples: [
@@ -4333,6 +4753,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Foreslå gruppesex som nytårsforsæt",
         pairs: [[1,2],[0,5]],
         examples: [
@@ -4348,6 +4769,7 @@ export const SCENARIOS = [
     items: ["en dåse ananas", "kokosmel", "en karton mælk", "to røde sugerør", "et glas cocktailbær", "en pose isterninger"],
     missions: [
       {
+        id: 0,
         text: "Bland en cocktail, der ligner sæd",
         pairs: [[1,2],[0,2]],
         examples: [
@@ -4356,6 +4778,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Servér to stive brystvorter på is",
         pairs: [[4,5],[1,4]],
         examples: [
@@ -4364,6 +4787,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en drink til jeres trekant",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -4379,6 +4803,7 @@ export const SCENARIOS = [
     items: ["en pose balloner", "en toiletrulle", "sort lakrids", "en pakke røde pølser", "en hårbøjle", "en rulle tape"],
     missions: [
       {
+        id: 0,
         text: "Klæd dig ud som en hængepung",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -4387,6 +4812,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Mød op som en kønssygdom",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -4395,6 +4821,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et par pikantenner til festen",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -4410,6 +4837,7 @@ export const SCENARIOS = [
     items: ["en pose chips", "gavepapir", "en pakke batterier", "en julekalender", "en tusch", "et par vanter"],
     missions: [
       {
+        id: 0,
         text: "Plant en falsk dildo i pakkelegen",
         pairs: [[1,2],[0,5]],
         examples: [
@@ -4418,6 +4846,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en julekalender med sexgaver",
         pairs: [[3,4],[1,4]],
         examples: [
@@ -4426,6 +4855,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Tilbyd et handjob i mandelgave",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -4441,6 +4871,7 @@ export const SCENARIOS = [
     items: ["en fnugrulle", "en flaske vand", "en pose mel", "en pakke kiks", "en mikrofiberklud", "et ugeblad"],
     missions: [
       {
+        id: 0,
         text: "Dæk over sæd på den sorte sofa",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -4449,6 +4880,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar kønshår på sofapuden",
         pairs: [[0,5],[0,4]],
         examples: [
@@ -4457,6 +4889,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul dine pornoblade før besøg",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -4472,6 +4905,7 @@ export const SCENARIOS = [
     items: ["en pakke marcipan", "rød frugtfarve", "chokoladeknapper", "en dåse flødeskum", "to croissanter", "en pose mel"],
     missions: [
       {
+        id: 0,
         text: "Bag en tro kopi af din kusse",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4480,6 +4914,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Red en pikformet kage uden rejsning",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -4488,6 +4923,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et røvhul i fødselsdagskagen",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -4503,6 +4939,7 @@ export const SCENARIOS = [
     items: ["en rulle bagepapir", "en pakke tøjklemmer", "en pose popcorn", "en rød cykellygte", "et par solbriller", "en dåse makrel"],
     missions: [
       {
+        id: 0,
         text: "Slør din røv under webcamsex",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -4511,6 +4948,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold premiere på jeres hjemmeporno",
         pairs: [[2,3],[2,4]],
         examples: [
@@ -4519,6 +4957,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Opfind en pornofilm med duftspor",
         pairs: [[1,5],[0,5]],
         examples: [
@@ -4534,6 +4973,7 @@ export const SCENARIOS = [
     items: ["et elastikbind", "en køkkenrulle", "en pose frosne ærter", "en kuglepen", "et krydsordsblad", "en flaske håndcreme"],
     missions: [
       {
+        id: 0,
         text: "Meld dig syg med onanihånd",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -4542,6 +4982,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indret en fast plads til onani",
         pairs: [[1,5],[1,4]],
         examples: [
@@ -4550,6 +4991,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Før logbog over dine udløsninger",
         pairs: [[3,4],[3,5]],
         examples: [
@@ -4565,6 +5007,7 @@ export const SCENARIOS = [
     items: ["en pose ris", "en pakke sugerør", "en opvaskebørste", "en rød karklud", "en rulle fryseposer", "et glas syltede agurker"],
     missions: [
       {
+        id: 0,
         text: "Skjul en pikpumpe i køkkenskabet",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4573,6 +5016,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør opvasken til en våd sexfantasi",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -4581,6 +5025,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv en agurk en erotisk fotoserie",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -4596,6 +5041,7 @@ export const SCENARIOS = [
     items: ["en rulle sølvpapir", "gavebånd", "et par grydesvampe", "en tube glasur", "en pakke pebernødder", "en pose julehjerter"],
     missions: [
       {
+        id: 0,
         text: "Strik en trøje til din klitoris",
         pairs: [[1,4],[0,1]],
         examples: [
@@ -4604,6 +5050,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en jule-BH til tre patter",
         pairs: [[2,5],[0,2]],
         examples: [
@@ -4612,6 +5059,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv dine nosser hver sit julekort",
         pairs: [[3,5],[3,4]],
         examples: [
@@ -4627,6 +5075,7 @@ export const SCENARIOS = [
     items: ["en æske tændstikker", "et duftlys", "et postkort", "en tusch", "en papirpose", "en pose kaffebønner"],
     missions: [
       {
+        id: 0,
         text: "Sælg en prut som luksusparfume",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -4635,6 +5084,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold en romantisk date på lokummet",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4643,6 +5093,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul lugten af sex i stuen",
         pairs: [[1,5],[4,5]],
         examples: [
@@ -4658,6 +5109,7 @@ export const SCENARIOS = [
     items: ["to bananer", "en pakke kondomer", "en rød sprittusch", "en pose lakridskugler", "en blok med tern", "et ringbind"],
     missions: [
       {
+        id: 0,
         text: "Hold banko i en sexshop",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -4666,6 +5118,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sæt pris på en brugt dildo",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -4674,6 +5127,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Indfør kondomregnskab i kollektivet",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -4689,6 +5143,7 @@ export const SCENARIOS = [
     items: ["en pakke modellervoks", "flødeskum på dåse", "to paptallerkener", "en opvaskebørste", "en rulle bagepapir", "en pose cocktailbær"],
     missions: [
       {
+        id: 0,
         text: "Stil nøgenmodel for keramikerne",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -4697,6 +5152,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Udstil en afstøbning af din røv",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -4705,6 +5161,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Form en skål til klubbens nosser",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -4720,6 +5177,7 @@ export const SCENARIOS = [
     items: ["et gravlys", "en tom gaveæske", "en rulle sort tape", "to AAA-batterier", "en buket nelliker", "et kondolencekort"],
     missions: [
       {
+        id: 0,
         text: "Hold begravelse for din vibrator",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -4728,6 +5186,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv en nekrolog for en dildo",
         pairs: [[3,5],[0,2]],
         examples: [
@@ -4736,6 +5195,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fordel arven efter dit sexlegetøj",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -4751,6 +5211,7 @@ export const SCENARIOS = [
     items: ["en pakke ørepropper", "en flaske kildevand", "en dåse tun i olie", "en pose chips", "en lille håndventilator", "to sugerør"],
     missions: [
       {
+        id: 0,
         text: "Indtal erotik på klingende jysk",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -4759,6 +5220,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sæt lyd på et vådt trekantsdrama",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -4767,6 +5229,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Optag en orgasme til en lydbog",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -4782,6 +5245,7 @@ export const SCENARIOS = [
     items: ["rødt gavebånd", "en pose minimarshmallows", "en pakke servietter", "en sølvske af plast", "en dåse ananas", "en flaske ingefærshot"],
     missions: [
       {
+        id: 0,
         text: "Skål med din eks i swingerklubben",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -4790,6 +5254,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Uddel årets pris for oralsex",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -4798,6 +5263,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en medalje til en trekant",
         pairs: [[1,4],[2,5]],
         examples: [
@@ -4813,6 +5279,7 @@ export const SCENARIOS = [
     items: ["en pakke postkort", "en rulle guldstjerner", "en dåse hårspray", "et par sorte netstrømper", "en vandfast tusch", "en lille rejsepude"],
     missions: [
       {
+        id: 0,
         text: "Anmeld en rasteplads til sex",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -4821,6 +5288,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil dominatrix på en rasteplads",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -4829,6 +5297,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sælg et frækt foto af din bagsmæk",
         pairs: [[1,3],[2,5]],
         examples: [
@@ -4844,6 +5313,7 @@ export const SCENARIOS = [
     items: ["to rør chips", "elastikker", "en flaske vand", "en pose ris", "en blyant", "et blad om fugle"],
     missions: [
       {
+        id: 0,
         text: "Snyd dig til en kikkert i marsken",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -4852,6 +5322,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gengiv lyden af tusind stære",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -4860,6 +5331,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold tal på fuglene ved diget",
         pairs: [[4,5],[2,3]],
         examples: [
@@ -4875,6 +5347,7 @@ export const SCENARIOS = [
     items: ["en rulle affaldsposer", "en stor tusch", "en pakke klemmer", "en pose lakrids", "en blok papir", "en appelsinsodavand"],
     missions: [
       {
+        id: 0,
         text: "Få styr på hele vejens pant",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -4883,6 +5356,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold humøret oppe i pantkøen",
         pairs: [[3,5],[1,4]],
         examples: [
@@ -4891,6 +5365,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find den sidste flaske i bunken",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -4906,6 +5381,7 @@ export const SCENARIOS = [
     items: ["en lille lommelygte", "en pose salt", "en vandflaske", "en hvid serviet", "en lille æske pastiller", "et postkort fra Vesterhavet"],
     missions: [
       {
+        id: 0,
         text: "Tjek om din strandsten er rav",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -4914,6 +5390,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sælg en sten som ferieminde",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -4922,6 +5399,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis hvor du fandt strandens guld",
         pairs: [[0,5],[2,4]],
         examples: [
@@ -4937,6 +5415,7 @@ export const SCENARIOS = [
     items: ["en lokalavis", "en rød kuglepen", "to bananer", "en pakke tyggegummi", "en stor pose boller", "en termokop kaffe"],
     missions: [
       {
+        id: 0,
         text: "Find togbussen til Tølløse",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -4945,6 +5424,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold morgenmøde i busskuret",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -4953,6 +5433,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fortæl en pendler hvad klokken er",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -4968,6 +5449,7 @@ export const SCENARIOS = [
     items: ["en stor kartoffel", "tandstikkere", "en pose vat", "et ark guldstjerner", "et rødt æble", "en rulle gavebånd"],
     missions: [
       {
+        id: 0,
         text: "Tilmeld et får til dyrskuet",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -4976,6 +5458,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv præmiekoen en fin roset",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -4984,6 +5467,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kår skuets flotteste grøntsag",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -4999,6 +5483,7 @@ export const SCENARIOS = [
     items: ["en blok ternet papir", "en blyant", "en pose vingummibamser", "en pakke kiks", "en rulle sejlgarn", "en farvet kasket"],
     missions: [
       {
+        id: 0,
         text: "Find ud af hæklabyrinten",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -5007,6 +5492,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis hvor morfar blev væk",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -5015,6 +5501,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Mål omvejen til kiosken",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -5030,6 +5517,7 @@ export const SCENARIOS = [
     items: ["en rulle sportstape", "en tyk tusch", "en agurk", "et par svedbånd", "en pose rosiner", "en lille flaske juice"],
     missions: [
       {
+        id: 0,
         text: "Skaf en depeche til firmaløbet",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -5038,6 +5526,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få løbeholdet til at ligne et lyn",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -5046,6 +5535,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg et depot til den sidste løber",
         pairs: [[4,5],[3,4]],
         examples: [
@@ -5061,6 +5551,7 @@ export const SCENARIOS = [
     items: ["en blank teske", "en solhat", "et postkort med havfruen", "en rulle tape", "to papkrus", "en pose fiskeslik"],
     missions: [
       {
+        id: 0,
         text: "Kom med på et billede af havfruen",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -5069,6 +5560,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en privat tur rundt i havnen",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -5077,6 +5569,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en bod med havfruesouvenirs",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -5092,6 +5585,7 @@ export const SCENARIOS = [
     items: ["en pakke gule svampe", "en lille saks", "en rulle sort tape", "en vandfast tusch", "en pose citronbolsjer", "to sugerør"],
     missions: [
       {
+        id: 0,
         text: "Skaf en and til det store andeløb",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -5100,6 +5594,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv din and det rigtige startnummer",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -5108,6 +5603,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et heppekor af ællinger",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -5123,6 +5619,7 @@ export const SCENARIOS = [
     items: ["en bilsvamp", "en rulle køkkenpapir", "rudespray", "en pakke lakridssnører", "et bilblad", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Fordriv tiden ved ladestanderen",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -5131,6 +5628,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg en model af din næste bil",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -5139,6 +5637,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis vejen til næste ladestander",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -5154,6 +5653,7 @@ export const SCENARIOS = [
     items: ["en pakke gadekridt", "en rulle snor", "to papkrus", "en pose pebermynter", "en flaske vand", "en lille fejekost"],
     missions: [
       {
+        id: 0,
         text: "Åbn en café på fortovet",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -5162,6 +5662,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav byens længste hinkerude",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -5170,6 +5671,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find fortovets skæveste flise",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -5185,6 +5687,7 @@ export const SCENARIOS = [
     items: ["et bykort", "en pose nødder", "en pose saltkringler", "en citron", "en kuglepen", "et plastbæger"],
     missions: [
       {
+        id: 0,
         text: "Vær guide på en tur i kano",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -5193,6 +5696,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Se hvilken vej strømmen går",
         pairs: [[3,5],[1,3]],
         examples: [
@@ -5201,6 +5705,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Husk hvor mange broer I passerer",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -5216,6 +5721,7 @@ export const SCENARIOS = [
     items: ["en æske tandstikkere", "et par skosnører", "en bøtte is", "et sæt klisterøjne", "modellervoks", "en pose små saltstænger"],
     missions: [
       {
+        id: 0,
         text: "Gå tur med en kastanjehund",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -5224,6 +5730,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg et pindsvin af kastanjer",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -5232,6 +5739,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få hele kastanjeflokken hjem",
         pairs: [[1,2],[1,4]],
         examples: [
@@ -5247,6 +5755,7 @@ export const SCENARIOS = [
     items: ["en rulle stanniol", "to batterier", "en lille notesbog", "en blyant", "en pose ostepops", "en lommelygte"],
     missions: [
       {
+        id: 0,
         text: "Efterlys sofaens fjernbetjening",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -5255,6 +5764,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tag fingeraftryk i sofahjørnet",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -5263,6 +5773,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Genskab mysteriet på stuebordet",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -5278,6 +5789,7 @@ export const SCENARIOS = [
     items: ["en rulle bagepapir", "en pakke smør", "et net appelsiner", "en pose sukker", "en pose havregryn", "et glas marmelade"],
     missions: [
       {
+        id: 0,
         text: "Red pandekagen der sad fast",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -5286,6 +5798,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav knas til søndagsyoghurten",
         pairs: [[3,4],[2,3]],
         examples: [
@@ -5294,6 +5807,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bag Danmarks mindste medaljer",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -5309,6 +5823,7 @@ export const SCENARIOS = [
     items: ["et ark små etiketter", "en rød kuglepen", "en rulle malertape", "en frysepose", "en pose pastaskruer", "en pose kaffe"],
     missions: [
       {
+        id: 0,
         text: "Sæt navn på fryserens mysterier",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -5317,6 +5832,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lok din sambo til at rydde op",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -5325,6 +5841,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold styr på kafferegnskabet",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -5340,6 +5857,7 @@ export const SCENARIOS = [
     items: ["en rulle madpapir", "en rulle sejlgarn", "et sæt farveblyanter", "to køkkenruller", "en pakke elastikker", "små papirflag"],
     missions: [
       {
+        id: 0,
         text: "Lær en papfigur at vinke",
         pairs: [[1,3],[4,5]],
         examples: [
@@ -5348,6 +5866,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skab en himmel over spisebordet",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -5356,6 +5875,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg et lille cirkus på kommoden",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -5371,6 +5891,7 @@ export const SCENARIOS = [
     items: ["en opvaskebørste", "en pose perler", "en rulle tape", "sorte affaldsposer", "en dåse småkager", "en køleskabsmagnet"],
     missions: [
       {
+        id: 0,
         text: "Find den tabte ørering",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -5379,6 +5900,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør oprydningen til en skattejagt",
         pairs: [[3,4],[0,5]],
         examples: [
@@ -5387,6 +5909,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Saml en halskæde uden lås",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -5402,6 +5925,7 @@ export const SCENARIOS = [
     items: ["en pose solsikkekerner", "to æbler", "en pose havregryn", "en karton mælk", "sejlgarn", "en lille notesblok"],
     missions: [
       {
+        id: 0,
         text: "Åbn et pensionat for gråspurve",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -5410,6 +5934,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indfør bordbestilling på altanen",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -5418,6 +5943,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Genskab morgenens fuglekoncert",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -5433,6 +5959,7 @@ export const SCENARIOS = [
     items: ["to dåser danskvand", "en pakke plaster", "en rulle gavebånd", "en citron", "et ugeblad", "en gummihandske"],
     missions: [
       {
+        id: 0,
         text: "Giv bedstefars lænestol et rat",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -5441,6 +5968,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en lille bilvask i køkkenet",
         pairs: [[3,5],[0,2]],
         examples: [
@@ -5449,6 +5977,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg et værksted til legetøjsbiler",
         pairs: [[1,4],[1,3]],
         examples: [
@@ -5464,6 +5993,7 @@ export const SCENARIOS = [
     items: ["en pakke sæbebobler", "en kop te", "et lille spejl", "en lille vaskeklud", "en pose vat", "en pakke vatpinde"],
     missions: [
       {
+        id: 0,
         text: "Varsl tåge på badeværelset",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -5472,6 +6002,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv en besked i dampen",
         pairs: [[2,5],[1,3]],
         examples: [
@@ -5480,6 +6011,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et skumbad til en gummiand",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -5495,6 +6027,7 @@ export const SCENARIOS = [
     items: ["en rulle pakkepapir", "en pakke elastikker", "tre balloner", "en rød tusch", "en lille æske tyggegummi", "to træskeer"],
     missions: [
       {
+        id: 0,
         text: "Pak en gave ind så den lyver",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -5503,6 +6036,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør fødselsdagsgaven musikalsk",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -5511,6 +6045,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis hvilken ende der skal op",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -5526,6 +6061,7 @@ export const SCENARIOS = [
     items: ["en avis", "en pakke træskeer", "en pose kakaopulver", "en pakke havrekiks", "en dåse flødeskum", "et glas kirsebær"],
     missions: [
       {
+        id: 0,
         text: "Servér dessert uden at vaske op",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -5534,6 +6070,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Servér dessert på dagens avis",
         pairs: [[0,2],[0,5]],
         examples: [
@@ -5542,6 +6079,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Efterlign en sneklædt bjergtop",
         pairs: [[2,4],[1,3]],
         examples: [
@@ -5557,6 +6095,7 @@ export const SCENARIOS = [
     items: ["en lille malerpensel", "en pose kaffebønner", "en pakke fryseposer", "et glas honning", "en citron", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Afslør køkkenets kiksespor",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -5565,6 +6104,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en hemmelig indkøbsseddel",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -5573,6 +6113,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem en kode i kaffeskabet",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -5588,6 +6129,7 @@ export const SCENARIOS = [
     items: ["et bloklys", "en pose pebernødder", "en rød farveblyant", "små papirposer", "en pose nelliker", "to appelsiner"],
     missions: [
       {
+        id: 0,
         text: "Tæl ned til jul uden kalender",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -5596,6 +6138,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få stuen til at dufte af december",
         pairs: [[4,5],[1,5]],
         examples: [
@@ -5604,6 +6147,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gæt hvem der er nisse i år",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -5619,6 +6163,7 @@ export const SCENARIOS = [
     items: ["et sæt papirclips", "en køkkenrulle", "æg", "en pose kartoffelmel", "en pakke margarine", "en pakke tandstikkere"],
     missions: [
       {
+        id: 0,
         text: "Red frikadellerne fra at flyde ud",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -5627,6 +6172,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold styr på familiens opskrifter",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -5635,6 +6181,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et æggeløb rundt om bordet",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -5650,6 +6197,7 @@ export const SCENARIOS = [
     items: ["en pakke kort", "små dannebrogsflag", "en pakke servietter", "en pose lakridskonfekt", "en blok papir", "et rør pebermynter"],
     missions: [
       {
+        id: 0,
         text: "Fordel pladser til fætterfesten",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -5658,6 +6206,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar slægten for den nye kæreste",
         pairs: [[3,4],[0,5]],
         examples: [
@@ -5666,6 +6215,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv festen en familiehemmelighed",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -5681,6 +6231,7 @@ export const SCENARIOS = [
     items: ["en pakke hvide lys", "en pose rosiner", "safran", "en rulle sølvpapir", "en pakke boller", "et hvidt viskestykke"],
     missions: [
       {
+        id: 0,
         text: "Få luciaoptoget gennem køkkenet",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -5689,6 +6240,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en lysende krans til lucia",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -5697,6 +6249,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skaf en luciabolle i en fart",
         pairs: [[2,4],[1,3]],
         examples: [
@@ -5712,6 +6265,7 @@ export const SCENARIOS = [
     items: ["en pakke paptallerkener", "en pose saltkringler", "et glas rødbeder", "en pose kartofler", "en pakke karse", "en rulle madpapir"],
     missions: [
       {
+        id: 0,
         text: "Gør kartoffelmad til festmad",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -5720,6 +6274,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en buffet i lyserødt",
         pairs: [[2,3],[0,2]],
         examples: [
@@ -5728,6 +6283,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en bod med smørrebrød",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -5743,6 +6299,7 @@ export const SCENARIOS = [
     items: ["en blok lodsedler", "en pose karameller", "to kuglepenne", "en dåse kaffe", "en pakke sugerør", "en avis"],
     missions: [
       {
+        id: 0,
         text: "Træk den første tombolavinder",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -5751,6 +6308,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul hovedpræmien til pausen",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -5759,6 +6317,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skriv en annonce for tombolaen",
         pairs: [[0,2],[2,5]],
         examples: [
@@ -5774,6 +6333,7 @@ export const SCENARIOS = [
     items: ["en stor skumbanan", "en kam", "bagepapir", "en pakke træskeer", "en pose bønner", "en dåse sodavand"],
     missions: [
       {
+        id: 0,
         text: "Start et orkester ved langbordet",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -5782,6 +6342,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Find en dirigent til fællessangen",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -5790,6 +6351,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et omkvæd med lydeffekter",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -5805,6 +6367,7 @@ export const SCENARIOS = [
     items: ["en pakke marengskys", "en rulle marcipan", "grøn frugtfarve", "mørk pålægschokolade", "en dåse ferskner", "en bøtte is"],
     missions: [
       {
+        id: 0,
         text: "Byg et spiseligt kirkespir",
         pairs: [[0,1],[1,3]],
         examples: [
@@ -5813,6 +6376,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv dommerne et falsk spejlæg",
         pairs: [[4,5],[1,4]],
         examples: [
@@ -5821,6 +6385,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skab en spiselig fodboldbane",
         pairs: [[2,5],[0,3]],
         examples: [
@@ -5836,6 +6401,7 @@ export const SCENARIOS = [
     items: ["gule servietter", "en bakke æg", "en rulle køkkenfolie", "en pose karry", "en dåse sild", "en pose lakridsæg"],
     missions: [
       {
+        id: 0,
         text: "Dæk op til byens påskefrokost",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -5844,6 +6410,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gem et påskeæg til hver gæst",
         pairs: [[2,5],[0,1]],
         examples: [
@@ -5852,6 +6419,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav en påskekylling til midten",
         pairs: [[2,3],[0,5]],
         examples: [
@@ -5867,6 +6435,7 @@ export const SCENARIOS = [
     items: ["en rulle gavebånd", "en hvid papirpose", "to røde tuscher", "en pakke kiks", "en dåse ananas", "en flaske sportsvand"],
     missions: [
       {
+        id: 0,
         text: "Red studenterhuen i sidste øjeblik",
         pairs: [[0,1],[1,2]],
         examples: [
@@ -5875,6 +6444,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Send en hilsen til studentervognen",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -5883,6 +6453,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fyld studenternes maddepot op",
         pairs: [[3,5],[3,4]],
         examples: [
@@ -5898,6 +6469,7 @@ export const SCENARIOS = [
     items: ["en æske småkager", "en rulle rødt bånd", "en pakke sukkerknalder", "kaffefiltre", "en pose mandler", "en stak servietter"],
     missions: [
       {
+        id: 0,
         text: "Få plads til syv slags småkager",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -5906,6 +6478,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tæl hvor mange kager moster tog",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -5914,6 +6487,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv kaffebordet en rød tråd",
         pairs: [[0,1],[1,3]],
         examples: [
@@ -5929,6 +6503,7 @@ export const SCENARIOS = [
     items: ["et ark talmærker", "en sodavandsflaske", "en pose bordtennisbolde", "en pakke papkrus", "en pose saltstænger", "en lille tavle chokolade"],
     missions: [
       {
+        id: 0,
         text: "Åbn en femkamp i beboerhuset",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -5937,6 +6512,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold styr på de skiftende hold",
         pairs: [[0,2],[0,5]],
         examples: [
@@ -5945,6 +6521,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Uddel en præmie for godt humør",
         pairs: [[3,5],[3,4]],
         examples: [
@@ -5960,6 +6537,7 @@ export const SCENARIOS = [
     items: ["et musikblad", "en stor blyant", "en hvid papirdug", "en pose tøjklemmer", "en lommelygte", "en rulle gavepapir"],
     missions: [
       {
+        id: 0,
         text: "Vis feriebilleder til familiefesten",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -5968,6 +6546,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indfør fællessang på campingmanér",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -5976,6 +6555,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør entré som aftenens filmstjerne",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -5991,6 +6571,7 @@ export const SCENARIOS = [
     items: ["to opvaskebørster", "en rulle farvet tape", "sorte sække", "en pakke servietter", "en pose vingummibiler", "en æske tandstikkere"],
     missions: [
       {
+        id: 0,
         text: "Sæt fart i oprydningen efter festen",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -5999,6 +6580,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Udpeg den der tager opvasken",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -6007,6 +6589,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en vaskehal til festens glas",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -6022,6 +6605,7 @@ export const SCENARIOS = [
     items: ["to æbler", "en pose kanel", "en lille dåse honning", "to paptallerkener", "en hovedpude til bilen", "et tæppe"],
     missions: [
       {
+        id: 0,
         text: "Få en æbleplukker til at smile",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -6030,6 +6614,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør plads til to under æbletræet",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -6038,6 +6623,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fortæl hvem der er sødest i haven",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -6053,6 +6639,7 @@ export const SCENARIOS = [
     items: ["en pakke hundekiks", "en tennisbold", "en lille notesblok", "en blyant", "et sæt refleksbånd", "en pose lakridsstænger"],
     missions: [
       {
+        id: 0,
         text: "Aftal en gåtur med hundeejeren",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -6061,6 +6648,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Genkend din aftendate i parken",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -6069,6 +6657,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lad hunden lege Kirsten Giftekniv",
         pairs: [[0,2],[0,4]],
         examples: [
@@ -6084,6 +6673,7 @@ export const SCENARIOS = [
     items: ["en pakke modellervoks", "en lille æske tændstikker", "en kop kaffe", "en pose chokoladeknapper", "et par farveblyanter", "en hvid papirpose"],
     missions: [
       {
+        id: 0,
         text: "Imponér din date på keramikcaféen",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -6092,6 +6682,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skab et portræt af din nye flirt",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -6100,6 +6691,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Pak den skæve kop ind til din date",
         pairs: [[1,5],[3,5]],
         examples: [
@@ -6115,6 +6707,7 @@ export const SCENARIOS = [
     items: ["to appelsiner", "en pose energibarer", "en refleksvest", "en blok papir", "en kuglepen", "et par snørebånd"],
     missions: [
       {
+        id: 0,
         text: "Invitér løbeklubbens sødeste ud",
         pairs: [[3,4],[0,1]],
         examples: [
@@ -6123,6 +6716,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en romantisk pause på løbeturen",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -6131,6 +6725,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bliv fundet i løbefeltet",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -6146,6 +6741,7 @@ export const SCENARIOS = [
     items: ["en pakke croissanter", "en termokop kaffe", "et par tykke sokker", "en orange sodavandsis", "et postkort", "en rød blyant"],
     missions: [
       {
+        id: 0,
         text: "Få et B-menneske med til solopgang",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -6154,6 +6750,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis morgenhimlen fra jeres vindue",
         pairs: [[3,4],[1,4]],
         examples: [
@@ -6162,6 +6759,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold hænderne varme på morgendaten",
         pairs: [[1,2],[0,2]],
         examples: [
@@ -6177,6 +6775,7 @@ export const SCENARIOS = [
     items: ["et kort over Bornholm", "en pose lakrids", "en flaske hindbærbrus", "to rugbrødsboller", "et rødt bånd", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Planlæg en kærestetur på Bornholm",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -6185,6 +6784,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør første stop til en skovtur",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -6193,6 +6793,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vælg føreren af jeres tandem",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -6208,6 +6809,7 @@ export const SCENARIOS = [
     items: ["et krydsordsblad", "en blyant", "en blyantspidser", "en æske rosiner", "en pakke bogstavkiks", "en kop te"],
     missions: [
       {
+        id: 0,
         text: "Gem et frieri i et krydsord",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -6216,6 +6818,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed den søde pendler om hjælp",
         pairs: [[1,2],[0,5]],
         examples: [
@@ -6224,6 +6827,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en besked på fire bogstaver",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -6239,6 +6843,7 @@ export const SCENARIOS = [
     items: ["en pizzabund", "et glas tomatsauce", "en pose revet ost", "en pakke pepperoni", "en rød peber", "en dåse majs"],
     missions: [
       {
+        id: 0,
         text: "Tegn din flirt på en pizza",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -6247,6 +6852,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sæt jeres første kys på menuen",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -6255,6 +6861,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Del pizzaen uden at blive uvenner",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -6270,6 +6877,7 @@ export const SCENARIOS = [
     items: ["et musikblad", "en rød kuglepen", "to røde lakridssnører", "et postkort", "en flaske cola", "en pose saltstænger"],
     missions: [
       {
+        id: 0,
         text: "Vælg en sang til jeres årsdag",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -6278,6 +6886,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil en serenade for din nabo",
         pairs: [[2,4],[0,5]],
         examples: [
@@ -6286,6 +6895,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afslør hvem ønskesangen er til",
         pairs: [[1,3],[2,3]],
         examples: [
@@ -6301,6 +6911,7 @@ export const SCENARIOS = [
     items: ["en pakke kuverter", "en blå kuglepen", "en pose pebermynter", "et danmarkskort", "to papirclips", "en lille chokoladeplade"],
     missions: [
       {
+        id: 0,
         text: "Halvér afstanden til din kæreste",
         pairs: [[1,3],[3,4]],
         examples: [
@@ -6309,6 +6920,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Send fredagshygge med posten",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -6317,6 +6929,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Tæl dagene til næste gensyn",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -6332,6 +6945,7 @@ export const SCENARIOS = [
     items: ["et engangskamera", "en rød paraply", "en lille notesbog", "en sort tusch", "en pose kaffebønner", "en buket roser"],
     missions: [
       {
+        id: 0,
         text: "Gør en grå mandag romantisk",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -6340,6 +6954,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tag et parbillede uden stativ",
         pairs: [[0,4],[0,5]],
         examples: [
@@ -6348,6 +6963,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skab en fælles ønskeliste",
         pairs: [[2,3],[1,3]],
         examples: [
@@ -6363,6 +6979,7 @@ export const SCENARIOS = [
     items: ["en pose hjertevafler", "en pakke tebreve", "to chokoladefrøer", "et lille hæfte", "en kuglepen", "et rør lakrids"],
     missions: [
       {
+        id: 0,
         text: "Spørg om I skal være kærester",
         pairs: [[0,1],[3,4]],
         examples: [
@@ -6371,6 +6988,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fortæl hvor mange frøer du kyssede",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -6379,6 +6997,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fejr en måned som officielt par",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -6394,6 +7013,7 @@ export const SCENARIOS = [
     items: ["en pose frosne ærter", "en håndvarmer", "lange snørebånd", "to kopper kakao", "en pakke lommetørklæder", "et par vanter"],
     missions: [
       {
+        id: 0,
         text: "Gør dit fald på isen romantisk",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -6402,6 +7022,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få din skøjteflirt i hånden",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -6410,6 +7031,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forklar den våde plet på bukserne",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -6425,6 +7047,7 @@ export const SCENARIOS = [
     items: ["to plastkrus", "en frysepose", "en flaske hyldeblomstsaft", "en svamp", "en rød regnponcho", "en rulle sejlgarn"],
     missions: [
       {
+        id: 0,
         text: "Gør kanoen til en gondol for to",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -6433,6 +7056,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold dine tørre trusser hemmelige",
         pairs: [[1,3],[0,4]],
         examples: [
@@ -6441,6 +7065,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold jeres romance flydende",
         pairs: [[0,3],[1,5]],
         examples: [
@@ -6456,6 +7081,7 @@ export const SCENARIOS = [
     items: ["en pose jordnødder", "en baguette", "en blok papir", "en sort tusch", "en citron", "to dåser appelsinvand"],
     missions: [
       {
+        id: 0,
         text: "Giv saxofonisten dit nummer",
         pairs: [[2,3],[1,3]],
         examples: [
@@ -6464,6 +7090,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil en fræk solo uden instrument",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -6472,6 +7099,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lok jazzflirten hen til dit bord",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -6487,6 +7115,7 @@ export const SCENARIOS = [
     items: ["et svedbånd", "en pakke sportstape", "en banan", "et par rene sokker", "en flaske vand", "en pose vingummibolde"],
     missions: [
       {
+        id: 0,
         text: "Bliv valgt som padelmakker",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -6495,6 +7124,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Slør et svedigt hjerte på brystet",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -6503,6 +7133,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lær din flirt et smukt baghåndsslag",
         pairs: [[2,3],[2,5]],
         examples: [
@@ -6518,6 +7149,7 @@ export const SCENARIOS = [
     items: ["en pose gulerødder", "en flaske rød saft", "en pakke smør", "et ugeblad", "to frosne pizzaer", "en blå kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Læg op til en date ved kassebåndet",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -6526,6 +7158,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar, hvorfor du står og rødmer",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -6534,6 +7167,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis, at din kurv tilhører en single",
         pairs: [[2,3],[0,5]],
         examples: [
@@ -6549,6 +7183,7 @@ export const SCENARIOS = [
     items: ["en vandfast tusch", "en hvid papirdug", "fire sikkerhedsnåle", "en energigel", "appelsinbåde", "en pose karameller"],
     missions: [
       {
+        id: 0,
         text: "Giv løber nummer 69 et heppekys",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -6557,6 +7192,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv løbetrøjen en dybere udskæring",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -6565,6 +7201,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lok en flot løber til dit depot",
         pairs: [[3,5],[1,5]],
         examples: [
@@ -6580,6 +7217,7 @@ export const SCENARIOS = [
     items: ["en klase blå druer", "et par fryseposer", "en flaske vand", "en hvid serviet", "et glas æblegelé", "et stykke brie"],
     missions: [
       {
+        id: 0,
         text: "Træd druer med din sommerflirt",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -6588,6 +7226,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Kald din plet et kys fra vinbonden",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -6596,6 +7235,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Invitér på ost i vinmarken",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -6611,6 +7251,7 @@ export const SCENARIOS = [
     items: ["et rør chips", "en rulle malertape", "en lille notesbog", "en pose solsikkekerner", "en blyant", "en gul regnfrakke"],
     missions: [
       {
+        id: 0,
         text: "Spot en sjælden scorefugl",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -6619,6 +7260,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lok din mage ind i fugleskjulet",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -6627,6 +7269,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul rødmen på en fugletur",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -6642,6 +7285,7 @@ export const SCENARIOS = [
     items: ["et kulørt ugeblad", "to plastikskeer", "en pose bolcher", "et bredt hårbånd", "en pakke kiks", "en rød tusch"],
     missions: [
       {
+        id: 0,
         text: "Vind travbanens frækkeste hat",
         pairs: [[0,3],[1,3]],
         examples: [
@@ -6650,6 +7294,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sæt en date på højkant i løb fire",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -6658,6 +7303,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hep på din yndlingshingst",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -6673,6 +7319,7 @@ export const SCENARIOS = [
     items: ["en pakke hundekiks", "en rulle hundeposer", "en flaske kildevand", "to papkrus", "et postkort", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Lad hunden invitere din flirt ud",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -6681,6 +7328,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Start en dobbeltdate i hundeskoven",
         pairs: [[2,3],[0,5]],
         examples: [
@@ -6689,6 +7337,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Undskyld for et vådt kys fra Fido",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -6704,6 +7353,7 @@ export const SCENARIOS = [
     items: ["en flaske kildevand", "en æske myntepastiller", "et postkort med palmer", "en grøntsagssandwich", "en papirvifte", "to flasker iste"],
     missions: [
       {
+        id: 0,
         text: "Sæt din flirt på tropehusets menu",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -6712,6 +7362,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Red frisuren i det hede palmehus",
         pairs: [[0,4],[1,2]],
         examples: [
@@ -6720,6 +7371,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør en bænk til jeres ferieø",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -6735,6 +7387,7 @@ export const SCENARIOS = [
     items: ["en hvid T-shirt", "en avis", "en pakke tandstikkere", "en croissant", "to små juice", "et sæt snørebånd"],
     missions: [
       {
+        id: 0,
         text: "Slør din morgenkåbe ved buffeten",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -6743,6 +7396,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skaf en morgenplads hos din flirt",
         pairs: [[3,4],[1,4]],
         examples: [
@@ -6751,6 +7405,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vink din nattegæst op til dig",
         pairs: [[2,3],[0,1]],
         examples: [
@@ -6766,6 +7421,7 @@ export const SCENARIOS = [
     items: ["en fransk hotdog", "et stykke parmesan", "et krydsordsblad", "en blyant", "en chokoladecroissant", "en æske halspastiller"],
     missions: [
       {
+        id: 0,
         text: "Lær at flirte på aftenskolefransk",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -6774,6 +7430,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklar en hed sms til fransklæreren",
         pairs: [[2,5],[1,3]],
         examples: [
@@ -6782,6 +7439,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Øv din mest forførende udtale",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -6797,6 +7455,7 @@ export const SCENARIOS = [
     items: ["en ugeavis", "en rød kuglepen", "et målebånd", "en citronmåne", "et par sokker", "en madpakke med rugbrød"],
     missions: [
       {
+        id: 0,
         text: "Lev op til din vilde datingprofil",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -6805,6 +7464,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Svar på din eks’ kontaktannonce",
         pairs: [[0,1],[1,3]],
         examples: [
@@ -6813,6 +7473,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bevis, at du er en god forsørger",
         pairs: [[2,5],[4,5]],
         examples: [
@@ -6828,6 +7489,7 @@ export const SCENARIOS = [
     items: ["en lommelygte", "en pose lakridsstænger", "en pose chokoladeknapper", "to papkrus", "en rulle sejlgarn", "et postkort"],
     missions: [
       {
+        id: 0,
         text: "Blink et frækt forslag i morse",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -6836,6 +7498,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Åbn en privat linje til din flirt",
         pairs: [[3,4],[0,3]],
         examples: [
@@ -6844,6 +7507,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en spiselig besked i kode",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -6859,6 +7523,7 @@ export const SCENARIOS = [
     items: ["seks flasker danskvand", "en blå affaldssæk", "en avis", "to ispinde", "en rulle brun tape", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Få en date ud af en pantbon",
         pairs: [[0,5],[0,3]],
         examples: [
@@ -6867,6 +7532,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Flirt ved papircontaineren",
         pairs: [[2,5],[2,4]],
         examples: [
@@ -6875,6 +7541,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem dit kærestebrev i skraldet",
         pairs: [[1,4],[1,2]],
         examples: [
@@ -6890,6 +7557,7 @@ export const SCENARIOS = [
     items: ["en flaske druesaft", "en pose saltmandler", "et glas kirsebær", "en lille notesbog", "et par kaffefiltre", "et stykke mørk chokolade"],
     missions: [
       {
+        id: 0,
         text: "Beskriv din date som en dyr vin",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -6898,6 +7566,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bluf dig til endnu en vinsmagning",
         pairs: [[0,4],[1,3]],
         examples: [
@@ -6906,6 +7575,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få en undskyldning for røde læber",
         pairs: [[0,2],[2,4]],
         examples: [
@@ -6921,6 +7591,7 @@ export const SCENARIOS = [
     items: ["en pose hvedemel", "et glas syltetøj", "en træske", "et viskestykke", "en rulle madpapir", "en sort tusch"],
     missions: [
       {
+        id: 0,
         text: "Find en mage til din surdej",
         pairs: [[4,5],[1,5]],
         examples: [
@@ -6929,6 +7600,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få bageren til at ælte med dig",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -6937,6 +7609,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sæt et frækt aftryk i melet",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -6952,6 +7625,7 @@ export const SCENARIOS = [
     items: ["en pose blandet slik", "en håndlygte", "et ugeblad", "en rulle prismærker", "en kuglepen", "to flasker vand"],
     missions: [
       {
+        id: 0,
         text: "Få en elevatorflirt med hjem",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -6960,6 +7634,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør elevatorstoppet til en date",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -6968,6 +7643,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sæt et kys på hver etage",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -6983,6 +7659,7 @@ export const SCENARIOS = [
     items: ["en æske ternet lakridskonfekt", "en pakke vaniljekranse", "et æg", "en rulle sølvpapir", "en avis med skakopgaver", "en læbestift"],
     missions: [
       {
+        id: 0,
         text: "Sæt din skakflirt i kyssemat",
         pairs: [[4,5],[0,1]],
         examples: [
@@ -6991,6 +7668,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byt dronningen ud med dig selv",
         pairs: [[2,3],[2,5]],
         examples: [
@@ -6999,6 +7677,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Foreslå en usædvanlig rokade",
         pairs: [[1,3],[0,4]],
         examples: [
@@ -7014,6 +7693,7 @@ export const SCENARIOS = [
     items: ["to dåser tun", "en pose proteinpulver", "et håndklæde", "en pakke tyggegummi", "et svedbånd", "en halv liter mælk"],
     missions: [
       {
+        id: 0,
         text: "Vis dine muskler for holdets flirt",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -7022,6 +7702,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed om hjælp til den sidste øvelse",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -7030,6 +7711,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bliv klar til et kys efter tunmad",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -7045,6 +7727,7 @@ export const SCENARIOS = [
     items: ["et sæt spillekort", "en pose lykkekager", "en rød tusch", "en citron", "en pakke sukkerknalder", "et lille lommespejl"],
     missions: [
       {
+        id: 0,
         text: "Spå din date en hed weekend",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -7053,6 +7736,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis, hvem du ender med at kysse",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -7061,6 +7745,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forudsig dit kærlighedsliv i teen",
         pairs: [[3,4],[0,4]],
         examples: [
@@ -7076,6 +7761,7 @@ export const SCENARIOS = [
     items: ["en pakke ørepropper", "en opladerledning", "et par høretelefoner", "et musikblad", "en rulle tape", "en lille kakaomælk"],
     missions: [
       {
+        id: 0,
         text: "Del en sjæler på bagsædet",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -7084,6 +7770,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gør klar til en fræk ønskekoncert",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -7092,6 +7779,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fortæl, at du vil være mere end ven",
         pairs: [[1,3],[4,5]],
         examples: [
@@ -7107,6 +7795,7 @@ export const SCENARIOS = [
     items: ["en turguide til Danmark", "en pose saltfisk", "en rød kuglepen", "et par uldsokker", "to kaffekrus", "en lille pose sandkager"],
     missions: [
       {
+        id: 0,
         text: "Flyt din flirt fra Fyn til Jylland",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -7115,6 +7804,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Kys på halvvejen til Jylland",
         pairs: [[1,4],[0,5]],
         examples: [
@@ -7123,6 +7813,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en pakke til din fjernflirt",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -7138,6 +7829,7 @@ export const SCENARIOS = [
     items: ["to små æbletærter", "en pose nødder", "en æske fyrfadslys", "en pakke servietter", "en tegneserie", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Tryl en blinddate om til en tegning",
         pairs: [[4,5],[1,3]],
         examples: [
@@ -7146,6 +7838,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Smugl et kompliment ind på bonen",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -7154,6 +7847,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Varm fire kolde fødder på en date",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -7169,6 +7863,7 @@ export const SCENARIOS = [
     items: ["en nøglesnor", "en lille hængelås", "et cykelkort", "en pakke klistermærker", "en rød kuglepen", "en mikrofiberklud"],
     missions: [
       {
+        id: 0,
         text: "Lås jeres forelskelse fast",
         pairs: [[1,3],[0,4]],
         examples: [
@@ -7177,6 +7872,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en ekstranøgle på en fræk måde",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -7185,6 +7881,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis din date, at vejen er åben",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -7200,6 +7897,7 @@ export const SCENARIOS = [
     items: ["en pose peberkorn", "en rulle gavepapir", "en pakke kanelstænger", "en sort tusch", "en pose vingummihjerter", "en dåse paprika"],
     missions: [
       {
+        id: 0,
         text: "Slip for peber på din 30-årsdag",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -7208,6 +7906,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en pebersvend lidt håb",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -7216,6 +7915,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gør krydderihylden til en flirt",
         pairs: [[0,5],[1,2]],
         examples: [
@@ -7231,6 +7931,7 @@ export const SCENARIOS = [
     items: ["et sæt spillekort", "rød frugtfarve", "et hvidt lommetørklæde", "en lille lup", "en rulle tape", "en flaske kirsebærsaft"],
     missions: [
       {
+        id: 0,
         text: "Giv mordgåden et utroligt alibi",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -7239,6 +7940,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Plant et falsk spor af læbestift",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -7247,6 +7949,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afslør festens hemmelige beundrer",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -7262,6 +7965,7 @@ export const SCENARIOS = [
     items: ["en rulle køkkenpapir", "to citroner", "en bakke rejer", "en pose chips", "en pakke engangshandsker", "en tube mayonnaise"],
     missions: [
       {
+        id: 0,
         text: "Spis rejer uden at miste charmen",
         pairs: [[2,4],[0,1]],
         examples: [
@@ -7270,6 +7974,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv skaldyrsfadet kyssemund",
         pairs: [[2,5],[1,3]],
         examples: [
@@ -7278,6 +7983,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vind prisen for aftenens bedste dyp",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -7293,6 +7999,7 @@ export const SCENARIOS = [
     items: ["en hvid papirdug", "en pakke sikkerhedsnåle", "en klase vindruer", "laurbærblade", "en pose hårelastikker", "en flaske danskvand"],
     missions: [
       {
+        id: 0,
         text: "Red din toga, før den falder",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -7301,6 +8008,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byd den romerske gudinde til bords",
         pairs: [[2,5],[1,3]],
         examples: [
@@ -7309,6 +8017,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kron den mest afklædte kejser",
         pairs: [[3,4],[0,5]],
         examples: [
@@ -7324,6 +8033,7 @@ export const SCENARIOS = [
     items: ["et franskbrød", "en pakke træspyd", "en pose revet ost", "et glas perleløg", "en rød peberfrugt", "en dåse ananas"],
     missions: [
       {
+        id: 0,
         text: "Indfør kyssebøder ved fonduen",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -7332,6 +8042,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Red en lang ostetråd over bordet",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -7340,6 +8051,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Servér et frækt par i gryden",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -7355,6 +8067,7 @@ export const SCENARIOS = [
     items: ["en glimmertusch", "en rulle tape", "et ark klistermærker", "en pakke vådservietter", "en dåse ananasringe", "et lille lommespejl"],
     missions: [
       {
+        id: 0,
         text: "Skjul det forkerte navn på din arm",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -7363,6 +8076,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tilbyd en tatovering for én dans",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -7371,6 +8085,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afslør festens glitrende dobbeltliv",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -7386,6 +8101,7 @@ export const SCENARIOS = [
     items: ["et par ørepropper", "en gul cykelvest", "et knæklys", "to papkrus", "en rulle malertape", "en tyk tusch"],
     missions: [
       {
+        id: 0,
         text: "Få en date på lydløst diskotek",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -7394,6 +8110,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vis, at du er på den frække kanal",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -7402,6 +8119,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Advar din flirt om din sangstemme",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -7417,6 +8135,7 @@ export const SCENARIOS = [
     items: ["en pose saltkringler", "en pakke hvide snørebånd", "et blåternet viskestykke", "en flaske æblebrus", "en pose radiser", "to paptallerkener"],
     missions: [
       {
+        id: 0,
         text: "Snør dig ind til oktoberfest",
         pairs: [[1,2],[0,1]],
         examples: [
@@ -7425,6 +8144,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en bayersk kærlighedsgave",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -7433,6 +8153,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Slå takten til en fræk tyrolerpolka",
         pairs: [[3,5],[2,4]],
         examples: [
@@ -7448,6 +8169,7 @@ export const SCENARIOS = [
     items: ["en pose pastasløjfer", "en perlehvid ballonsnor", "en rød læbestift", "en lille æske rosiner", "en pakke sugerør", "en sort serviet"],
     missions: [
       {
+        id: 0,
         text: "Bliv festens farligste 20’er-dame",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -7456,6 +8178,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gem et kys i jazzklubbens garderobe",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -7464,6 +8187,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sy en herresløjfe uden nål og tråd",
         pairs: [[4,5],[0,3]],
         examples: [
@@ -7479,6 +8203,7 @@ export const SCENARIOS = [
     items: ["en pose pebernødder", "en blok papir", "en blyant", "et hvidt gavebånd", "en pakke misteltenpynt", "en æske chokolader"],
     missions: [
       {
+        id: 0,
         text: "Flyt misteltenen hen til din flirt",
         pairs: [[3,4],[0,4]],
         examples: [
@@ -7487,6 +8212,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indfør tidsbestilling til julekys",
         pairs: [[1,2],[2,5]],
         examples: [
@@ -7495,6 +8221,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en diskret juleflirt på job",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -7510,6 +8237,7 @@ export const SCENARIOS = [
     items: ["en flaske hindbærbrus", "en rulle klistermærker", "et sæt terninger", "en pose vingummilæber", "en dåse peanuts", "et lille målebæger"],
     missions: [
       {
+        id: 0,
         text: "Vind en dyst i kyssekunst",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -7518,6 +8246,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lad terningerne vælge din bordflirt",
         pairs: [[2,4],[1,2]],
         examples: [
@@ -7526,6 +8255,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skænk en smagsprøve på romantik",
         pairs: [[0,5],[0,3]],
         examples: [
@@ -7541,6 +8271,7 @@ export const SCENARIOS = [
     items: ["en rulle gavebånd", "en æske figenstænger", "en pose balloner", "en flaske alkoholfri cider", "en køkkenrulle", "en pose tørrede abrikoser"],
     missions: [
       {
+        id: 0,
         text: "Giv en flyttekasse lidt sexappeal",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -7549,6 +8280,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Indvi jeres nye lejlighed med manér",
         pairs: [[0,3],[4,5]],
         examples: [
@@ -7557,6 +8289,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold en tale for husets frække par",
         pairs: [[1,2],[3,5]],
         examples: [
@@ -7572,6 +8305,7 @@ export const SCENARIOS = [
     items: ["en rulle gavepapir", "en rød sløjfe", "en tom papæske", "en rulle tape", "en pose bomuldsvat", "en sort tusch"],
     missions: [
       {
+        id: 0,
         text: "Beløn din robot for at finde trusser",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -7580,6 +8314,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul en fræk ridse i stuegulvet",
         pairs: [[0,3],[2,4]],
         examples: [
@@ -7588,6 +8323,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Send en kørende invitation til kys",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -7603,6 +8339,7 @@ export const SCENARIOS = [
     items: ["en lommelygte", "en pose skumfiduser", "to fyrfadslys", "en pakke spillekort", "en pose salte mandler", "en lille radio"],
     missions: [
       {
+        id: 0,
         text: "Gør strømsvigtet til en fræk aften",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -7611,6 +8348,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få en romantisk skygge på væggen",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -7619,6 +8357,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Find din kærestes mund i mørket",
         pairs: [[1,4],[4,5]],
         examples: [
@@ -7634,6 +8373,7 @@ export const SCENARIOS = [
     items: ["en pakke tøjklemmer", "en engangsdug", "en rulle aluminiumsfolie", "en opvaskebørste", "en rød cykellygte", "et viskestykke"],
     missions: [
       {
+        id: 0,
         text: "Giv dit morgenbad et scenetæppe",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -7642,6 +8382,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold koncert i brusekabinen",
         pairs: [[3,4],[2,3]],
         examples: [
@@ -7650,6 +8391,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis, at der er plads til to i badet",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -7665,6 +8407,7 @@ export const SCENARIOS = [
     items: ["et indretningsblad", "en tommestok", "en rulle malertape", "en rød neglelak", "en mikrofiberklud", "en pose lakridsstænger"],
     missions: [
       {
+        id: 0,
         text: "Del din badehylde med kæresten",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -7673,6 +8416,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tegn en fræk plan for soveværelset",
         pairs: [[0,5],[1,3]],
         examples: [
@@ -7681,6 +8425,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Dæk over kys på det nymalede skab",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -7696,6 +8441,7 @@ export const SCENARIOS = [
     items: ["en pose røde elastikker", "tre plastikposer", "en lommekalender", "en nylonstrømpe", "to bagagemærker", "en tusch"],
     missions: [
       {
+        id: 0,
         text: "Sæt jeres undertøj på turnus",
         pairs: [[2,5],[0,1]],
         examples: [
@@ -7704,6 +8450,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Pak den frække weekends taske",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -7712,6 +8459,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gem datoen for et hemmeligt gensyn",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -7727,6 +8475,7 @@ export const SCENARIOS = [
     items: ["to hvide T-shirts", "en avis", "en pakke elastikker", "en chokoladebar", "en sprittusch", "en rulle bagepapir"],
     missions: [
       {
+        id: 0,
         text: "Genfind din flirt i dynebetrækket",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -7735,6 +8484,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Stop nattens store pudetyveri",
         pairs: [[0,4],[0,1]],
         examples: [
@@ -7743,6 +8493,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bestil en flirtende vækning",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -7758,6 +8509,7 @@ export const SCENARIOS = [
     items: ["en frossen pizza", "en tube tomatpuré", "tørret oregano", "to små stearinlys", "en pose mel", "et stykke mozzarella"],
     missions: [
       {
+        id: 0,
         text: "Påstå, du har æltet hele aftenen",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -7766,6 +8518,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv en fræk besked med ost",
         pairs: [[1,5],[0,5]],
         examples: [
@@ -7774,6 +8527,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn et italiensk spisested for to",
         pairs: [[2,3],[1,4]],
         examples: [
@@ -7789,6 +8543,7 @@ export const SCENARIOS = [
     items: ["en flaske appelsinjuice", "en køleskabsmagnet", "en pakke smør", "et rødt æble", "en notesblok", "en pakke vindruer"],
     missions: [
       {
+        id: 0,
         text: "Find en mage til den sidste frugt",
         pairs: [[2,3],[0,5]],
         examples: [
@@ -7797,6 +8552,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Læg op til en natlig køkkendate",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -7805,6 +8561,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hæv huslejen med et kys",
         pairs: [[2,4],[1,5]],
         examples: [
@@ -7820,6 +8577,7 @@ export const SCENARIOS = [
     items: ["en plade mørk chokolade", "en dåse flødeskum", "en appelsin", "en pose skumfiduser", "en pakke havrekiks", "en dåse kakao"],
     missions: [
       {
+        id: 0,
         text: "Skyd skylden for kysset på kakaoen",
         pairs: [[1,5],[0,5]],
         examples: [
@@ -7828,6 +8586,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Byg et spiseligt kærestebad",
         pairs: [[3,4],[1,2]],
         examples: [
@@ -7836,6 +8595,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få to travle munde til at mødes",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -7851,6 +8611,7 @@ export const SCENARIOS = [
     items: ["en rulle hvidt papir", "en pose tørrede ærter", "en sort tusch", "to tomme papkrus", "en tepose", "en pakke chokolademønter"],
     missions: [
       {
+        id: 0,
         text: "Forhandl en højere kysseprocent",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -7859,6 +8620,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Opkræv gebyr for kolde fødder",
         pairs: [[3,5],[0,4]],
         examples: [
@@ -7867,6 +8629,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav et hemmeligt regnskab for to",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -7882,6 +8645,7 @@ export const SCENARIOS = [
     items: ["en opvaskebørste", "en rød karklud", "en lille flaske opvaskemiddel", "et par gummihandsker", "en pakke balloner", "to sugerør"],
     missions: [
       {
+        id: 0,
         text: "Lav en fræk reklame for skum",
         pairs: [[0,2],[3,4]],
         examples: [
@@ -7890,6 +8654,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Invitér på et boblebad for hænder",
         pairs: [[2,5],[1,3]],
         examples: [
@@ -7898,6 +8663,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Flirt hen over opvaskestativet",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -7913,6 +8679,7 @@ export const SCENARIOS = [
     items: ["en rulle toiletpapir", "et blomsterblad", "en pakke tebreve", "to syrlige æbler", "en pose sukker", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Skriv en fræk klumme til din sambo",
         pairs: [[0,5],[1,5]],
         examples: [
@@ -7921,6 +8688,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lad som om du læser dit horoskop",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -7929,6 +8697,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Opfind en morgengave efter ét kys",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -7944,6 +8713,7 @@ export const SCENARIOS = [
     items: ["en blyant", "en pose rosiner", "en lille blok", "to håndvarmere", "en sort tusch", "en papirdug"],
     missions: [
       {
+        id: 0,
         text: "Bed om større papir til din pik",
         pairs: [[2,5],[0,4]],
         examples: [
@@ -7952,6 +8722,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Stå nøgenmodel i en iskold hal",
         pairs: [[1,3],[3,5]],
         examples: [
@@ -7960,6 +8731,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Tegn din røv uden at vende dig",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -7975,6 +8747,7 @@ export const SCENARIOS = [
     items: ["en rulle gul tape", "en sprittusch", "et par arbejdshandsker", "en orange sodavand", "en avis", "to røde pølser"],
     missions: [
       {
+        id: 0,
         text: "Afspær et akut håndværkertilbud",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -7983,6 +8756,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Advar om blottede rør i herrelogen",
         pairs: [[0,5],[1,3]],
         examples: [
@@ -7991,6 +8765,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Tag et frækt foto til fagbladet",
         pairs: [[2,3],[4,5]],
         examples: [
@@ -8006,6 +8781,7 @@ export const SCENARIOS = [
     items: ["en proteinbar", "en pakke plaster", "en rød saft", "en sportssok", "en kuglepen", "et fitnessblad"],
     missions: [
       {
+        id: 0,
         text: "Forklar blodet på spinningcyklen",
         pairs: [[1,2],[2,3]],
         examples: [
@@ -8014,6 +8790,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Dæmp dine sexlyde i fitness",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -8022,6 +8799,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul en brystvorte på holdfotoet",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -8037,6 +8815,7 @@ export const SCENARIOS = [
     items: ["en pose nødder", "små kuverter", "en rulle etiketter", "en agurk", "et bæger skyr", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Sælg sæd på erhvervsmessen",
         pairs: [[2,4],[0,1]],
         examples: [
@@ -8045,6 +8824,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Uddel visitkort til din pik",
         pairs: [[3,5],[1,2]],
         examples: [
@@ -8053,6 +8833,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Mål interessen for dine nosser",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -8068,6 +8849,7 @@ export const SCENARIOS = [
     items: ["et sæt høretelefoner", "en pose flæskesvær", "en cola", "en dåse makrel", "en blyant", "en lokalavis"],
     missions: [
       {
+        id: 0,
         text: "Ring til lokalradioen under sex",
         pairs: [[0,4],[0,5]],
         examples: [
@@ -8076,6 +8858,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vind radioens frækkeste bøvs",
         pairs: [[1,2],[2,5]],
         examples: [
@@ -8084,6 +8867,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lav lyden af et vådt tungekys",
         pairs: [[1,3],[3,4]],
         examples: [
@@ -8099,6 +8883,7 @@ export const SCENARIOS = [
     items: ["en tandbørste", "en blå kuglepen", "et postkort", "en lille shampoo", "en dåse ananas", "en pakke lommetørklæder"],
     missions: [
       {
+        id: 0,
         text: "Find værelset fra nattens trekant",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -8107,6 +8892,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Send dit knald en sur anmeldelse",
         pairs: [[1,5],[2,4]],
         examples: [
@@ -8115,6 +8901,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Genopfyld swingerfestens minibar",
         pairs: [[3,4],[0,5]],
         examples: [
@@ -8130,6 +8917,7 @@ export const SCENARIOS = [
     items: ["to citroner", "en rød slikkepind", "et billigt halstørklæde", "en pose saltstænger", "en sort tusch", "et æble"],
     missions: [
       {
+        id: 0,
         text: "Træn et frækt stød på billardbaren",
         pairs: [[0,3],[1,5]],
         examples: [
@@ -8138,6 +8926,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Forklæd pik og kugler som billard",
         pairs: [[0,4],[2,3]],
         examples: [
@@ -8146,6 +8935,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fri til din eks på bord nummer otte",
         pairs: [[4,5],[1,2]],
         examples: [
@@ -8161,6 +8951,7 @@ export const SCENARIOS = [
     items: ["en flaske vand", "en pose lakrids", "en pakke lommetørklæder", "et fitnessblad", "en køleskabsmagnet", "et postkort"],
     missions: [
       {
+        id: 0,
         text: "Omdøb en yogastilling til en sexleg",
         pairs: [[1,3],[4,5]],
         examples: [
@@ -8169,6 +8960,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Undskyld din svedpøl til nøgenyoga",
         pairs: [[0,2],[2,5]],
         examples: [
@@ -8177,6 +8969,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Slip for at stritte med røven",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -8192,6 +8985,7 @@ export const SCENARIOS = [
     items: ["en notesbog", "en pose mel", "en pakke tyggegummi", "et par solbriller", "en engangsskraber", "en sort kaffe"],
     missions: [
       {
+        id: 0,
         text: "Forklar din pornokarriere til HR",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -8200,6 +8994,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bluf dig til jobbet som nøgenbager",
         pairs: [[1,4],[0,1]],
         examples: [
@@ -8208,6 +9003,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skjul morgenens tungekys med chefen",
         pairs: [[2,3],[2,5]],
         examples: [
@@ -8223,6 +9019,7 @@ export const SCENARIOS = [
     items: ["to kanelgifler", "en pakke smør", "en ternet blok", "en blyant", "en pose vingummi", "et papkrus"],
     missions: [
       {
+        id: 0,
         text: "Tegn din drømmemand på sædbanken",
         pairs: [[2,3],[0,4]],
         examples: [
@@ -8231,6 +9028,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skriv en salgstale for dine gener",
         pairs: [[3,4],[1,2]],
         examples: [
@@ -8239,6 +9037,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold en afskedsfest for din sæd",
         pairs: [[0,5],[1,5]],
         examples: [
@@ -8254,6 +9053,7 @@ export const SCENARIOS = [
     items: ["en dåse kiks", "en hængelås", "en tusch", "en lille lygte", "en rulle tape", "en pose salte fisk"],
     missions: [
       {
+        id: 0,
         text: "Opfind et escape room for liderlige",
         pairs: [[1,2],[3,4]],
         examples: [
@@ -8262,6 +9062,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Gem en kode i et frækt natmåltid",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -8270,6 +9071,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lås jeres kyskhedsløfte inde",
         pairs: [[1,4],[0,5]],
         examples: [
@@ -8285,6 +9087,7 @@ export const SCENARIOS = [
     items: ["en pose røde æbler", "en avis", "en pakke gær", "en pakke smør", "et fint gavebånd", "en blå kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Fri til din eks ved pantautomaten",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -8293,6 +9096,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bortforklar gæren i underbukserne",
         pairs: [[2,3],[1,2]],
         examples: [
@@ -8301,6 +9105,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vis indkøbslisten fra et sexretreat",
         pairs: [[0,5],[3,4]],
         examples: [
@@ -8316,6 +9121,7 @@ export const SCENARIOS = [
     items: ["en lille notesblok", "en pose fuglefrø", "en karton æg", "en rød pølse", "et madblad", "en blyant"],
     missions: [
       {
+        id: 0,
         text: "Lær dit knald om fugle og bier",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -8324,6 +9130,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Få din pik med i fuglebogen",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -8332,6 +9139,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kår ornitologernes flotteste æg",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -8347,6 +9155,7 @@ export const SCENARIOS = [
     items: ["en flaske skyllemiddel", "en vaskepose", "en pose vingummibamser", "en tube håndcreme", "et par sokker", "en hvid tusch"],
     missions: [
       {
+        id: 0,
         text: "Befri en g-streng fra fars skjorte",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -8355,6 +9164,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et orgie i vaskemaskinen",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -8363,6 +9173,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv onanisokken sin egen adresse",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -8378,6 +9189,7 @@ export const SCENARIOS = [
     items: ["en sæbe", "en pose havregryn", "to tandbørster", "en rulle køkkenfilm", "en frysepose", "en blå sodavand"],
     missions: [
       {
+        id: 0,
         text: "Gem et aftryk af dit bryst i badet",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -8386,6 +9198,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et nøgenbad for tandbørsterne",
         pairs: [[2,5],[2,3]],
         examples: [
@@ -8394,6 +9207,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sælg dit brugte badevand",
         pairs: [[4,5],[0,1]],
         examples: [
@@ -8409,6 +9223,7 @@ export const SCENARIOS = [
     items: ["en rulle alufolie", "en agurk", "et madblad", "en dåse sardiner", "et salathoved", "et par gummihandsker"],
     missions: [
       {
+        id: 0,
         text: "Forklar en agurk i natbordsskuffen",
         pairs: [[1,2],[1,4]],
         examples: [
@@ -8417,6 +9232,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en pornofilm for pescetarer",
         pairs: [[0,3],[3,4]],
         examples: [
@@ -8425,6 +9241,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Spil gynækolog på en hovedsalat",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -8440,6 +9257,7 @@ export const SCENARIOS = [
     items: ["et par ørepropper", "en papirtallerken", "en pakke servietter", "en tyk tusch", "en pose chips", "et gavekort"],
     missions: [
       {
+        id: 0,
         text: "Lav et dørskilt om igangværende sex",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -8448,6 +9266,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bestil en skilsmisse til levering",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -8456,6 +9275,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Del ét toilet efter en stærk chili",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -8471,6 +9291,7 @@ export const SCENARIOS = [
     items: ["sovsekulør", "et glas sennep", "en pakke køkkenrulle", "en rulle snor", "en lille dåse majs", "en pakke rugbrød"],
     missions: [
       {
+        id: 0,
         text: "Forfalsk en lort til VVS-manden",
         pairs: [[0,5],[1,4]],
         examples: [
@@ -8479,6 +9300,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Mål længden på familiens rekordlort",
         pairs: [[2,3],[3,5]],
         examples: [
@@ -8487,6 +9309,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afslør nattens toiletbandit",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -8502,6 +9325,7 @@ export const SCENARIOS = [
     items: ["en termokop", "en terning", "en pose bolcher", "en kuglepen", "en blok", "en pose havsalt"],
     missions: [
       {
+        id: 0,
         text: "Hold familieråd om din sugardaddy",
         pairs: [[3,4],[0,2]],
         examples: [
@@ -8510,6 +9334,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fordel mors samling af frække film",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -8518,6 +9343,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fæld en tåre over den tabte arv",
         pairs: [[0,5],[1,5]],
         examples: [
@@ -8533,6 +9359,7 @@ export const SCENARIOS = [
     items: ["en pakke kaffefiltre", "en pakke smør", "en pakke knækbrød", "en karton kakaopulver", "en pose ris", "en rulle tape"],
     missions: [
       {
+        id: 0,
         text: "Lav en hjemmelavet skridtparyk",
         pairs: [[0,5],[3,5]],
         examples: [
@@ -8541,6 +9368,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Genskab lyden af et smadret bækken",
         pairs: [[2,4],[1,2]],
         examples: [
@@ -8549,6 +9377,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg et spiseligt par mandebryster",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -8564,6 +9393,7 @@ export const SCENARIOS = [
     items: ["en pakke magneter", "en sprittusch", "en dåse flødeskum", "en pose perleløg", "en pakke skinke", "en tube remoulade"],
     missions: [
       {
+        id: 0,
         text: "Sæt en fræk madplan på køleskabet",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -8572,6 +9402,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv en skinkemad en kønslæbe",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -8580,6 +9411,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forklar snakken om dine kolde løg",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -8595,6 +9427,7 @@ export const SCENARIOS = [
     items: ["en pudseklud", "en pakke skrabere", "en pose kammerjunkere", "en liter koldskål", "et ugeblad", "en køkkenrulle"],
     missions: [
       {
+        id: 0,
         text: "Skjul morgenknaldet for flyttemænd",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -8603,6 +9436,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sælg en seng med røven i facon",
         pairs: [[1,2],[2,4]],
         examples: [
@@ -8611,6 +9445,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få sæd af den nye glasplade",
         pairs: [[0,1],[0,5]],
         examples: [
@@ -8626,6 +9461,7 @@ export const SCENARIOS = [
     items: ["en pose sorte oliven", "en dåse ferskner", "en rød serviet", "et glas kapers", "en leverpostej", "en citron"],
     missions: [
       {
+        id: 0,
         text: "Genskab din date som nøgen buffet",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -8634,6 +9470,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et hæmoridefad til læseklubben",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -8642,6 +9479,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Skær en fræk citron til fiskebordet",
         pairs: [[3,5],[4,5]],
         examples: [
@@ -8657,6 +9495,7 @@ export const SCENARIOS = [
     items: ["en snor", "en strikket hue", "en pose pebermynter", "en lille saks", "en gaveæske", "en rulle bagepapir"],
     missions: [
       {
+        id: 0,
         text: "Pak din stive pik ind som gave",
         pairs: [[0,4],[3,5]],
         examples: [
@@ -8665,6 +9504,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav en nathue til dit sexlegetøj",
         pairs: [[1,3],[0,5]],
         examples: [
@@ -8673,6 +9513,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Fyld din julesok med sexløfter",
         pairs: [[2,4],[1,2]],
         examples: [
@@ -8688,6 +9529,7 @@ export const SCENARIOS = [
     items: ["en dåse tomatpuré", "en pakke servietter", "en rød tusch", "en glasflaske", "en pose nødder", "et par blå strømper"],
     missions: [
       {
+        id: 0,
         text: "Forklar din mens for din bolleven",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -8696,6 +9538,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et stilleben af to blå nosser",
         pairs: [[4,5],[3,4]],
         examples: [
@@ -8704,6 +9547,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Red en blodplettet madrasannonce",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -8719,6 +9563,7 @@ export const SCENARIOS = [
     items: ["en lommekalender", "en flaske opvaskemiddel", "et par vanter", "en æske chokolade", "en kuglepen", "et vaskeskind"],
     missions: [
       {
+        id: 0,
         text: "Sæt oralsex på rengøringsplanen",
         pairs: [[0,4],[1,4]],
         examples: [
@@ -8727,6 +9572,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Undskyld for at kalde sex en pligt",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -8735,6 +9581,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Hold en uge fri fra onani",
         pairs: [[0,2],[1,5]],
         examples: [
@@ -8750,6 +9597,7 @@ export const SCENARIOS = [
     items: ["en flaske jordbærsaft", "to ispinde", "et glas cocktailbær", "en avis", "en pakke isterninger", "en rød kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Fortæl, at du tænder på rødhårede",
         pairs: [[3,5],[0,2]],
         examples: [
@@ -8758,6 +9606,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Afvis et knald med en kold skulder",
         pairs: [[1,4],[4,5]],
         examples: [
@@ -8766,6 +9615,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Få din date til at slikke om kap",
         pairs: [[1,2],[0,3]],
         examples: [
@@ -8781,6 +9631,7 @@ export const SCENARIOS = [
     items: ["en købmandsavis", "et målebånd", "en blyant", "en papirpose", "en pose lakridsstænger", "en stor agurk"],
     missions: [
       {
+        id: 0,
         text: "Indrøm, at du løj om de 20 cm",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -8789,6 +9640,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Aftal en øvre grænse for dildoer",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -8797,6 +9649,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv din flirt håndværkerfradrag",
         pairs: [[0,1],[2,4]],
         examples: [
@@ -8812,6 +9665,7 @@ export const SCENARIOS = [
     items: ["et spil kort", "en ordbog", "en æske pastiller", "en pakke kridt", "en hvid papirdug", "en kuglepen"],
     missions: [
       {
+        id: 0,
         text: "Afslør antallet af dine sexpartnere",
         pairs: [[1,4],[0,4]],
         examples: [
@@ -8820,6 +9674,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed din date vælge et frækt alias",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -8828,6 +9683,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Kortlæg dine erogene zoner",
         pairs: [[3,4],[1,5]],
         examples: [
@@ -8843,6 +9699,7 @@ export const SCENARIOS = [
     items: ["skumfiduser", "en pakke smør", "en franskbrødsbolle", "en tube kaviar", "et æg", "en citron"],
     missions: [
       {
+        id: 0,
         text: "Undskyld din eks’ navn midt i sex",
         pairs: [[0,2],[1,3]],
         examples: [
@@ -8851,6 +9708,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tilbered en spiselig morgenrejsning",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -8859,6 +9717,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forklar et surt opstød under sex",
         pairs: [[1,5],[4,5]],
         examples: [
@@ -8874,6 +9733,7 @@ export const SCENARIOS = [
     items: ["en pakke tandtråd", "friske jordbær", "en rød papirserviet", "et bæger fløde", "en stak papkrus", "en mintpastil"],
     missions: [
       {
+        id: 0,
         text: "Få et kønshår væk fra fortænderne",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -8882,6 +9742,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bed om fræk servering i sengen",
         pairs: [[1,3],[2,4]],
         examples: [
@@ -8890,6 +9751,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Indfør smagstest før et fransk kys",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -8905,6 +9767,7 @@ export const SCENARIOS = [
     items: ["en plastrose", "en genbrugspose", "to sorte sokker", "en gul tusch", "en indkøbsblok", "et gavekort"],
     missions: [
       {
+        id: 0,
         text: "Giv din bolleven bytteret",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -8913,6 +9776,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Dump din date for en vibrator",
         pairs: [[0,2],[3,5]],
         examples: [
@@ -8921,6 +9785,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bed om en skuffe til frækt undertøj",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -8936,6 +9801,7 @@ export const SCENARIOS = [
     items: ["en notesblok", "en dåse flødeskum", "et kaffefilter", "en blyant", "en pose saltlakrids", "en agurk"],
     missions: [
       {
+        id: 0,
         text: "Anmeld din dates evner i sengen",
         pairs: [[0,3],[1,4]],
         examples: [
@@ -8944,6 +9810,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Tegn et cirkeldiagram over din kink",
         pairs: [[2,3],[1,5]],
         examples: [
@@ -8952,6 +9819,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Aftal regler for et åbent forhold",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -8967,6 +9835,7 @@ export const SCENARIOS = [
     items: ["en pakke håndvarmere", "to kartoffelkager", "en papirrulle", "en pose is", "en sort tusch", "et blad om biler"],
     missions: [
       {
+        id: 0,
         text: "Gør veteranbilen klar til et knald",
         pairs: [[0,5],[2,4]],
         examples: [
@@ -8975,6 +9844,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Bortforklar bulen i dine bukser",
         pairs: [[0,1],[3,5]],
         examples: [
@@ -8983,6 +9853,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Sælg dine nosser som brugte biler",
         pairs: [[1,5],[3,4]],
         examples: [
@@ -8998,6 +9869,7 @@ export const SCENARIOS = [
     items: ["en rulle stanniol", "to lakridspiber", "en avis", "en pakke smør", "et net appelsiner", "en opvaskesvamp"],
     missions: [
       {
+        id: 0,
         text: "Opklar et erotisk mysterium sammen",
         pairs: [[1,2],[0,5]],
         examples: [
@@ -9006,6 +9878,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Afprøv din flirt som privat kok",
         pairs: [[3,4],[2,3]],
         examples: [
@@ -9014,6 +9887,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Forklæd to appelsiner som bryster",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -9029,6 +9903,7 @@ export const SCENARIOS = [
     items: ["en pakke boller", "et glas nutella", "en engangsske", "en billig roman", "en blyant", "en lille flaske vand"],
     missions: [
       {
+        id: 0,
         text: "Fortæl, at du kun vil bolle",
         pairs: [[0,1],[0,4]],
         examples: [
@@ -9037,6 +9912,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Brug en dårlig roman som forspil",
         pairs: [[3,4],[3,5]],
         examples: [
@@ -9045,6 +9921,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Beløn din dates beskidte mund",
         pairs: [[1,2],[2,5]],
         examples: [
@@ -9060,6 +9937,7 @@ export const SCENARIOS = [
     items: ["en opvaskebørste", "en flaske opvaskemiddel", "en pose slikringe", "to citroner", "en glasflaske", "en klud"],
     missions: [
       {
+        id: 0,
         text: "Leg liderlig vinduespudser",
         pairs: [[1,5],[0,4]],
         examples: [
@@ -9068,6 +9946,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Fri til din dates kæmpe ego",
         pairs: [[2,4],[2,3]],
         examples: [
@@ -9076,6 +9955,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv en erotisk frugtmassage",
         pairs: [[0,3],[3,5]],
         examples: [
@@ -9091,6 +9971,7 @@ export const SCENARIOS = [
     items: ["en pakke papkrus", "en karton kakao", "to klemmer", "en lille blok", "en pose vingummi", "en grøn tusch"],
     missions: [
       {
+        id: 0,
         text: "Foreslå et knald uden ord",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -9099,6 +9980,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav et grønt kort til nøgenkram",
         pairs: [[3,5],[4,5]],
         examples: [
@@ -9107,6 +9989,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Gæt din dates hemmelige fetich",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -9122,6 +10005,7 @@ export const SCENARIOS = [
     items: ["en blok lodsedler", "et spil kort", "en pose saltstænger", "en sort tusch", "en citron", "en borddug"],
     missions: [
       {
+        id: 0,
         text: "Sælg pladser til din skilsmissefest",
         pairs: [[0,3],[1,5]],
         examples: [
@@ -9130,6 +10014,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Del en trekant op i to hold",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -9138,6 +10023,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Åbn en bod med salte ekskys",
         pairs: [[2,4],[3,5]],
         examples: [
@@ -9153,6 +10039,7 @@ export const SCENARIOS = [
     items: ["en bagekartoffel", "en pose kartoffelchips", "en tyk tusch", "en rulle tape", "et par sokker", "et net løg"],
     missions: [
       {
+        id: 0,
         text: "Vælg aftenens frækkeste kartoffel",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -9161,6 +10048,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv festens største løg en pokal",
         pairs: [[3,5],[0,1]],
         examples: [
@@ -9169,6 +10057,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Dæk dine nosser til kartoffelfesten",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -9184,6 +10073,7 @@ export const SCENARIOS = [
     items: ["en pakke kiks", "en karton kakaomælk", "en pose rosiner", "en lille flaske vand", "en tube tandpasta", "en papirserviet"],
     missions: [
       {
+        id: 0,
         text: "Dyst om at slikke renest",
         pairs: [[0,1],[2,5]],
         examples: [
@@ -9192,6 +10082,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Stop festen med en grim tunge",
         pairs: [[0,2],[1,4]],
         examples: [
@@ -9200,6 +10091,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Genskab en pinlig sprøjteorgasme",
         pairs: [[3,5],[3,4]],
         examples: [
@@ -9215,6 +10107,7 @@ export const SCENARIOS = [
     items: ["en pakke spaghetti", "en citronmåne", "et franskbrød", "et rør chips", "en rød tusch", "en papirpose"],
     missions: [
       {
+        id: 0,
         text: "Lav et penismål til bagedysten",
         pairs: [[2,4],[0,3]],
         examples: [
@@ -9223,6 +10116,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Giv kagedommeren baghjul i slikning",
         pairs: [[1,3],[1,5]],
         examples: [
@@ -9231,6 +10125,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Vær nøgen kok med nul råvarer",
         pairs: [[4,5],[0,2]],
         examples: [
@@ -9246,6 +10141,7 @@ export const SCENARIOS = [
     items: ["et fødselsdagskort", "sukkerstjerner", "en dåse flødeskum", "et net appelsiner", "en kuglepen", "to sugerør"],
     missions: [
       {
+        id: 0,
         text: "Hold tale for dit første blowjob",
         pairs: [[0,4],[2,5]],
         examples: [
@@ -9254,6 +10150,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Pynt festen til en brystreduktion",
         pairs: [[1,3],[0,2]],
         examples: [
@@ -9262,6 +10159,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Giv dit knald en Michelinstjerne",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -9277,6 +10175,7 @@ export const SCENARIOS = [
     items: ["en flaske danskvand", "en pakke postkort", "en dåse bønner", "en pakke servietter", "en sølvtusch", "en dåse ristede løg"],
     missions: [
       {
+        id: 0,
         text: "Sæt en prut på auktion",
         pairs: [[1,2],[0,4]],
         examples: [
@@ -9285,6 +10184,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Skjul en bønneprut under talen",
         pairs: [[0,5],[2,3]],
         examples: [
@@ -9293,6 +10193,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Server luft i maven som gourmetret",
         pairs: [[2,5],[3,4]],
         examples: [
@@ -9308,6 +10209,7 @@ export const SCENARIOS = [
     items: ["en stak papkrus", "en pose chokolademønter", "en lang lakridssnøre", "en papirdug", "et spil kort", "en sort tusch"],
     missions: [
       {
+        id: 0,
         text: "Åbn et kasino for nøgne gæster",
         pairs: [[1,4],[3,5]],
         examples: [
@@ -9316,6 +10218,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Vind din BH tilbage på et væddemål",
         pairs: [[0,2],[4,5]],
         examples: [
@@ -9324,6 +10227,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Udnævn en dealer til dine nosser",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -9339,6 +10243,7 @@ export const SCENARIOS = [
     items: ["en pose hvedemel", "en pose mandler", "en æske kanel", "et æg", "skumfiduser", "en pakke tændstikker"],
     missions: [
       {
+        id: 0,
         text: "Få to bagere til at måle boller",
         pairs: [[0,1],[4,5]],
         examples: [
@@ -9347,6 +10252,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Lav festens frækkeste snemand",
         pairs: [[1,4],[2,3]],
         examples: [
@@ -9355,6 +10261,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Bag en kage med skæve patter",
         pairs: [[0,3],[1,2]],
         examples: [
@@ -9370,6 +10277,7 @@ export const SCENARIOS = [
     items: ["en lille flaske sirup", "en dåse majs", "en pakke ispinde", "to papkrus", "en kvart piskefløde", "en pose lakrids"],
     missions: [
       {
+        id: 0,
         text: "Hold polterabend for din klitoris",
         pairs: [[0,3],[2,5]],
         examples: [
@@ -9378,6 +10286,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold en dyst i tungekraft",
         pairs: [[1,3],[0,4]],
         examples: [
@@ -9386,6 +10295,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Byg et oralt forhindringsløb",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -9401,6 +10311,7 @@ export const SCENARIOS = [
     items: ["en gammeldags isvaffel", "en pose boller", "en dåse ferskner", "en kuglepen", "en blok", "et par sokker"],
     missions: [
       {
+        id: 0,
         text: "Døm en duel på rystende baller",
         pairs: [[3,4],[2,5]],
         examples: [
@@ -9409,6 +10320,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Sæt navn på festen for store røve",
         pairs: [[1,4],[0,3]],
         examples: [
@@ -9417,6 +10329,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Uddel trøstegaver til flade røve",
         pairs: [[1,5],[0,2]],
         examples: [
@@ -9432,6 +10345,7 @@ export const SCENARIOS = [
     items: ["en pakke tebreve", "to små honningglas", "en karton kakao", "en pakke servietter", "en pose sukkerknalder", "et fyrfadslys"],
     missions: [
       {
+        id: 0,
         text: "Få teklubben til at sige teabagging",
         pairs: [[0,3],[0,4]],
         examples: [
@@ -9440,6 +10354,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Hold en fræk tesmagning i mørke",
         pairs: [[1,5],[2,3]],
         examples: [
@@ -9448,6 +10363,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Lad som om klubben er et bordel",
         pairs: [[1,2],[4,5]],
         examples: [
@@ -9463,6 +10379,7 @@ export const SCENARIOS = [
     items: ["en kuglepen", "en pakke postkort", "et rødt æble", "en rulle tape", "et par solbriller", "en pose vingummi"],
     missions: [
       {
+        id: 0,
         text: "Send en hilsen fra sexafvænning",
         pairs: [[0,1],[2,3]],
         examples: [
@@ -9471,6 +10388,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 1,
         text: "Spil en pornostjerne på pension",
         pairs: [[0,4],[1,5]],
         examples: [
@@ -9479,6 +10397,7 @@ export const SCENARIOS = [
         ]
       },
       {
+        id: 2,
         text: "Afslør festens hemmelige nøgenklub",
         pairs: [[1,3],[2,5]],
         examples: [
